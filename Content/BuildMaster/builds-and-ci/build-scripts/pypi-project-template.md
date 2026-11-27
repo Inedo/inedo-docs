@@ -1,5 +1,5 @@
 ---
-title: "Build PyPI Project"
+title: "Build PyPI Project Script Template"
 order: 3
 ---
 

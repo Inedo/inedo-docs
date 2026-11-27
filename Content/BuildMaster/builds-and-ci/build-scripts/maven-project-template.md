@@ -1,5 +1,5 @@
 ---
-title: "Build Maven Project"
+title: "Build Maven Project Script Template"
 order: 4
 ---
 
