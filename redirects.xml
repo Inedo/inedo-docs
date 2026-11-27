@@ -1311,4 +1311,7 @@
   <!--Begin of MyInedo Redirects-->
   <redirect from="/docs/myinedo/overview" to="/docs/myinedo" />
   <!--End of MyInedo Redirects-->
+  <!--Begin of BuildMaster Docs Redirects-->
+  <redirect from="/docs/myinedo/overview" to="/docs/myinedo" />
+  <!--End of BuildMaster Docs Redirects-->
 </redirects>
