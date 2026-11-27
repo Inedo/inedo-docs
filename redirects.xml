@@ -1312,6 +1312,29 @@
   <redirect from="/docs/myinedo/overview" to="/docs/myinedo" />
   <!--End of MyInedo Redirects-->
   <!--Begin of BuildMaster Docs Redirects-->
-  <redirect from="/docs/myinedo/overview" to="/docs/myinedo" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/" to="/docs/buildmaster/builds-and-ci" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-build-packages-dependencies" to="/docs/buildmaster/builds-and-ci/packages-dependencies" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-builds" to="/docs/buildmaster/builds-and-ci/builds" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-buildmaster-automated-testing" to="/docs/buildmaster/builds-and-ci/automated-testing" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-reports" to="/docs/buildmaster/builds-and-ci/automated-testing-verification/build-reports" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-unit-tests" to="/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts" to="/docs/buildmaster/builds-and-ci/artifacts" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts/buildmaster-drop-folders" to="/docs/buildmaster/builds-and-ci/artifacts/drop-folders" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts/buildmaster-proget-hosted-artifacts" to="/docs/buildmaster/builds-and-ci/artifacts/howto-store-artifacts-proget" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts" to="/docs/buildmaster/builds-and-ci/build-scripts" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-net-project-script-template" to="/docs/buildmaster/builds-and-ci/build-scripts/net-project-template" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/build-nuget-package-script-template" to="/docs/buildmaster/builds-and-ci/build-scripts/nuget-package-template" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-maven-project-script-template" to="/docs/buildmaster/builds-and-ci/build-scripts/maven-project-template" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/build-pypi-project" to="/docs/buildmaster/builds-and-ci/build-scripts/pypi-project-template" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-ci-git-workflows/" to="/docs/buildmaster/builds-and-ci/git-workflows" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-ci-git-workflows/buildmaster-git-feature-branches" to="/docs/buildmaster/builds-and-ci/git-workflows/feature-branches" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-ci-git-workflows/buildmaster-git-hotfix-branches" to="/docs/buildmaster/builds-and-ci/git-workflows/hotfix-branches" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-ci-git-workflows/buildmaster-git-development-release-branches" to="/docs/buildmaster/builds-and-ci/git-workflows/development-release-branches" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control" to="/docs/buildmaster/builds-and-ci/git-source-control" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-ci-cd-continuous-integration-server-source-control" to="/docs/buildmaster/builds-and-ci/git-source-control/ci-server" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-git-repository-monitors" to="/docs/buildmaster/builds-and-ci/git-source-control/repository-monitors" />
+
+ <redirect from="/docs/myinedo/overview" to="/docs/myinedo" />
+
   <!--End of BuildMaster Docs Redirects-->
 </redirects>
