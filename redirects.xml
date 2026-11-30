@@ -1333,8 +1333,45 @@
   <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control" to="/docs/buildmaster/builds-and-ci/git-source-control" />
   <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-ci-cd-continuous-integration-server-source-control" to="/docs/buildmaster/builds-and-ci/git-source-control/ci-server" />
   <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-git-repository-monitors" to="/docs/buildmaster/builds-and-ci/git-source-control/repository-monitors" />
-
- <redirect from="/docs/myinedo/overview" to="/docs/myinedo" />
-
+  <redirect from="/docs/buildmaster/administration/buildmaster-resource-monitors" to="/docs/buildmaster/administration/resource-monitors" />
+  <redirect from="/docs/buildmaster/administration/buildmaster-image-based-services" to="/docs/buildmaster/administration/image-based-services" />
+  <redirect from="/docs/buildmaster/administration/buildmaster-licensing" to="/docs/buildmaster/administration/licensing" />
+  <redirect from="/docs/buildmaster/administration-agents-and-infrastructure" to="/docs/buildmaster/infrastructure" />
+  <redirect from="/docs/buildmaster/administration-agents-and-infrastructure/buildmaster-servers" to="/docs/buildmaster/infrastructure/buildmaster-servers" />
+  <redirect from="/docs/buildmaster/administration-agents-and-infrastructure/environments" to="/docs/buildmaster/infrastructure/environments" />
+  <redirect from="/docs/buildmaster/administration-agents-and-infrastructure/server-roles" to="/docs/buildmaster/infrastructure/server-roles" />
+  <redirect from="/docs/buildmaster/administration-agents-and-infrastructure/sync" to="/docs/buildmaster/infrastructure/sync" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery" to="/docs/buildmaster/deployment-cd" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files" to="/docs/buildmaster/deployment-cd/configuration-files" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-databases" to="/docs/buildmaster/deployment-cd/databases" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-rollback" to="/docs/buildmaster/deployment-cd/rollback" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-ciserver-import" to="/docs/buildmaster/deployment-cd/ciserver-integration" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals" to="/docs/buildmaster/deployment-cd/gates-approvals" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-automated-checks" to="/docs/buildmaster/deployment-cd/gates-approvals/automated-checks" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-deployment-windows" to="/docs/buildmaster/deployment-cd/gates-approvals/deployment-windows" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-user-approvals" to="/docs/buildmaster/deployment-cd/gates-approvals/user-approvals" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/how-to-create-limited-deployment-windows-in-buildmaster" to="/docs/buildmaster/deployment-cd/gates-approvals/how-to-limited-deployment-windows" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/how-to-set-up-manual-approval-in-buildmaster" to="/docs/buildmaster/deployment-cd/gates-approvals/how-to-manual-approvals" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-patterns" to="/docs/buildmaster/deployment-cd/deployment-patterns" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-patterns/buildmaster-ci-cd-deployment-patterns-blue-green" to="/docs/buildmaster/deployment-cd/deployment-patterns/blue-green" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines" to="/docs/buildmaster/deployment-cd/pipelines" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines/buildmaster-pipeline-best-practices" to="/docs/buildmaster/deployment-cd/pipelines/best-practices" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines/buildmaster-pipeline-event-listeners" to="/docs/buildmaster/deployment-cd/pipelines/event-listeners" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-manual-deployment-steps" to="/docs/buildmaster/deployment-cd/manual-deployment" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-manual-deployment-steps/buildmaster-howto-manual-steps" to="/docs/buildmaster/deployment-cd/manual-deployment/howto-manual-steps" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts" to="/docs/buildmaster/deployment-cd/deployment-scripts" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-artifacts-to-file-share-script" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-artifacts-to-file-share" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-artifacts-to-proget" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-artifacts-to-proget" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-azure-web-app" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-azure-web-app" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-iis-site-script-template" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-iis-site" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-windows-service-script" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-windows-service" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
   <!--End of BuildMaster Docs Redirects-->
 </redirects>
+
+
+	
+	
+	
+	
