@@ -80,3 +80,19 @@ ProGet 2024.36 and later can routinely perform an integrity check on feeds to pr
 This involves inspecting each package file on disk at the end of each feed's FeedCleanup Scheduled Job and, if any issues are discovered, a notice will be displayed to administrators that the feed failed an integrity check. Administrators can then re-index the problematic feed to resolve these issues.
 
 In ProGet 2025, these may be disabled on a feed-by-feed basis to reduce resource usage (CPU and/or disk I/O).
+
+## Storage and Quota
+
+ProGet 2026.15 and later include a Storage Overview page (available from the Administration page) to help you understand what's consuming the most space.
+
+On this page, you can see a useful breakdown of space consumption by package, Docker, and assets (files), along with information on specifically which feeds are the largest.
+
+### Storage Quotas
+
+You can configure a global storage quota by selecting Configure Quota from the dropdown menu. A global storage quota sets a limit for how much storage can be consumed by everything across all of ProGet.
+
+You can also configure feed-specific storage quotas on the Feed Management page under the Storage & Retention tab.
+
+### Recalculation
+
+An accurate calculation of storage usage is performed by a job daily, but can also be run immediately from this page. As packages and other items are added (or removed) throughout the day, ProGet will attempted to maintain these counts, but a full and more accurate count is still performed daily to reconcile any inaccuracies.
