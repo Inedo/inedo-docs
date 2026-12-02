@@ -1365,11 +1365,33 @@
   <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-azure-web-app" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-azure-web-app" />
   <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-iis-site-script-template" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-iis-site" />
   <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-windows-service-script" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-windows-service" />
-  <redirect from="" to="" />
+  <redirect from="/docs/buildmaster/configuring-for-your-team" to="/docs/buildmaster/configuring-team" />
+  <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-notifications" to="/docs/buildmaster/configuring-team/notifications" />
+  <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials" to="/docs/buildmaster/configuring-team/credentials-resources" />
+  <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security" to="/docs/buildmaster/configuring-team/security" />
+  <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security/buildmaster-administration-security-creating-tasks" to="/docs/buildmaster/configuring-team/security/creating-tasks" />
+  <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security/buildmaster-administration-security-preventing-restricted" to="/docs/buildmaster/configuring-team/security/preventing-deployment" />
+  <redirect from="/docs/buildmaster/modeling-your-application" to="/docs/buildmaster/applications-releases" />
+  <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts" to="/docs/buildmaster/applications-releases/applications" />
+  <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-applications-concepts-backup-restore" to="/docs/buildmaster/applications-releases/applications/backup-restore" />
+  <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-howto-build-and-deploy-an-aspnet-mvc-application" to="/docs/buildmaster/applications-releases/applications/howto-aspnet-mvc-application" />
+  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases" to="/docs/buildmaster/applications-releases/releases" />
+  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases/buildmaster-applications-releases-calendars" to="/docs/buildmaster/applications-releases/releases/calendars" />
+  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases/buildmaster-applications-releases-notes" to="/docs/buildmaster/applications-releases/releases/release-notes" />
+  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases/howto-multi-cadence" to="/docs/buildmaster/applications-releases/releases/howto-multi-cadence" />
+  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-applications-issue-tracking" to="/docs/buildmaster/applications-releases/issue-tracking" />
+  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-applications-issue-tracking/buildmaster-applications-creating-issues-automatically" to="/docs/buildmaster/applications-releases/issue-tracking/creating-issues-automatically" />
   <redirect from="" to="" />
   <!--End of BuildMaster Docs Redirects-->
 </redirects>
 
+
+	
+	
+	
+	
+	
+	
 
 	
 	
