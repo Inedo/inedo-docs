@@ -1381,19 +1381,38 @@
   <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases/howto-multi-cadence" to="/docs/buildmaster/applications-releases/releases/howto-multi-cadence" />
   <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-applications-issue-tracking" to="/docs/buildmaster/applications-releases/issue-tracking" />
   <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-applications-issue-tracking/buildmaster-applications-creating-issues-automatically" to="/docs/buildmaster/applications-releases/issue-tracking/creating-issues-automatically" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-node-js" to="/docs/buildmaster/development-platforms/node-js" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-php" to="/docs/buildmaster/development-platforms/php" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-python" to="/docs/buildmaster/development-platforms/python" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-wordpress" to="/docs/buildmaster/development-platforms/wordpress" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet" to="/docs/buildmaster/development-platforms/dotnet" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-asp-net" to="/docs/buildmaster/development-platforms/dotnet/asp-net" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-console-app" to="/docs/buildmaster/development-platforms/dotnet/console-app" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-core" to="/docs/buildmaster/development-platforms/dotnet/core" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-entity-framework" to="/docs/buildmaster/development-platforms/dotnet/entity-framework" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-fxcop" to="/docs/buildmaster/development-platforms/dotnet/fxcop" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-nuget" to="/docs/buildmaster/development-platforms/dotnet/nuget" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-nunit" to="/docs/buildmaster/development-platforms/dotnet/nunit" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-vstest" to="/docs/buildmaster/development-platforms/dotnet/vstest" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-web-deploy" to="/docs/buildmaster/development-platforms/dotnet/web-deploy" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dotnet-test" to="/docs/buildmaster/development-platforms/dotnet/tests" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java" to="/docs/buildmaster/development-platforms/java" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-ant" to="/docs/buildmaster/development-platforms/java/ant" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-gradle" to="/docs/buildmaster/development-platforms/java/gradle" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-jetty" to="/docs/buildmaster/development-platforms/java/jetty" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-junit" to="/docs/buildmaster/development-platforms/java/junit" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-maven" to="/docs/buildmaster/development-platforms/java/maven" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-scala" to="/docs/buildmaster/development-platforms/java/scala" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-wildfly" to="/docs/buildmaster/development-platforms/java/wildfly" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine" to="/docs/buildmaster/scripting" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-otterscript-overview" to="/docs/buildmaster/scripting/otterscript-overview" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-scripting-augmented-help" to="/docs/buildmaster/scripting/augmented-help" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-scripting-other" to="/docs/buildmaster/scripting/other" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-scripting-powershell" to="/docs/buildmaster/scripting/powershell" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-scripts" to="/docs/buildmaster/scripting/scripts" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-variables" to="/docs/buildmaster/scripting/variables" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variable-prompts" to="/docs/buildmaster/scripting/variables/prompts" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variables-customizing-display" to="/docs/buildmaster/scripting/variables/customizing-display" />
   <redirect from="" to="" />
   <!--End of BuildMaster Docs Redirects-->
 </redirects>
-
-
-	
-	
-	
-	
-	
-	
-
-	
-	
-	
-	
