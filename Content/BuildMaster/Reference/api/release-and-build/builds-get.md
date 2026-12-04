@@ -1,5 +1,5 @@
 ---
-title: "Get Builds"
+title: "Get Builds Endpoint"
 order: 7
 ---
 

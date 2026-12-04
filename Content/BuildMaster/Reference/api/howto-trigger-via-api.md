@@ -1,8 +1,7 @@
 ---
-title: "HOWTO: Triggering a Build via the API"
+title: "HOWTO: Trigger a Build via the API"
 order: 7
 ---
-
 
 BuildMaster manages the CI/CD process for applications of all types and is designed to integrate with any existing process. Sometimes, this process involves initiating a build through a deployment pipeline from an existing CI tool (e.g., TeamCity, Jenkins) or package manager such as [ProGet](/docs/proget/overview).
 

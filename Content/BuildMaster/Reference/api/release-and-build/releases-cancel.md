@@ -1,5 +1,5 @@
 ---
-title: "Cancel Release"
+title: "Cancel Release Endpoint"
 order: 4
 ---
 

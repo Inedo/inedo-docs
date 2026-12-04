@@ -1,5 +1,5 @@
 ---
-title: "Create Release"
+title: "Create Release Endpoint"
 order: 1
 ---
 

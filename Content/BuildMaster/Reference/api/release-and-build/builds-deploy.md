@@ -1,5 +1,5 @@
 ---
-title: "Deploy Build"
+title: "Deploy Build Endpoint"
 order: 6
 ---
 

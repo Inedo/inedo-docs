@@ -1,5 +1,5 @@
 ---
-title: "Get Deployments"
+title: "Get Deployments Endpoint"
 order: 9
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Get Releases"
+title: "Get Releases Endpoint"
 order: 2
 ---
 

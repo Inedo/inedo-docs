@@ -1,5 +1,5 @@
 ---
-title: "Reject Build"
+title: "Reject Build Endpoint"
 order: 8
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Restore Release"
+title: "Restore Release Endpoint"
 order: 3
 ---
 
