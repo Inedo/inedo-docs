@@ -1413,6 +1413,66 @@
   <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-variables" to="/docs/buildmaster/scripting/variables" />
   <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variable-prompts" to="/docs/buildmaster/scripting/variables/prompts" />
   <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variables-customizing-display" to="/docs/buildmaster/scripting/variables/customizing-display" />
+  <redirect from="/docs/buildmaster/tools-service-integrations" to="/docs/buildmaster/integrations" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-bitbucket" to="/docs/buildmaster/integrations/bitbucket" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-gitea" to="/docs/buildmaster/integrations/gitea" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
+  <redirect from="" to="" />
   <redirect from="" to="" />
   <!--End of BuildMaster Docs Redirects-->
 </redirects>
+
+
+/docs/buildmaster/tools-service-integrations/buildmaster-integrations-gitlab	/docs/buildmaster/integrations/gitlab
+/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jenkins	/docs/buildmaster/integrations/jenkins
+/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jira	/docs/buildmaster/integrations/jira
+/docs/buildmaster/tools-service-integrations/buildmaster-integrations-subversion	/docs/buildmaster/integrations/subversion
+/docs/buildmaster/tools-service-integrations/buildmaster-integrations-teamcity	/docs/buildmaster/integrations/teamcity
+/docs/buildmaster/tools-service-integrations/buildmaster-integrations-teams	/docs/buildmaster/integrations/teams
+/docs/buildmaster/tools-service-integrations/buildmaster-integrations-youtrack	/docs/buildmaster/integrations/youtrack
+/docs/buildmaster/tools-service-integrations/buildmaster-integrations-azure-devops	/docs/buildmaster/integrations/azure-devops
+/docs/buildmaster/tools-service-integrations/buildmaster-integrations-azure-devops/buildmaster-integrations-azure-devops-importing-builds	/docs/buildmaster/integrations/azure-devops/importing-builds
+/docs/buildmaster/tools-service-integrations/buildmaster-integrations-azure-devops/buildmaster-integrations-azure-devops-issues	/docs/buildmaster/integrations/azure-devops/issues
+/docs/buildmaster/tools-service-integrations/buildmaster-integrations-github	/docs/buildmaster/integrations/github
+/docs/buildmaster/tools-service-integrations/buildmaster-integrations-github/buildmaster-integrations-github-issues	/docs/buildmaster/integrations/github/issues
+	
+/docs/buildmaster/deployment-targets/azure/azure	/docs/buildmaster/deployment-targets/azure/app-services
+/docs/buildmaster/deployment-targets/azure/buildmaster-azure-howto-connect	/docs/buildmaster/deployment-targets/azure/howto-connect
+	
+/docs/buildmaster/reference/api/buildmaster-administration-security-api-keys	/docs/buildmaster/reference/api/access-keys
+/docs/buildmaster/reference/api/buildmaster-ci-cd-continuous-integration-importing-builds-trigger-via-api	/docs/buildmaster/reference/api/howto-trigger-via-api
+/docs/otter/reference/api/buildmaster-ci-cd-continuous-integration-server-badges	/docs/buildmaster/reference/api/badges
+/docs/buildmaster/reference/api/buildmaster-appmanagement-api	/docs/buildmaster/reference/api/appmanagement
+/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-clone	/docs/buildmaster/reference/api/appmanagement/clone
+/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-create	/docs/buildmaster/reference/api/appmanagement/create
+/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-import	/docs/buildmaster/reference/api/appmanagement/import
+/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-list	/docs/buildmaster/reference/api/appmanagement/list
+/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-purge	/docs/buildmaster/reference/api/appmanagement/purge
+/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-update	/docs/buildmaster/reference/api/appmanagement/update
+/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-releases-create	/docs/buildmaster/reference/api/release-and-build/releases-create
+/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-releases-restore	/docs/buildmaster/reference/api/release-and-build/releases-restore
+/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-releases-get	/docs/buildmaster/reference/api/release-and-build/releases-get
+/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-releases-cancel	/docs/buildmaster/reference/api/release-and-build/releases-cancel
+/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-deployments-get	/docs/buildmaster/reference/api/release-and-build/deployments-get
+/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-builds-create	/docs/buildmaster/reference/api/release-and-build/builds-create
+/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-builds-deploy	/docs/buildmaster/reference/api/release-and-build/builds-deploy
+/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-builds-reject	/docs/buildmaster/reference/api/release-and-build/builds-reject
+/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-builds-get	/docs/buildmaster/reference/api/release-and-build/builds-get
+	
+/docs/buildmaster/installation-maintenance/buildmaster-installation-guide	/docs/buildmaster/installation-maintenance/installation-guide
+/docs/buildmaster/installation-maintenance/buildmaster-migrating-instance-to-new-server	/docs/buildmaster/installation-maintenance/migrating-instance-to-new-server
+/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v5/buildmaster-installation-and-maintenance-legacy-features-and-migration-upgrading-from-buildmaster-v5	/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v5/permission-updates
+/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v3-and-v4/buildmaster-upgrading-to-v4-agents-upgrade	/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v3-and-v4/agents-upgrade
+
