@@ -1311,4 +1311,163 @@
   <!--Begin of MyInedo Redirects-->
   <redirect from="/docs/myinedo/overview" to="/docs/myinedo" />
   <!--End of MyInedo Redirects-->
+  <!--Begin of BuildMaster Docs Redirects-->
+  <redirect from="/docs/buildmaster/builds-continuous-integration/" to="/docs/buildmaster/builds-and-ci" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-build-packages-dependencies" to="/docs/buildmaster/builds-and-ci/packages-dependencies" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-builds" to="/docs/buildmaster/builds-and-ci/builds" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-buildmaster-automated-testing" to="/docs/buildmaster/builds-and-ci/automated-testing" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-reports" to="/docs/buildmaster/builds-and-ci/automated-testing-verification/build-reports" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-unit-tests" to="/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts" to="/docs/buildmaster/builds-and-ci/artifacts" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts/buildmaster-drop-folders" to="/docs/buildmaster/builds-and-ci/artifacts/drop-folders" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts/buildmaster-proget-hosted-artifacts" to="/docs/buildmaster/builds-and-ci/artifacts/howto-store-artifacts-proget" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts" to="/docs/buildmaster/builds-and-ci/build-scripts" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-net-project-script-template" to="/docs/buildmaster/builds-and-ci/build-scripts/net-project-template" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/build-nuget-package-script-template" to="/docs/buildmaster/builds-and-ci/build-scripts/nuget-package-template" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-maven-project-script-template" to="/docs/buildmaster/builds-and-ci/build-scripts/maven-project-template" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/build-pypi-project" to="/docs/buildmaster/builds-and-ci/build-scripts/pypi-project-template" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-ci-git-workflows/" to="/docs/buildmaster/builds-and-ci/git-workflows" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-ci-git-workflows/buildmaster-git-feature-branches" to="/docs/buildmaster/builds-and-ci/git-workflows/feature-branches" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-ci-git-workflows/buildmaster-git-hotfix-branches" to="/docs/buildmaster/builds-and-ci/git-workflows/hotfix-branches" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-ci-git-workflows/buildmaster-git-development-release-branches" to="/docs/buildmaster/builds-and-ci/git-workflows/development-release-branches" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control" to="/docs/buildmaster/builds-and-ci/git-source-control" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-ci-cd-continuous-integration-server-source-control" to="/docs/buildmaster/builds-and-ci/git-source-control/ci-server" />
+  <redirect from="/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-git-repository-monitors" to="/docs/buildmaster/builds-and-ci/git-source-control/repository-monitors" />
+  <redirect from="/docs/buildmaster/administration/buildmaster-resource-monitors" to="/docs/buildmaster/administration/resource-monitors" />
+  <redirect from="/docs/buildmaster/administration/buildmaster-image-based-services" to="/docs/buildmaster/administration/image-based-services" />
+  <redirect from="/docs/buildmaster/administration/buildmaster-licensing" to="/docs/buildmaster/administration/licensing" />
+  <redirect from="/docs/buildmaster/administration-agents-and-infrastructure" to="/docs/buildmaster/infrastructure" />
+  <redirect from="/docs/buildmaster/administration-agents-and-infrastructure/buildmaster-servers" to="/docs/buildmaster/infrastructure/buildmaster-servers" />
+  <redirect from="/docs/buildmaster/administration-agents-and-infrastructure/environments" to="/docs/buildmaster/infrastructure/environments" />
+  <redirect from="/docs/buildmaster/administration-agents-and-infrastructure/server-roles" to="/docs/buildmaster/infrastructure/server-roles" />
+  <redirect from="/docs/buildmaster/administration-agents-and-infrastructure/sync" to="/docs/buildmaster/infrastructure/sync" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery" to="/docs/buildmaster/deployment-cd" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files" to="/docs/buildmaster/deployment-cd/configuration-files" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-databases" to="/docs/buildmaster/deployment-cd/databases" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-rollback" to="/docs/buildmaster/deployment-cd/rollback" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-ciserver-import" to="/docs/buildmaster/deployment-cd/ciserver-integration" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals" to="/docs/buildmaster/deployment-cd/gates-approvals" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-automated-checks" to="/docs/buildmaster/deployment-cd/gates-approvals/automated-checks" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-deployment-windows" to="/docs/buildmaster/deployment-cd/gates-approvals/deployment-windows" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-user-approvals" to="/docs/buildmaster/deployment-cd/gates-approvals/user-approvals" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/how-to-create-limited-deployment-windows-in-buildmaster" to="/docs/buildmaster/deployment-cd/gates-approvals/how-to-limited-deployment-windows" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/how-to-set-up-manual-approval-in-buildmaster" to="/docs/buildmaster/deployment-cd/gates-approvals/how-to-manual-approvals" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-patterns" to="/docs/buildmaster/deployment-cd/deployment-patterns" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-patterns/buildmaster-ci-cd-deployment-patterns-blue-green" to="/docs/buildmaster/deployment-cd/deployment-patterns/blue-green" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines" to="/docs/buildmaster/deployment-cd/pipelines" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines/buildmaster-pipeline-best-practices" to="/docs/buildmaster/deployment-cd/pipelines/best-practices" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines/buildmaster-pipeline-event-listeners" to="/docs/buildmaster/deployment-cd/pipelines/event-listeners" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-manual-deployment-steps" to="/docs/buildmaster/deployment-cd/manual-deployment" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-manual-deployment-steps/buildmaster-howto-manual-steps" to="/docs/buildmaster/deployment-cd/manual-deployment/howto-manual-steps" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts" to="/docs/buildmaster/deployment-cd/deployment-scripts" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-artifacts-to-file-share-script" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-artifacts-to-file-share" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-artifacts-to-proget" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-artifacts-to-proget" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-azure-web-app" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-azure-web-app" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-iis-site-script-template" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-iis-site" />
+  <redirect from="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-windows-service-script" to="/docs/buildmaster/deployment-cd/deployment-scripts/deploy-windows-service" />
+  <redirect from="/docs/buildmaster/configuring-for-your-team" to="/docs/buildmaster/configuring-team" />
+  <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-notifications" to="/docs/buildmaster/configuring-team/notifications" />
+  <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials" to="/docs/buildmaster/configuring-team/credentials-resources" />
+  <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security" to="/docs/buildmaster/configuring-team/security" />
+  <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security/buildmaster-administration-security-creating-tasks" to="/docs/buildmaster/configuring-team/security/creating-tasks" />
+  <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security/buildmaster-administration-security-preventing-restricted" to="/docs/buildmaster/configuring-team/security/preventing-deployment" />
+  <redirect from="/docs/buildmaster/modeling-your-application" to="/docs/buildmaster/applications-releases" />
+  <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts" to="/docs/buildmaster/applications-releases/applications" />
+  <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-applications-concepts-backup-restore" to="/docs/buildmaster/applications-releases/applications/backup-restore" />
+  <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-howto-build-and-deploy-an-aspnet-mvc-application" to="/docs/buildmaster/applications-releases/applications/howto-aspnet-mvc-application" />
+  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases" to="/docs/buildmaster/applications-releases/releases" />
+  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases/buildmaster-applications-releases-calendars" to="/docs/buildmaster/applications-releases/releases/calendars" />
+  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases/buildmaster-applications-releases-notes" to="/docs/buildmaster/applications-releases/releases/release-notes" />
+  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases/howto-multi-cadence" to="/docs/buildmaster/applications-releases/releases/howto-multi-cadence" />
+  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-applications-issue-tracking" to="/docs/buildmaster/applications-releases/issue-tracking" />
+  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-applications-issue-tracking/buildmaster-applications-creating-issues-automatically" to="/docs/buildmaster/applications-releases/issue-tracking/creating-issues-automatically" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-node-js" to="/docs/buildmaster/development-platforms/node-js" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-php" to="/docs/buildmaster/development-platforms/php" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-python" to="/docs/buildmaster/development-platforms/python" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-wordpress" to="/docs/buildmaster/development-platforms/wordpress" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet" to="/docs/buildmaster/development-platforms/dotnet" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-asp-net" to="/docs/buildmaster/development-platforms/dotnet/asp-net" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-console-app" to="/docs/buildmaster/development-platforms/dotnet/console-app" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-core" to="/docs/buildmaster/development-platforms/dotnet/core" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-entity-framework" to="/docs/buildmaster/development-platforms/dotnet/entity-framework" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-fxcop" to="/docs/buildmaster/development-platforms/dotnet/fxcop" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-nuget" to="/docs/buildmaster/development-platforms/dotnet/nuget" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-nunit" to="/docs/buildmaster/development-platforms/dotnet/nunit" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-vstest" to="/docs/buildmaster/development-platforms/dotnet/vstest" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-web-deploy" to="/docs/buildmaster/development-platforms/dotnet/web-deploy" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dotnet-test" to="/docs/buildmaster/development-platforms/dotnet/tests" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java" to="/docs/buildmaster/development-platforms/java" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-ant" to="/docs/buildmaster/development-platforms/java/ant" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-gradle" to="/docs/buildmaster/development-platforms/java/gradle" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-jetty" to="/docs/buildmaster/development-platforms/java/jetty" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-junit" to="/docs/buildmaster/development-platforms/java/junit" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-maven" to="/docs/buildmaster/development-platforms/java/maven" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-scala" to="/docs/buildmaster/development-platforms/java/scala" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-wildfly" to="/docs/buildmaster/development-platforms/java/wildfly" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine" to="/docs/buildmaster/scripting" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-otterscript-overview" to="/docs/buildmaster/scripting/otterscript-overview" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-scripting-augmented-help" to="/docs/buildmaster/scripting/augmented-help" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-scripting-other" to="/docs/buildmaster/scripting/other" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-scripting-powershell" to="/docs/buildmaster/scripting/powershell" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-scripts" to="/docs/buildmaster/scripting/scripts" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-variables" to="/docs/buildmaster/scripting/variables" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variable-prompts" to="/docs/buildmaster/scripting/variables/prompts" />
+  <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variables-customizing-display" to="/docs/buildmaster/scripting/variables/customizing-display" />
+  <redirect from="/docs/buildmaster/tools-service-integrations" to="/docs/buildmaster/integrations" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-bitbucket" to="/docs/buildmaster/integrations/bitbucket" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-gitea" to="/docs/buildmaster/integrations/gitea" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-gitlab" to="/docs/buildmaster/integrations/gitlab" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jenkins" to="/docs/buildmaster/integrations/jenkins" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jira" to="/docs/buildmaster/integrations/jira" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-subversion" to="/docs/buildmaster/integrations/subversion" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-teamcity" to="/docs/buildmaster/integrations/teamcity" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-teams" to="/docs/buildmaster/integrations/teams" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-youtrack" to="/docs/buildmaster/integrations/youtrack" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-azure-devops" to="/docs/buildmaster/integrations/azure-devops" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-azure-devops/buildmaster-integrations-azure-devops-importing-builds" to="/docs/buildmaster/integrations/azure-devops/importing-builds" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-azure-devops/buildmaster-integrations-azure-devops-issues" to="/docs/buildmaster/integrations/azure-devops/issues" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-github" to="/docs/buildmaster/integrations/github" />
+  <redirect from="/docs/buildmaster/tools-service-integrations/buildmaster-integrations-github/buildmaster-integrations-github-issues" to="/docs/buildmaster/integrations/github/issues" />
+  <redirect from="/docs/buildmaster/deployment-targets/azure/azure" to="/docs/buildmaster/deployment-targets/azure/app-services" />
+  <redirect from="/docs/buildmaster/deployment-targets/azure/buildmaster-azure-howto-connect" to="/docs/buildmaster/deployment-targets/azure/howto-connect" />
+  <redirect from="/docs/buildmaster/reference/api/buildmaster-administration-security-api-keys" to="/docs/buildmaster/reference/api/access-keys" />
+  <redirect from="/docs/buildmaster/reference/api/buildmaster-ci-cd-continuous-integration-importing-builds-trigger-via-api" to="/docs/buildmaster/reference/api/howto-trigger-via-api" />
+  <redirect from="/docs/otter/reference/api/buildmaster-ci-cd-continuous-integration-server-badges" to="/docs/buildmaster/reference/api/badges" />
+  <redirect from="/docs/buildmaster/reference/api/buildmaster-appmanagement-api" to="/docs/buildmaster/reference/api/appmanagement" />
+  <redirect from="/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-clone" to="/docs/buildmaster/reference/api/appmanagement/clone" />
+  <redirect from="/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-create" to="/docs/buildmaster/reference/api/appmanagement/create" />
+  <redirect from="/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-import" to="/docs/buildmaster/reference/api/appmanagement/import" />
+  <redirect from="/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-list" to="/docs/buildmaster/reference/api/appmanagement/list" />
+  <redirect from="/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-purge" to="/docs/buildmaster/reference/api/appmanagement/purge" />
+  <redirect from="/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-update" to="/docs/buildmaster/reference/api/appmanagement/update" />
+  <redirect from="/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-releases-create" to="/docs/buildmaster/reference/api/release-and-build/releases-create" />
+  <redirect from="/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-releases-restore" to="/docs/buildmaster/reference/api/release-and-build/releases-restore" />
+  <redirect from="/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-releases-get" to="/docs/buildmaster/reference/api/release-and-build/releases-get" />
+  <redirect from="/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-releases-cancel" to="/docs/buildmaster/reference/api/release-and-build/releases-cancel" />
+  <redirect from="/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-deployments-get" to="/docs/buildmaster/reference/api/release-and-build/deployments-get" />
+  <redirect from="/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-builds-create" to="/docs/buildmaster/reference/api/release-and-build/builds-create" />
+  <redirect from="/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-builds-deploy" to="/docs/buildmaster/reference/api/release-and-build/builds-deploy" />
+  <redirect from="/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-builds-reject" to="/docs/buildmaster/reference/api/release-and-build/builds-reject" />
+  <redirect from="/docs/buildmaster/reference/api/release-and-build/buildmaster-buildrelease-builds-get" to="/docs/buildmaster/reference/api/release-and-build/builds-get" />
+  <redirect from="/docs/buildmaster/installation-maintenance/buildmaster-installation-guide" to="/docs/buildmaster/installation-maintenance/installation-guide" />
+  <redirect from="/docs/buildmaster/installation-maintenance/buildmaster-migrating-instance-to-new-server" to="/docs/buildmaster/installation-maintenance/migrating-instance-to-new-server" />
+  <redirect from="/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v5/buildmaster-installation-and-maintenance-legacy-features-and-migration-upgrading-from-buildmaster-v5" to="/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v5/permission-updates" />
+  <redirect from="/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v3-and-v4/buildmaster-upgrading-to-v4-agents-upgrade" to="/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v3-and-v4/agents-upgrade" />
+  <!--End of BuildMaster Docs Redirects-->
 </redirects>
+
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
