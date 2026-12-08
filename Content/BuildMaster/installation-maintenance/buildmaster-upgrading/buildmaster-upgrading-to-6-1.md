@@ -1,6 +1,7 @@
 ---
 title: "Upgrading to BuildMaster 6.1"
 nav-title: "BuildMaster 6.1 (2018)"
+order: 89
 ---
 
 :::(warning) (Applies to BuildMaster v5 to v6.0 Only)
