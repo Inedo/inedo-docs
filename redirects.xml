@@ -1453,7 +1453,7 @@
   <redirect from="/docs/buildmaster/installation-maintenance/buildmaster-migrating-instance-to-new-server" to="/docs/buildmaster/installation-maintenance/migrating-instance-to-new-server" />
   <redirect from="/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v5/buildmaster-installation-and-maintenance-legacy-features-and-migration-upgrading-from-buildmaster-v5" to="/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v5/permission-updates" />
   <redirect from="/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v3-and-v4/buildmaster-upgrading-to-v4-agents-upgrade" to="/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v3-and-v4/agents-upgrade" />
-  <!--End of BuildMaster Docs Redirects-->
+  <!--End of BuildMaster Docs Redirects (Revised on 12/2026)-->
 </redirects>
 
 
