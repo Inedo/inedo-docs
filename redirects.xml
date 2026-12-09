@@ -845,7 +845,6 @@
   <redirect from="/docs/buildmaster/global-components/event-listeners" to="/docs/buildmaster/administration/notifications" modified="7/18/2024 2:59:32 PM" />
   <redirect from="/docs/buildmaster/global-components/resource-credentials" to="/docs/buildmaster/administration/resource-credentials" modified="7/18/2024 2:59:32 PM" />
   <redirect from="/docs/buildmaster/global-components/value-renderers" to="/docs/buildmaster/administration/value-renderers" modified="7/18/2024 2:59:32 PM" />
-  <redirect from="/docs/buildmaster/infrastructure/server-roles" to="/docs/buildmaster/administration/agents-and-infrastructure/server-roles" modified="7/18/2024 2:59:32 PM" />
   <redirect from="/docs/buildmaster/infrastructure/servers" to="/docs/buildmaster/administration/agents-and-infrastructure/servers" modified="7/18/2024 2:59:32 PM" />
   <redirect from="/docs/buildmaster/installation" to="/docs/buildmaster/installation-and-maintenance" modified="7/18/2024 2:59:32 PM" />
   <redirect from="/docs/buildmaster/installation/architecture" to="/docs/buildmaster/installation-and-maintenance/architecture" modified="7/18/2024 2:59:32 PM" />
