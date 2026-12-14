@@ -84,7 +84,7 @@ However, the `dotnet.exe` CLI will automatically restore NuGet packages at build
 
 Unit tests for .NET Core applications are normally executed using the [`dotnet test`](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-test) command. Alternatively, there is a [`dotnet vstest`](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-vstest) command that executes the VSTest.Console application under-the-hood.
 
-In order to view individual test results via BuildMaster, [VSTest](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-vstest) should be used. An example operation to execute and capture unit test results against a compiled library is as follows:
+In order to view individual test results via BuildMaster, [VSTest](/docs/buildmaster/development-platforms/dotnet/vstest) should be used. An example operation to execute and capture unit test results against a compiled library is as follows:
 
 ```
 WindowsSdk::Execute-VSTest

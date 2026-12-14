@@ -71,7 +71,7 @@ If you are using Operating System dependant code and/or libraries, you may also 
 
 #### Testing the Build
 
-Once your project or solution is compiled, BuildMaster can run [unit tests](/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests) or other automated tests against the build using [VSTest](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-vstest), [NUnit](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-nunit), or any other testing framework.
+Once your project or solution is compiled, BuildMaster can run [unit tests](/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests) or other automated tests against the build using [VSTest](/docs/buildmaster/development-platforms/dotnet/vstest), [NUnit](/docs/buildmaster/development-platforms/dotnet/nunit), or any other testing framework.
 
 #### Capturing the Build Output for Deployment
 

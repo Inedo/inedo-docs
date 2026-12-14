@@ -114,7 +114,7 @@ This will essentially call `nuget.exe install`, and instruct it to look for a `p
 
 #### Unit Tests
 
-Unit tests for ASP.NET applications are handled by [VSTest](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-vstest). An example operation to execute and capture unit test results is as follows:
+Unit tests for ASP.NET applications are handled by [VSTest](/docs/buildmaster/development-platforms/dotnet/vstest). An example operation to execute and capture unit test results is as follows:
 
 ```
 WindowsSdk::Execute-VSTest
@@ -125,4 +125,4 @@ WindowsSdk::Execute-VSTest
 
 ## Creating a Deploy Script for ASP.NET
 
-While ASP.NET applications can be hosted on a variety of web servers, Microsoft's Internet Information Services (IIS) is the most common. See our [Deploy IIS Site Script Template](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts/buildmaster-deploy-iis-site-script-template) or our [Deploying an IIS Website](/docs/buildmaster/deployment-targets/windows/iis) to learn how to accomplish this with BuildMaster.
+While ASP.NET applications can be hosted on a variety of web servers, Microsoft's Internet Information Services (IIS) is the most common. See our [Deploy IIS Site Script Template](/docs/buildmaster/deployment-cd/deployment-scripts/deploy-iis-site) or our [Deploying an IIS Website](/docs/buildmaster/deployment-targets/windows/iis) to learn how to accomplish this with BuildMaster.
