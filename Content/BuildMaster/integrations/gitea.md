@@ -22,7 +22,7 @@ The Gitea repository will then be [synchronized to your server](/docs/buildmaste
 
 ### Editing a Gitea Connection 
 
-You can edit these items directly to enable advanced scenarios (such as a shared repository) by clicking view all on the Settings page, or by going to Admin > Credentials & Resources.  See [Credentials & Resources](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials) to learn more.
+You can edit these items directly to enable advanced scenarios (such as a shared repository) by clicking view all on the Settings page, or by going to Admin > Credentials & Resources.  See [Credentials & Resources](/docs/buildmaster/configuring-team/credentials-resources) to learn more.
 
 ## Generating a Gitea Personal Access Token
 

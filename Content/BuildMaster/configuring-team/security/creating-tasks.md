@@ -103,7 +103,7 @@ This could provide transitive access to connected systems, so be very careful wh
 :::
 
 ### Credentials: View Passwords<sup>A E</sup>
-View Passwords will allow users to view sensitive (encrypted) fields on [resource credentials](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials).
+View Passwords will allow users to view sensitive (encrypted) fields on [resource credentials](/docs/buildmaster/configuring-team/credentials-resources).
 
 :::  (info) 
 This attribute primarily exists to allow some users to view credentials only associated with certain environments.
@@ -120,7 +120,7 @@ This can provide transitive access to all connected servers and should be grante
 
 ### Pipelines: Manage<sup>A</sup>
 
-This allows users to create, edit, and delete [pipelines](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines). This provides transitive access to deploy to force packages to environments, as a user can simply edit a pipeline to remove any gates or deployment windows.
+This allows users to create, edit, and delete [pipelines](/docs/buildmaster/deployment-cd/pipelines). This provides transitive access to deploy to force packages to environments, as a user can simply edit a pipeline to remove any gates or deployment windows.
 
 
 ### Releases: Manage<sup>A</sup>

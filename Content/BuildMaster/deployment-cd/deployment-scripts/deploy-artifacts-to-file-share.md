@@ -22,7 +22,7 @@ To add this script template to your application, navigate to Scripts, click  "Ad
 This article will discuss how these options work in the deployment process.
 
 ## Deploying Artifact
-First, the script template will deploy an artifact to the specified path, such as `C:\Apps\MyApp` or `/var/Apps/MyApp`. To reduce deployment time, an incremental deployment approach will copy only the files that changed. A file is considered to be changed if the file size or last-modified-on date is different. To learn more, see [Build Artifacts](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) for more details.
+First, the script template will deploy an artifact to the specified path, such as `C:\Apps\MyApp` or `/var/Apps/MyApp`. To reduce deployment time, an incremental deployment approach will copy only the files that changed. A file is considered to be changed if the file size or last-modified-on date is different. To learn more, see [Build Artifacts](/docs/buildmaster/builds-and-ci/artifacts) for more details.
 
 ### Deploying as as Zip file
 If you check the "Deploy as zip file" option, the artifact files can be deployed as a zip file instead. You can specify a name if you'd like, such as `MyApp-$ReleaseNumber.$BuildNumber.zip`. This option is particularly useful when archiving releases on a share drive for deployment with another tool, sending to end-users, etc.

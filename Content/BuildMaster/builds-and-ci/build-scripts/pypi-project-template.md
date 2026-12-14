@@ -77,7 +77,7 @@ This step uses the `ProGet::Scan` operation with the `Project` parameter set to 
 :::
 
 ## Capturing Build Artifacts
-As the last step, BuildMaster will [capture artifacts](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) from a path within the working directory that you specify. These are the files that you will deploy later.
+As the last step, BuildMaster will [capture artifacts](/docs/buildmaster/builds-and-ci/artifacts) from a path within the working directory that you specify. These are the files that you will deploy later.
 
  
  ### Finding the Right Subpath
@@ -87,7 +87,7 @@ As the last step, BuildMaster will [capture artifacts](/docs/buildmaster/builds-
  3. Find the subpath you want within the artifact
  4. Enter that in the "Capture artifacts from:"
 
-The build artifact going forward will only contain those files. To learn about more options with artifacts, see the [Build Artifacts](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) documentation.
+The build artifact going forward will only contain those files. To learn about more options with artifacts, see the [Build Artifacts](/docs/buildmaster/builds-and-ci/artifacts) documentation.
 
 :::(Info) (🛠 OtterScript Notes)
 This step uses the `Create-Artifact` operation, with the parameters depending on the options you've entered.

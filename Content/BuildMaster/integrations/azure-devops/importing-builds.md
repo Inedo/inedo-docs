@@ -33,7 +33,7 @@ If your instance doesn't have Internet access, you can [manually install the Azu
 
 ## Connecting to Azure DevOps Using Resource Credentials 
 
-An Azure DevOps [Resource Credential](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials) is used to connect BuildMaster to Azure DevOps at the instance level, but also supports connections on a "team project collection" level. These credentials are effectively a username and [personal access token](https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops), so we recommend creating a specific account with the minimum amount of privileges required to interact with Azure DevOps, typically the permissions to the projects that will be integrated with BuildMaster.
+An Azure DevOps [Resource Credential](/docs/buildmaster/configuring-team/credentials-resources) is used to connect BuildMaster to Azure DevOps at the instance level, but also supports connections on a "team project collection" level. These credentials are effectively a username and [personal access token](https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops), so we recommend creating a specific account with the minimum amount of privileges required to interact with Azure DevOps, typically the permissions to the projects that will be integrated with BuildMaster.
 
 To connect to a standalone instance of Azure DevOps (i.e., Azure DevOps Server), make sure the instance URL of the resource credentials is configured to the hostname for your installation, for example: `https://azure-server.apps.corp`
 

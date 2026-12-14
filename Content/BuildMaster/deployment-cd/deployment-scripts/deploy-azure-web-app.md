@@ -47,7 +47,7 @@ The `Azure::Stop-AzureWebApp` operation will execute with the web app name as th
 
 ## Deploying Artifact
 
-The script template will deploy an artifact as a zip file to the working directory.  This is due to how `az.exe` deploys an application to an Azure Web App.  To learn more, see [Build Artifacts](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) for more details.
+The script template will deploy an artifact as a zip file to the working directory.  This is due to how `az.exe` deploys an application to an Azure Web App.  To learn more, see [Build Artifacts](/docs/buildmaster/builds-and-ci/artifacts) for more details.
 
 ### Additional Artifact Options
 On the "Deploy Artifact Options" tab, there is a field you can set:

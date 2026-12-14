@@ -18,7 +18,7 @@ We've built a number of application templates to help get you started, from `Git
 
 ### Templates Package Source 
 
-Behind the scenes, the Create New Application page uses a [package source](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) named `Templates` to retrieve a list of available templates. You can change this package source to a feed into your instance of ProGet and use a connector to mix-and-match Inedo-provided templates with your own.
+Behind the scenes, the Create New Application page uses a [package source](/docs/buildmaster/builds-and-ci/artifacts) named `Templates` to retrieve a list of available templates. You can change this package source to a feed into your instance of ProGet and use a connector to mix-and-match Inedo-provided templates with your own.
 
 ### Creating Your Own Templates
 To create your own application, simply go to the Advanced Settings Tab in your application and export as a template. This requires that you configure your `Templates` package source to be an instance of ProGet that BuildMaster can publish packages to.

@@ -24,7 +24,7 @@ After setting your application name, your TeamCity project will then be synchron
 
 ### Editing a TeamCity Connection
 
-You can edit these items directly to enable advanced scenarios (such as a shared project) by clicking view all on the Settings page, or by going to Admin > Credentials & Resources.  See [Credentials & Resources](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials) to learn more.
+You can edit these items directly to enable advanced scenarios (such as a shared project) by clicking view all on the Settings page, or by going to Admin > Credentials & Resources.  See [Credentials & Resources](/docs/buildmaster/configuring-team/credentials-resources) to learn more.
 
 ## Browsing TeamCity Builds
 After adding a TeamCity project to an application, you will be be able to browse TeamCity builds and quickly import artifacts for later deployment. Simply click on the "TeamCity" tab to see recent builds and their status:
@@ -125,7 +125,7 @@ TeamCity::Import-Artifacts
 This example will also pass the `buildType=release` as an additional parameter.
 
 ## Pipeline: Import & Deploy TeamCity Artifacts
-BuildMaster can support a wide variety of workflows through the use of [pipelines](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines). To help guide you through deploying your CI build, BuildMaster includes an Import & Deploy Artifacts pipeline.  
+BuildMaster can support a wide variety of workflows through the use of [pipelines](/docs/buildmaster/deployment-cd/pipelines). To help guide you through deploying your CI build, BuildMaster includes an Import & Deploy Artifacts pipeline.  
 
 To learn more about this, see [Pipeline: Import & Deploy Artifacts](#pipeline-import-deploy-artifacts).
 

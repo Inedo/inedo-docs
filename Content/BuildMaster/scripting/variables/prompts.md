@@ -3,7 +3,7 @@ title: "Variable Prompts (Templates)"
 order: 1
 ---
 
-Variable Prompts help you create reusable [scripts](/docs/buildmaster/otterscript-execution-engine/buildmaster-scripts) and flexible [pipelines](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines) by prompting users for variable values at different parts of the process. These prompts include descriptions, help text, dropdowns, checkbox inputs, and more.
+Variable Prompts help you create reusable [scripts](/docs/buildmaster/otterscript-execution-engine/buildmaster-scripts) and flexible [pipelines](/docs/buildmaster/deployment-cd/pipelines) by prompting users for variable values at different parts of the process. These prompts include descriptions, help text, dropdowns, checkbox inputs, and more.
 
 For example, when creating a new build, your pipeline can prompt `$RunSelenium`, `$EmbeddedKey`, and `$DatabaseVersion` and give the user guidance on what values to enter:
 
@@ -108,4 +108,4 @@ You can control how a variable is displayed (rendered) on the Build Overview and
 * **Obscure the value of this variable from casual viewing** will display `(hidden)` instead of the value that was entered in the prompt
 * **Customize the rendering (display) of the value of this variable** allows you to enter HTML to display the value however you'd like; see [Customizing how variables are displayed (rendered)](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variables-customizing-display) to learn more
 
-Note that the Obscure option is not intended as a security feature and you should not use this to store important secrets. Instead, you can use [Secure Credentials](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials).
+Note that the Obscure option is not intended as a security feature and you should not use this to store important secrets. Instead, you can use [Secure Credentials](/docs/buildmaster/configuring-team/credentials-resources).

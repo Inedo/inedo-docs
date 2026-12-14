@@ -13,7 +13,7 @@ BuildMaster uses scripts that you create to build and deploy your applications a
 
 BuildMaster also supports other scripting languages—PowerShell, Bash (Shell), Windows Batch and Python—which means you can reuse your existing scripts and use them in the same way. Regardless of the type of script or how you edit it, scripts are versioned in BuildMaster and can even be stored in an external Git repository. See [Rafts & Git Storage](/docs/otter/scripting-in-otter/otter-rafts-and-git-storage) to learn more.
 
-Scripts are typically run in a [pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines), and are targeted against one or more servers. But BuildMaster can run scripts in other contexts as well, such as:
+Scripts are typically run in a [pipeline](/docs/buildmaster/deployment-cd/pipelines), and are targeted against one or more servers. But BuildMaster can run scripts in other contexts as well, such as:
 * Create or deploy builds without a pipeline
 * After a commit is detected in a Git or other source control repository
 * On a regular basis, as a scheduled job

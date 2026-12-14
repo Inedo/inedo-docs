@@ -45,7 +45,7 @@ Each of the four template variable types can be configured in different ways, bu
 
 * **Initial value** - the pre-filled value that will appear in a rendered variable prompt
 * **Required** - indicates that a value must be present to proceed with version/build creation or to perform deployment
-* **Obscure the value of this variable from casual viewing** - indicates that a corresponding release or build variable is hidden from UI when it is created and requires additional editing permissions to view it. Note that this is not a means to "secure" a variable value, which is handled by [Resource Credentials](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials).
+* **Obscure the value of this variable from casual viewing** - indicates that a corresponding release or build variable is hidden from UI when it is created and requires additional editing permissions to view it. Note that this is not a means to "secure" a variable value, which is handled by [Resource Credentials](/docs/buildmaster/configuring-team/credentials-resources).
 
 ## Creating a Release Template
 

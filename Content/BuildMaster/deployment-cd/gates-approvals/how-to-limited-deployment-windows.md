@@ -4,7 +4,7 @@ order: 4
 hidden: true
 ---
 
-When working with a deployment [pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines), creating restricted deployment windows allow you to control when stages of the pipeline are deployed. These windows are typically scheduled during periods of lower user activity or business impact, such as weekends or late-night hours.
+When working with a deployment [pipeline](/docs/buildmaster/deployment-cd/pipelines), creating restricted deployment windows allow you to control when stages of the pipeline are deployed. These windows are typically scheduled during periods of lower user activity or business impact, such as weekends or late-night hours.
 
 This guide shows how to add a restricted deployment window in BuildMaster, in a scenario where we are ShopExpress, an e-commerce business who wish to implement a restricted deployment window for weekly routine maintenance at the production stage from 3am to 4am on a Wednesday when customer traffic is at a minimum.
 

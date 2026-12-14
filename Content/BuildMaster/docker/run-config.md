@@ -3,7 +3,7 @@ title: "Deployment With Docker Run Config"
 order: 3
 ---
 
-Like most software, containerized applications should use a repeatable release process (i.e., a [pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines)) that can deploy containers across multiple testing and production environments.
+Like most software, containerized applications should use a repeatable release process (i.e., a [pipeline](/docs/buildmaster/deployment-cd/pipelines)) that can deploy containers across multiple testing and production environments.
 
 BuildMaster's Docker Run Config and Docker Deployment Operations make it easy to tag and push container images, as well as stop  and start containers using sensitive, environment-specific configuration.
 

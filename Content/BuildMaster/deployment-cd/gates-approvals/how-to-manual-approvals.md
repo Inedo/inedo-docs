@@ -4,7 +4,7 @@ order: 5
 hidden: true
 ---
 
-When working with a deployment [pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines), adding manual approval to stages in the pipeline allows for greater reliability by involving human review and authorization.
+When working with a deployment [pipeline](/docs/buildmaster/deployment-cd/pipelines), adding manual approval to stages in the pipeline allows for greater reliability by involving human review and authorization.
 
 :::(Info) (⚙️ Manual Approval in Action: GlobalFinance)
 *This article uses a scenario to help illustrate the feature.*

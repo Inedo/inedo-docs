@@ -15,7 +15,7 @@ BuildMaster has a handful of common built-in event listeners.
 
 ![Event Listeners](/resources/docs/event-listeners.png){height="" width="50%"}
 
-Event listeners can be added either as a post deployment step in a [pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines){target="_blank"} or specific to user via the <em>My Event Listener</em> user drop down.
+Event listeners can be added either as a post deployment step in a [pipeline](/docs/buildmaster/deployment-cd/pipelines){target="_blank"} or specific to user via the <em>My Event Listener</em> user drop down.
 
 ![My Event Listeners](/resources/docs/event-listeners-myevents.png){height="" width="50%"}
 

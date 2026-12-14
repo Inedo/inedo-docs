@@ -53,7 +53,7 @@ See [Manual Synchronization](/docs/buildmaster/modeling-your-applications/buildm
 
 Once you've [connected BuildMaster to Jira](#connecting), the next step should be ensuring that releases with unclosed or unresolved issues aren't deployed. This is an incredibly important part of "pushing left," making sure that problems are caught earlier in the CI/CD process where they are cheaper and faster to repair and are less damaging to the business.
 
-This can be done by configuring one of two automated checks on your [release pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines) that will prevent builds from being deployed to a particular stage unless all issues are closed. You can also permit builds to move forward after a certain status such as "Resolved" appears. Prior to deployment, these approvals will evaluate each issue associated with the release and block the deployment if the approval is not met or is unresolved. 
+This can be done by configuring one of two automated checks on your [release pipeline](/docs/buildmaster/deployment-cd/pipelines) that will prevent builds from being deployed to a particular stage unless all issues are closed. You can also permit builds to move forward after a certain status such as "Resolved" appears. Prior to deployment, these approvals will evaluate each issue associated with the release and block the deployment if the approval is not met or is unresolved. 
 
 BuildMaster supports two automated checks out of the box, checks that can be used without further configuration once Jira is set up to [associate issues](#issue-source). These use the following [automated checks](/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-automated-checks):
 
@@ -132,9 +132,9 @@ You'll need to install the Jira extension by navigating to the *Admin* > *Extens
 
 If your instance doesn't have Internet access, you can [manually install the Jira extension](/docs/buildmaster/reference/extensions#manual-install) after downloading the [Jira Extension Package](https://proget.inedo.com/feeds/Extensions/inedox/Jira).
 
-Prior to Issue Tracker Projects, a combination of Issue Sources and [Resource Credentials](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials) are used to connect BuildMaster to Jira. Installing the Jira extension will allow you to create a:
+Prior to Issue Tracker Projects, a combination of Issue Sources and [Resource Credentials](/docs/buildmaster/configuring-team/credentials-resources) are used to connect BuildMaster to Jira. Installing the Jira extension will allow you to create a:
 
- - [Resource Credential](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials) that contains a server URL and username/password to connect to your Jira server
+ - [Resource Credential](/docs/buildmaster/configuring-team/credentials-resources) that contains a server URL and username/password to connect to your Jira server
    - To connect, the Jira server URL is required, which for hosted installations follows the format: `https://jira.internal.corp`
  - Issue Source that identifies which Jira issues belong in which [BuildMaster release](/docs/buildmaster/modeling-your-applications/buildmaster-releases) as [outlined below](#issue-source)
 

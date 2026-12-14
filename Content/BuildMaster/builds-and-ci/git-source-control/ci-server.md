@@ -31,7 +31,7 @@ You'll be prompted to enter an application Name, Description, and select Options
 ![buildmaster-new-application-blank](/resources/docs/buildmaster-new-application-blank.png){height="" width="50%"}
 
 ### 3. Add a Source Control Connection
-BuildMaster uses a combination of [Secure Resources and Secure Credentials](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials) to connect to source control repositories.
+BuildMaster uses a combination of [Secure Resources and Secure Credentials](/docs/buildmaster/configuring-team/credentials-resources) to connect to source control repositories.
 
 The Secure Resource contains information about your repository (such as the SVN URL or your TFVC Team Project Collection url), while the Secure Credentials contain your account information (such as a username and password or authorization token).
 
@@ -104,7 +104,7 @@ Create-Artifact();
 ```
 
 ### 5. Test Your Build Script & Source Control Connection
-To run the build script, Navigate to Builds > Create New Build. Once the build is complete, your [build artifacts](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) should mirror the files in the path you selected in your source control repository.
+To run the build script, Navigate to Builds > Create New Build. Once the build is complete, your [build artifacts](/docs/buildmaster/builds-and-ci/artifacts) should mirror the files in the path you selected in your source control repository.
 
 ### 6. Add a Tag/Label  Script (Optional)
 After your code has been deployed to production, it's a good idea to "tag" "the deployed code (i.e. revision, change set, etc.) with the release and build number. This makes it easier to find the exact code that is in production and to compare it to previous production deployments.
@@ -148,7 +148,7 @@ From here, you can set the application up like any other:
 
 1. Modify your [build script](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts) to compile and test your code
 2. Modify your [deployment script](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts) (or use a new script template) to deploy your artifacts
-3. Modify your [pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines) to model your process
+3. Modify your [pipeline](/docs/buildmaster/deployment-cd/pipelines) to model your process
 
 If you use branches (or different subfolders) in your source control repository, you can add [variable prompts](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variable-prompts) that users will have to select at build time.
 

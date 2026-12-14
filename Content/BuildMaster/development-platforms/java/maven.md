@@ -10,7 +10,7 @@ BuildMaster can help you build your Maven-based Java projects, which you can the
 [Maven](https://maven.apache.org/) is a command-line tool that's used to compile Java projects and package them into an artifact (JAR, WAR, EAR, etc.). It's used by all of the major IDEs (Eclipse, Netbeans, IntelliJ), as well as BuildMaster. 
 :::
 
-This article focuses primarily on how to work with Maven in your [build script](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts), so that you can create the artifacts you need to deploy later on in your [pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines).
+This article focuses primarily on how to work with Maven in your [build script](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts), so that you can create the artifacts you need to deploy later on in your [pipeline](/docs/buildmaster/deployment-cd/pipelines).
 
 ## Installing and Configuring Maven
 Before building your Maven project using BuildMaster, you'll need to make sure that both [Maven is installed](https://maven.apache.org/install.html) *and* the appropriate JDK is installed on your build server.

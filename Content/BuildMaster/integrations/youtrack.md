@@ -29,7 +29,7 @@ If your instance doesn't have Internet access, you can [manually install the You
 
 ## Connecting to YouTrack
 
-A combination of Issue Sources and [Credentials & Resources](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials) are used to connect BuildMaster to YouTrack.
+A combination of Issue Sources and [Credentials & Resources](/docs/buildmaster/configuring-team/credentials-resources) are used to connect BuildMaster to YouTrack.
 
 Installing the YouTrack extension allows you to:
  - YouTrack Instance Secure Resource, which contains a server URL to your YouTrack server
@@ -81,7 +81,7 @@ See [Manual Synchronization](/docs/buildmaster/modeling-your-applications/buildm
 
 Once you've [connected BuildMaster to YouTrack](#connecting), the next step should be to ensure that versions with unresolved or uncompleted issues aren't deployed. This is an incredibly important part of "pushing left", ensuring that issues are caught earlier in the CI/CD process where they're cheaper and faster to fix, and less damaging to the business.
 
-This can be done configuring one of two automatic checks in your [release pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines) that prevent builds from being deployed at a particular stage until all issues are closed. You can also allow builds to be deployed only after a certain status, such as Resolved, is indicated. Before deployment, these approvals will evaluate any issue associated with the release and block deployment if the approval is not met or unresolved.
+This can be done configuring one of two automatic checks in your [release pipeline](/docs/buildmaster/deployment-cd/pipelines) that prevent builds from being deployed at a particular stage until all issues are closed. You can also allow builds to be deployed only after a certain status, such as Resolved, is indicated. Before deployment, these approvals will evaluate any issue associated with the release and block deployment if the approval is not met or unresolved.
 
 BuildMaster natively supports two automated checks that can be used without further configuration once YouTrack is set up to [associate issues](#issue-source) with the following [automated checks](/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-automated-checks):
 

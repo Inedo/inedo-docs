@@ -16,7 +16,7 @@ This article will walk through how to automate the build and deployment of a .NE
 
 .NET Console Applications are generally easy to create and build but distributing them within your organization in a consistent manner can be challenging. This is because they tend to not be changed very frequently and are often manually deployed to a share drive, published to an internal website, posted in Slack or even send via email.
 
-This is where an automated, repeatable process (i.e. a [pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines)) will help. BuildMaster includes several pipeline templates, but you'll likely want to customize one to have fewer stages. 
+This is where an automated, repeatable process (i.e. a [pipeline](/docs/buildmaster/deployment-cd/pipelines)) will help. BuildMaster includes several pipeline templates, but you'll likely want to customize one to have fewer stages. 
 
 For example, a two-stage, "Build > Distribute" pipeline may be all that you need.
 
@@ -77,7 +77,7 @@ Once your project or solution is compiled, BuildMaster can run [unit tests](/doc
 
 After compilation of a console application is completed, the output is usually an .exe file on Windows. This .exe file can be captured into a file for future deployment using the `Create-Artifact` operation. 
 
-See [Build Artifacts](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) to learn more.
+See [Build Artifacts](/docs/buildmaster/builds-and-ci/artifacts) to learn more.
 
 ## Creating a Deploy Script	
 The most common way to distribute a console application is by deploying it to a network drive. This can easily be done with a [Deployment Script Template](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts) or by using OtterScript operations directly.  

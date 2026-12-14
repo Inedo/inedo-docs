@@ -14,7 +14,7 @@ ASP.NET MVC is the most popular web framework for .NET, allowing developers to c
 This article will walk through how to automate the build and deployment of an ASP.NET web  application. 
 
 ## CI/CD for ASP.NET Web Applications
-The best way to build and deploy your ASP.NET Web Applications is with an automated, repeatable process (i.e. a [pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines)).
+The best way to build and deploy your ASP.NET Web Applications is with an automated, repeatable process (i.e. a [pipeline](/docs/buildmaster/deployment-cd/pipelines)).
 
 BuildMaster includes several pipeline templates, and you can customize one to follow your current or desired process
 

@@ -9,7 +9,7 @@ Resource Monitors have a wide variety of uses in BuildMaster, including:
 * Running an OtterScript when a change is detected in a [Subversion repository](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-subversion)
     
 There are three aspects to a resource monitor:
-* **[Resource](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials)** to monitor, such as a Git Repo, SVN repo, CI Project, etc.
+* **[Resource](/docs/buildmaster/configuring-team/credentials-resources)** to monitor, such as a Git Repo, SVN repo, CI Project, etc.
  * **Filter** for the monitored resource, like Git branch or CI parameters
  * **Action** to perform when change is detected; there are four options
     * Create a build using a release,  
@@ -60,7 +60,7 @@ BuildMaster can also create a new release if one doesn't exist. For example, if 
 This is particularly useful for building and deploying infrequently released applications.
 
 ## Action: Create Build Using a Pipeline
-This action is used to create new builds in a [pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines), but without using a release. This option is useful if you're not using releases, or if you wish to choose a release later.
+This action is used to create new builds in a [pipeline](/docs/buildmaster/deployment-cd/pipelines), but without using a release. This option is useful if you're not using releases, or if you wish to choose a release later.
 
 The Pipeline filter is used to locate a useable pipeline when creating the build. You can also specify a wildcard expression that ends with `*`. For example:
 * `Release`  will create a build using a pipeline named Release, or raise an error if one isn't found

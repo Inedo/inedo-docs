@@ -65,7 +65,7 @@ If you have multiple ProGet connections, you can specify a different connection 
 ###  ProGet::Scan vs pgscan
 If you've integrated ProGet with a different CI tool before, you may be familiar with `pgscan`; it's a stand-alone, [free and open-source tool](https://github.com/inedo/pgscan) that's used to identify and publish dependency information to ProGet. The `ProGet::Scan` operation is build with the [same code](https://www.nuget.org/packages/Inedo.DependencyScan) and is equivalent to using `pgscan identify`.
 
-We don't recommend using `pgscan` in BuildMaster; it requires the input of several parameters (including secrets like `api-key`) that are best kept as [secured credentials](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials). In addition, it will not associate the BuildMaster build with the ProGet release, which means you won't be able to see details on the Packages & Dependencies tab or use Pipeline Stage Requirements.
+We don't recommend using `pgscan` in BuildMaster; it requires the input of several parameters (including secrets like `api-key`) that are best kept as [secured credentials](/docs/buildmaster/configuring-team/credentials-resources). In addition, it will not associate the BuildMaster build with the ProGet release, which means you won't be able to see details on the Packages & Dependencies tab or use Pipeline Stage Requirements.
 
 To learn more about how `pgscan` works in detail, see ProGet's [SCA and Continuous Integration (CI)](/docs/proget/sca/builds/proget-sca-ci) documentation.
 

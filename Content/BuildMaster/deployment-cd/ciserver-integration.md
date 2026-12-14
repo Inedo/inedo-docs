@@ -10,7 +10,7 @@ order: 2
 
 BuildMaster is tightly integrated with CI servers such as Jenkins and TeamCity. This allows you to:
  - Browse CI server projects directly from BuildMaster
- - Import artifacts from projects/builds into [BuildMaster build artifacts](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts)
+ - Import artifacts from projects/builds into [BuildMaster build artifacts](/docs/buildmaster/builds-and-ci/artifacts)
  - Deploy the imported build artifacts to servers and/or the cloud
  - Queue/trigger new builds on CI Servers
  - Monitor CI server projects and automatically import artifacts when new builds are created
@@ -33,7 +33,7 @@ Behind the scenes, there are two parts to a CI server connection:
 * Credentials; this contains your CI server's service's account information (e.g. personal access token) and is generally shared across all applications (global)
 * Resource; this represents an individual project and is generally associated with a credential and *not* shared with other applications
 
-You can edit these items directly to enable advanced scenarios (such as a shared repository) by clicking view all on the Settings page, or by going to Admin > Credentials & Resources.  See [Credentials & Resources](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials) to learn more.
+You can edit these items directly to enable advanced scenarios (such as a shared repository) by clicking view all on the Settings page, or by going to Admin > Credentials & Resources.  See [Credentials & Resources](/docs/buildmaster/configuring-team/credentials-resources) to learn more.
 
 
 ### Synchronizing CI Project Builds
@@ -135,7 +135,7 @@ Log-Information Imported artifacts from $JenkinsBuildNumber;
 The parameters for other CI Servers like TeamCity are similar, but use TeamCity-specific concepts. 
 
 #### Download-Artifacts Operations
-The `Jenkins::Download-Artifacts` and `TeamCity::Download-Artifacts` operations will download the artifacts directly from your CI server without adding them to the BuildMaster build. This can be useful when you want to combine artifacts from multiple CI projects by first downloading your build artifacts and then adding them to the BuildMaster build using the [Create-Artifact operation](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts).  
+The `Jenkins::Download-Artifacts` and `TeamCity::Download-Artifacts` operations will download the artifacts directly from your CI server without adding them to the BuildMaster build. This can be useful when you want to combine artifacts from multiple CI projects by first downloading your build artifacts and then adding them to the BuildMaster build using the [Create-Artifact operation](/docs/buildmaster/builds-and-ci/artifacts).  
 
 When you don't specify any parameters, the operation will attempt to download artifacts from `$CIBuild` in `$CIProject`. If the BuildMaster build is not associated with a CI server build (and you don't have those variables defined), then the option will error.
 
@@ -175,7 +175,7 @@ The parameters for other CI Servers like TeamCity are similar, but use TeamCity-
 
 
 ## Pipeline: Import & Deploy Artifacts
-BuildMaster can support a wide variety of workflows through the use of [pipelines](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines).
+BuildMaster can support a wide variety of workflows through the use of [pipelines](/docs/buildmaster/deployment-cd/pipelines).
 
 To help guide you through deploying your CI build, BuildMaster includes an Import & Deploy Artifacts pipeline. This pipeline template includes an Import script and a Deploy script in addition to a pre-configured pipeline.  
 

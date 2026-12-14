@@ -43,7 +43,7 @@ A ProGet Enterprise License allows for up to five servers per instance by defaul
 
 Each server must be running the same version of an Inedo product. You can use the standard installation guides for each Inedo product to install the software on each server in the cluster.
 
-* [BuildMaster Installation Guide](/docs/buildmaster/installation-maintenance/buildmaster-installation-guide)
+* [BuildMaster Installation Guide](/docs/buildmaster/installation-maintenance/installation-guide)
 * [ProGet Installation Guide](/docs/proget/installation/installation-guide)
 * [Otter Installation Guide](/docs/otter/installation-upgrading/otter-installation-guide)
 

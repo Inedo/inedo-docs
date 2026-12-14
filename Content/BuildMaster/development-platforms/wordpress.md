@@ -49,7 +49,7 @@ The first step is to put your WordPress theme or plugin code into source control
 
 ### Example: Getting Your Code from GitHub
 
-To begin a custom WordPress build in BuildMaster, create a GitHub project secure resource. After creating a GitHub project [secure resource](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials), you can get the source code as follows:
+To begin a custom WordPress build in BuildMaster, create a GitHub project secure resource. After creating a GitHub project [secure resource](/docs/buildmaster/configuring-team/credentials-resources), you can get the source code as follows:
 
 ```
 Git::Checkout-Code
@@ -59,7 +59,7 @@ This will also create a build-scoped variable to record the commit used.
 
 ## Creating Artifacts 
 
-A [build artifact](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) is essentially a .zip file that is captured at the first stage of a pipeline and then deployed to each subsequent stage. Build artifacts ensure that the exact same code is deployed to each environment.
+A [build artifact](/docs/buildmaster/builds-and-ci/artifacts) is essentially a .zip file that is captured at the first stage of a pipeline and then deployed to each subsequent stage. Build artifacts ensure that the exact same code is deployed to each environment.
 
 To create an artifact that can be used in WordPress:
 

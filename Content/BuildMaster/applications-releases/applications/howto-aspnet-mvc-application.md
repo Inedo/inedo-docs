@@ -93,7 +93,7 @@ BuildMaster will then build your application.
 
 ## Step 3: Inspect Build Artifacts
 
-In BuildMaster, [Build Artifacts](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) are the files added to the build after building/compiling your code that you intend to deploy/release.
+In BuildMaster, [Build Artifacts](/docs/buildmaster/builds-and-ci/artifacts) are the files added to the build after building/compiling your code that you intend to deploy/release.
 
 The next step will be to inspect and confirm them. Start by selecting the files link under the "Build Overview". From here, confirm the artifacts listed on the page by selecting "Artifacts look Good, Continue to Next Step", in which we will create a configuration file to support our application deployment.
 
@@ -159,7 +159,7 @@ And finally select your server you named earlier and select "Deploy Build". This
 
 ## Step 6: Create Pipeline
 
-Now we will create a [Pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines). In Buildmaster, pipelines are the servers and environments that your builds will be deployed to formed into repeatable release processes, including the manual and automatic approvals required at each stage of the process.
+Now we will create a [Pipeline](/docs/buildmaster/deployment-cd/pipelines). In Buildmaster, pipelines are the servers and environments that your builds will be deployed to formed into repeatable release processes, including the manual and automatic approvals required at each stage of the process.
 
 To create your pipeline, navigate to "Settings" > "Pipelines" and select "Create Pipeline".
 

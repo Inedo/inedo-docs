@@ -28,7 +28,7 @@ If your instance doesn't have Internet access, you can [manually install the Sub
 
 ## Authenticating to a Subversion Repository 
 
-The simplest and recommended method to connect to a Subversion repository is to create a "Subversion Repository" [Secure Resource](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials). If your repository requires authentication (which most do), you can associate this secure resource with a User name & Password [Secure Credential](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials).
+The simplest and recommended method to connect to a Subversion repository is to create a "Subversion Repository" [Secure Resource](/docs/buildmaster/configuring-team/credentials-resources). If your repository requires authentication (which most do), you can associate this secure resource with a User name & Password [Secure Credential](/docs/buildmaster/configuring-team/credentials-resources).
 
 Although every SVN operation supports specifying a repository URL, username, and password, we recommend creating a resource credential that includes the repository name, username, and password. This is not only more secure, but also more convenient as the credentials are stored in one place.
 

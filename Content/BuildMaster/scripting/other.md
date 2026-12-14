@@ -8,7 +8,7 @@ order: 5
 - improve intro
 :::
 
-In addition to [PowerShell (.ps1) Scripting](/docs/buildmaster/otterscript-execution-engine/buildmaster-scripting-powershell), BuildMaster supports Shell (Bash), Windows Batch (.bat), and Python (.py) scripts. 
+In addition to [PowerShell (.ps1) Scripting](/docs/buildmaster/scripting/powershell), BuildMaster supports Shell (Bash), Windows Batch (.bat), and Python (.py) scripts. 
 
 
 
@@ -26,9 +26,9 @@ For Python scripts where BuildMaster cannot detect where Python3 is located, you
 The easiest way to add your existing scripts to BuildMaster is to navigate to your application, then Settings > Scripts > Add Script. From there you can either create a new script or upload scripts.
 
 ##  Running Scripts in BuildMaster
-Once you've added a script to BuildMaster, you can run that script in a [pipeline stage](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines) as a deployment target. 
+Once you've added a script to BuildMaster, you can run that script in a [pipeline stage](/docs/buildmaster/deployment-cd/pipelines) as a deployment target. 
 
-You can also use [OtterScript](/docs/buildmaster/otterscript-execution-engine/buildmaster-otterscript-overview) to run those scripts on different servers, whether that means targeting servers sequentially, in parallel, or even with branching and interating (loops) logic.
+You can also use [OtterScript](/docs/buildmaster/scripting/otterscript-overview) to run those scripts on different servers, whether that means targeting servers sequentially, in parallel, or even with branching and interating (loops) logic.
 
 ### Using Call Operations to Run Scripts
 :::(Internal) (TODO)
@@ -58,7 +58,7 @@ BATCall ReleaseRenewIpAddress.bat;
 ## Inline Execution of Shell and Python Code
 The `SHExec` and `PYExec` operations, allow you to insert Shell or Python code directly into your OtterScript. Due to the limited capabilities of Windows batch scripts, there is no `BATExec` operation.
 
-When you run scripts this way, BuildMaster automatically replaces [variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) within the script. In the example above, `$ApplicationName` would be replaced with the name of the application being built or deployed.
+When you run scripts this way, BuildMaster automatically replaces [variables](/docs/buildmaster/scripting/variables) within the script. In the example above, `$ApplicationName` would be replaced with the name of the application being built or deployed.
 
 ### Example: Single line create folder
 ```OtterScript
@@ -82,7 +82,7 @@ mkdir $temp_folder_path
 
 ## Using Script Arguments (Inputs & Outputs)
 
-BuildMaster uses [Augmented Help](/docs/buildmaster/otterscript-execution-engine/buildmaster-scripting-augmented-help) to generate descriptions and prompts for your scripts. 
+BuildMaster uses [Augmented Help](/docs/buildmaster/scripting/augmented-help) to generate descriptions and prompts for your scripts. 
 
 By adding augmented help comment headers to your script, you can make it easier to find and use your scripts in OtterScript.
 

@@ -72,7 +72,7 @@ Select either a solution (.sln) file or a project file (.csproj) from your sourc
 ### NuGet Package Source
 Select where to fetch the NuGet packages needed to build your project. This list will typically contain NuGet feeds from your connected ProGet instance, and an option for Not Specified, which will use the public NuGet.org repository. 
 
-You can also enter in a custom URL to a feed, though this isn't recommended, as you can create a [NuGet feed resource](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials) and use that instead.
+You can also enter in a custom URL to a feed, though this isn't recommended, as you can create a [NuGet feed resource](/docs/buildmaster/configuring-team/credentials-resources) and use that instead.
 
 :::(Internal) (TODO)
 Link to ProGet Integration once those docs are written
@@ -137,7 +137,7 @@ This step uses the `DotNet::Test` operation with the `Project` parameter set to 
 :::
 
 ## Capturing Build Artifacts
-As the last step, BuildMaster will [capture artifacts](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) from a path within the working directory that you specify. These are the files that you will deploy later.
+As the last step, BuildMaster will [capture artifacts](/docs/buildmaster/builds-and-ci/artifacts) from a path within the working directory that you specify. These are the files that you will deploy later.
 
 The specific path within the working directory can be difficult to predict. For example, according to the [dotnet publish](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-publish) documentation, the build's output directory will be:
  * `[project_file_folder]/bin/[configuration]/[framework]/publish/` for a framework-dependent executable and cross-platform binaries

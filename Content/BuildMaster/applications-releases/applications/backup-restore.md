@@ -13,9 +13,9 @@ Application Back Up & Restore are only available in BuildMaster 6.2+ or BuildMas
 
 ## Backing Up an Application
 
-To back up an application, first create a [secure resource](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) that points to a ProGet Universal Feed that BuildMaster has access to publish packages to, or a Universal Package Feed disk path. _Disk path based back up and restores are available in BuildMater 6.2.10 and higher._
+To back up an application, first create a [secure resource](/docs/buildmaster/builds-and-ci/artifacts) that points to a ProGet Universal Feed that BuildMaster has access to publish packages to, or a Universal Package Feed disk path. _Disk path based back up and restores are available in BuildMater 6.2.10 and higher._
 
-In order to use a Universal Package Feed disk path, you will need to create a Universal Package Feed [secure resource](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts). Instead of specifying a ProGet feed in the _API URL_, you will need to specify a disk path in the format of `file://{PACKAGE PATH}` (i.e., `file://C:/BmApplicationBackups`).
+In order to use a Universal Package Feed disk path, you will need to create a Universal Package Feed [secure resource](/docs/buildmaster/builds-and-ci/artifacts). Instead of specifying a ProGet feed in the _API URL_, you will need to specify a disk path in the format of `file://{PACKAGE PATH}` (i.e., `file://C:/BmApplicationBackups`).
 
 ### What's Included 
 

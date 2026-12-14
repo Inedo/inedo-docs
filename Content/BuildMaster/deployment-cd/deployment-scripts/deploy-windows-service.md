@@ -28,7 +28,7 @@ The `Windows::Stop-Service` operation will run with the service name as the defa
 :::
 
 ## Deploying Artifact
-The script template will deploy an artifact to the specified path, such as `C:\Apps\MyApp`. To reduce deployment time, an incremental deployment approach will copy only the files that changed. A file is considered to be changed if the file size or last-modified-on date is different. To learn more, see [Build Artifacts](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) for more details.
+The script template will deploy an artifact to the specified path, such as `C:\Apps\MyApp`. To reduce deployment time, an incremental deployment approach will copy only the files that changed. A file is considered to be changed if the file size or last-modified-on date is different. To learn more, see [Build Artifacts](/docs/buildmaster/builds-and-ci/artifacts) for more details.
 
 ### Additional Artifact Options
 On the "Artifact options" tab, there are two fields you can set:

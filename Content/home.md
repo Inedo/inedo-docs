@@ -259,7 +259,7 @@ Inedo Docs is the documentation portal for our software products (ProGet, BuildM
 ### **Installation** {.icon .installation}
 
 - [ProGet Installation Guide](/docs/proget/installation/installation-guide)
-- [BuildMaster Installation Guide](/docs/buildmaster/installation-maintenance/buildmaster-installation-guide)
+- [BuildMaster Installation Guide](/docs/buildmaster/installation-maintenance/installation-guide)
 - [Otter Installation Guide](/docs/otter/installation-upgrading/otter-installation-guide)
 - [Windows Installation (Inedo Hub)](/docs/installation/windows/howto-install)
 - [Linux Installation (Docker)](/docs/installation/linux/docker-guide)

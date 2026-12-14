@@ -12,7 +12,7 @@ You don't have to be a scripting guru to use BuildMaster, but if you learn how t
 The easiest way to add your existing scripts to BuildMaster is to navigate to your Application > Scripts > Add Script, and then select PowerShell (.ps1) under Create New Script or Upload Script Assets under Create Script Asset.
 
 ##  Running PowerShell Scripts in BuildMaster
-Once you've added a PowerShell script to BuildMaster, you can run that script in a [pipeline stage](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines) as a deployment target. 
+Once you've added a PowerShell script to BuildMaster, you can run that script in a [pipeline stage](/docs/buildmaster/deployment-cd/pipelines) as a deployment target. 
 
 ::: (Info) (Note:)
 By default, PowerShell will prefer using Windows PowerShell 5.1 when available.  Starting with v2.4.0 of the Scripting extensions, this functionality can be changed to prefer PowerShell Core by setting the configuration value `$PreferWindowsPowerShell` to `false`.  This can be set globally at the extension/system level or scoped to a server, application, environment, release, etc...

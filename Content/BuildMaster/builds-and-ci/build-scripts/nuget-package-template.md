@@ -41,7 +41,7 @@ Select either a solution (.sln) file or a project file (.csproj) from your sourc
 ### NuGet Package Source
 Select where to fetch the NuGet packages needed to build your project. This list will typically contain NuGet Feeds from your connected ProGet instance and an option for Not Specified, which will use the public NuGet.org repository. 
 
-You can also enter in a custom URL to a feed, though this isn't recommended, as you can create a [NuGet feed resource](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials) and use that instead.
+You can also enter in a custom URL to a feed, though this isn't recommended, as you can create a [NuGet feed resource](/docs/buildmaster/configuring-team/credentials-resources) and use that instead.
 
 :::(Internal) (TODO)
 Link to ProGet Integration once those docs are written
@@ -85,7 +85,7 @@ This step uses the `DotNet::Pack` operation, and the parameters will depend on t
 ## Push to Feed
 The final step will be pushing the package to a NuGet feed, and then attaching a link to that package on the build.
 
-Similar to the NuGet package source, this "Push to feed" list will typically contain NuGet Feeds from your connected ProGet instance and other [NuGet feed resource](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials) that you've configured.
+Similar to the NuGet package source, this "Push to feed" list will typically contain NuGet Feeds from your connected ProGet instance and other [NuGet feed resource](/docs/buildmaster/configuring-team/credentials-resources) that you've configured.
 
 :::(Info) (🛠 OtterScript Notes)
 This step uses the `NuGet::Push-Package` operation, and then the `Packages::Attach-Package` operation.

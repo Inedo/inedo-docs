@@ -45,7 +45,7 @@ These steps will be based off of this application, but BuildMaster is very flexi
  - Create `Production-Green` and `Production-Blue` as child environments of Production
  - Create a `SwapBlueGreen` script that uses a variable called `$SwapTo` to determine whether to swap Blue to Green, or Green to Blue
      * This script will issue instructions to your router or load-balancer using PowerShell or another mechanism
- - Create two [pipelines](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines):
+ - Create two [pipelines](/docs/buildmaster/deployment-cd/pipelines):
      * Both will start with your standard pre-production stages (Build, Integration, Test, etc.)
      * Blue will deploy to a Blue stage, then a Swap stage
      * Green will deploy to a Green stage, then a Swap stage

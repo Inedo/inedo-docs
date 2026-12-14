@@ -25,7 +25,7 @@ After setting your application name, your Jenkins project will then be synchroni
 
 ### Editing a Jenkins Connection
 
-You can edit these items directly to enable advanced scenarios (such as a shared project) by clicking view all on the Settings page, or by going to Admin > Credentials & Resources.  See [Credentials & Resources](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials) to learn more.
+You can edit these items directly to enable advanced scenarios (such as a shared project) by clicking view all on the Settings page, or by going to Admin > Credentials & Resources.  See [Credentials & Resources](/docs/buildmaster/configuring-team/credentials-resources) to learn more.
 
 ## Browsing Jenkins Builds
 After adding a Jenkins project to an application, you will be be able to browse Jenkins builds and quickly import artifacts for later deployment. Simply click on the "Jenkins" tab to see recent builds and their status:
@@ -94,7 +94,7 @@ Log-Information Imported artifacts from $JenkinsBuildNumber;
 
 
 ### Jenkins::Download-Artifacts Operations
-The `Jenkins::Download-Artifacts` will download the artifacts directly from Jenkins without adding them to the BuildMaster build. This can be useful when you want to combine artifacts from multiple Jenkins projects by first downloading your build artifacts and then adding them to the BuildMaster build using the [Create-Artifact operation](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts).  
+The `Jenkins::Download-Artifacts` will download the artifacts directly from Jenkins without adding them to the BuildMaster build. This can be useful when you want to combine artifacts from multiple Jenkins projects by first downloading your build artifacts and then adding them to the BuildMaster build using the [Create-Artifact operation](/docs/buildmaster/builds-and-ci/artifacts).  
 
 When you don't specify any parameters, the operation will attempt to download artifacts from `$CIBuild` in `$CIProject`. If the BuildMaster build is not associated with a Jenkins build (and you don't have those variables defined), then the option will error.
 
@@ -136,7 +136,7 @@ Jenkins::Import-Artifacts
 This example will also pass the `buildType=release` as an additional parameter.
 
 ## Pipeline: Import & Deploy Jenkins Artifacts
-BuildMaster can support a wide variety of workflows through the use of [pipelines](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines). To help guide you through deploying your CI build, BuildMaster includes an Import & Deploy Artifacts pipeline.  
+BuildMaster can support a wide variety of workflows through the use of [pipelines](/docs/buildmaster/deployment-cd/pipelines). To help guide you through deploying your CI build, BuildMaster includes an Import & Deploy Artifacts pipeline.  
 
 To learn more about this, see [Pipeline: Import & Deploy Artifacts](#pipeline-import-deploy-artifacts).
 

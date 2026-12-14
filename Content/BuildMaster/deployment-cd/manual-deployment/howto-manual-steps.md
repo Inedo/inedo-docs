@@ -3,7 +3,7 @@ title: "HOWTO: Add Manual Steps to Automated Deployment"
 order: 1
 ---
 
-When working with a [deployment pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines), incorporating [manual deployment steps](/docs/buildmaster/deployment-continuous-delivery/buildmaster-manual-deployment-steps) provides control and flexibility to the process. These could include manual code reviews, data migration or manual configuration that may be required.
+When working with a [deployment pipeline](/docs/buildmaster/deployment-cd/pipelines), incorporating [manual deployment steps](/docs/buildmaster/deployment-continuous-delivery/buildmaster-manual-deployment-steps) provides control and flexibility to the process. These could include manual code reviews, data migration or manual configuration that may be required.
 
 This article uses a scenario at GoodHealth" to help illustrate how to add manual deployment steps in BuildMaster.
 

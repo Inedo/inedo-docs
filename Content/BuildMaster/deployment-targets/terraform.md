@@ -22,7 +22,7 @@ The first step is creating a delivery pipeline for your Terraform configurations
 
 ### Example: Getting Configuration from GitHub
 
-After creating a GitHub Project [secure resource](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials), you can get the source code as follows.
+After creating a GitHub Project [secure resource](/docs/buildmaster/configuring-team/credentials-resources), you can get the source code as follows.
 
 ```
 Git::Checkout-Code
@@ -44,7 +44,7 @@ with configs\my-app
 
 ## Creating Verified Artifacts 
 
-A [build artifact](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) is essentially a .zip file that is captured in the first stage of a pipeline and then deployed in each subsequent stage. They ensure that the exact same code is deployed in each environment.
+A [build artifact](/docs/buildmaster/builds-and-ci/artifacts) is essentially a .zip file that is captured in the first stage of a pipeline and then deployed in each subsequent stage. They ensure that the exact same code is deployed in each environment.
 
 Terraform code is not compiled, but used to generate an environment-specific configuration plan (the `plan` command), which is then applied to a specific environment (the `apply` command).
 
