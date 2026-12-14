@@ -3,7 +3,7 @@ title: "Release Notes"
 order: 1
 ---
 
-There are times you'll want to attach additional information to a [release](/docs/buildmaster/modeling-your-applications/buildmaster-releases) or [build](/docs/buildmaster/builds-continuous-integration/buildmaster-builds), usually to document something for later auditing purposes or to share information with another team member.
+There are times you'll want to attach additional information to a [release](/docs/buildmaster/applications-releases/releases) or [build](/docs/buildmaster/builds-and-ci/builds), usually to document something for later auditing purposes or to share information with another team member.
 
 For example, you might want to document some of the following:
 

@@ -7,7 +7,7 @@ BuildMaster can be deployed to physical servers or virtual machines running Linu
 
 ## Adding Servers to BuildMaster 
 
-In order to reference a server in a build or deployment plan (or pipeline), it must be configured in BuildMaster first. To add a server to BuildMaster, visit the [Servers administration documentation](/docs/buildmaster/administration-agents-and-infrastructure/buildmaster-servers) for more information.
+In order to reference a server in a build or deployment plan (or pipeline), it must be configured in BuildMaster first. To add a server to BuildMaster, visit the [Servers administration documentation](/docs/buildmaster/infrastructure/buildmaster-servers) for more information.
 
 ## Targeting Servers for Deployment 
 
@@ -31,7 +31,7 @@ for server us-central-ubuntu-web-06
 
 ### Pipeline Stage Targeting 
 
-The recommended method when deploying to server(s) is to define them in the [pipeline stage target](/docs/buildmaster/deployment-cd/pipelines#pipeline-stages). When this is done, the associated build or deployment plan for that stage target is  effectively wrapped in a `for server` block, as in the example above, (or multiple blocks if [server roles](/docs/buildmaster/administration-agents-and-infrastructure/server-roles) are targeted instead); this automatically runs contained operations in the context of the specified servers. Stage targeting offers the following benefits over explicit `for server` blocks:
+The recommended method when deploying to server(s) is to define them in the [pipeline stage target](/docs/buildmaster/deployment-cd/pipelines#pipeline-stages). When this is done, the associated build or deployment plan for that stage target is  effectively wrapped in a `for server` block, as in the example above, (or multiple blocks if [server roles](/docs/buildmaster/infrastructure/server-roles) are targeted instead); this automatically runs contained operations in the context of the specified servers. Stage targeting offers the following benefits over explicit `for server` blocks:
 
  - simplifies plan logic
  - ability to reuse plans across any server

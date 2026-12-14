@@ -113,7 +113,7 @@ If the credential has "restricted to environment use" configured, this is only a
 
 ## Limiting Secure Credential Access
 
-You may want to allow or restrict certain users from accessing certain secure credentials, for example, to allow developers to manage credentials in the integration and test environment. This is done by associating the credentials with an environment and then creating the appropriate [access controls](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security) for that environment.
+You may want to allow or restrict certain users from accessing certain secure credentials, for example, to allow developers to manage credentials in the integration and test environment. This is done by associating the credentials with an environment and then creating the appropriate [access controls](/docs/buildmaster/configuring-team/security) for that environment.
 
 There are two task attributes that you can use to control this access:
 

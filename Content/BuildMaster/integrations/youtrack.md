@@ -36,7 +36,7 @@ Installing the YouTrack extension allows you to:
  - YouTrack Permanent Token Secure Credential, which contains a token you created in your YouTrack instance
    - This token is associated with a YouTrack user, and requires minimum privileges required only to read issues, or create/append to issues.
    - To connect, the YouTrack server URL is required, which for hosted installations follows the format: `https://example.myjetbrains.com/youtrack`
- - Issue Source that identifies which YouTrack issues belong in which [BuildMaster release](/docs/buildmaster/modeling-your-applications/buildmaster-releases) as [outlined below](#issue-source)
+ - Issue Source that identifies which YouTrack issues belong in which [BuildMaster release](/docs/buildmaster/applications-releases/releases) as [outlined below](#issue-source)
 
 Public servers (e.g., open source projects) or internal servers that are firewalled off and don't require a username or password, but can simply use anonymous authentication.
 
@@ -44,7 +44,7 @@ Both Resource Credentials and Issue Sources can be configured at the application
 
 ## Associating Issues with BuildMaster Releases
 
-To associate issues with YouTrack [issue source](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking#issues-sources), the following fields need to be configured:
+To associate issues with YouTrack [issue source](/docs/buildmaster/applications-releases/issue-tracking#issue-sources), the following fields need to be configured:
 
  - **Project name** - should be the name or the key (for example: PG or ProGet)
  - **Fix version** - used to associated Fix Versions in YouTrack with release numbers in BM (typically `$ReleaseNumber`)
@@ -54,7 +54,7 @@ To associate issues with YouTrack [issue source](/docs/buildmaster/modeling-your
 
 BuildMaster will automatically and periodically perform one synchronization for each active release in the system. This means that a release is always "in context", and you can use any of the [variable functions](/docs/buildmaster/reference/functions) that rely on a release to be in context: [$ApplicationName](/docs/buildmaster/reference/functions/applications/applicationname), [$ReleaseNumber](/docs/buildmaster/reference/functions/releases/releasenumber), [$ReleaseName](/docs/buildmaster/reference/functions/releases/releasename), [$ReleaseNumberPart()](/docs/buildmaster/reference/functions/releases/releasenumberpart), etc.
 
-You can also use any [configuration variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) that are accessible from a release context: release, application, application-group, or system.
+You can also use any [configuration variables](/docs/buildmaster/scripting/variables) that are accessible from a release context: release, application, application-group, or system.
 
 ### Syncing Issues in BuildMaster
 
@@ -64,7 +64,7 @@ This issue source tracks the following information about each issue:
 
 | BuildMaster Term | YouTrack Field | Description |
 |--|--|--|
-| Release | Fix version | a specific [release](/docs/buildmaster/modeling-your-applications/buildmaster-releases) of a [BuildMaster application](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts) |
+| Release | Fix version | a specific [release](/docs/buildmaster/applications-releases/releases) of a [BuildMaster application](/docs/buildmaster/applications-releases/applications) |
 | Issue ID | ID | a human readable identifier, e.g. HDARS-1281, sometimes referred to as visible ID |
 | Type | Type |the category of the issue, such as Bug or Feature |
 | Status | State | the problem status, e.g. Open or Resolved |

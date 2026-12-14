@@ -11,7 +11,7 @@ BuildMaster's Docker Run Config and Docker Deployment Operations make it easy to
 ## What is a "Docker Run Config"?
 *Docker Run Config is a BuildMaster 2023 Feature, and available on a preview basis in BuildMaster 2022.13 and later.*
 
-A "Docker Run Config" is a special type of [application configuration file](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) that's designed to work with BuildMaster's `Docker::Run` operation.
+A "Docker Run Config" is a special type of [application configuration file](/docs/buildmaster/deployment-cd/configuration-files) that's designed to work with BuildMaster's `Docker::Run` operation.
 
 ![BuildMaster-DockerRunConfig](/resources/docs/BuildMaster-DockerRunConfig.png){height="" width="50%"}
 

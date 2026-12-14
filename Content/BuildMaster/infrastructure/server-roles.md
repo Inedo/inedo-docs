@@ -36,7 +36,7 @@ You can deploy to servers in a role using the `@ServersInRole` function within a
 ## Role Dependencies
 Role dependencies are used by [Otter](https://inedo.com/) to model complex server and application configurations through hierarchical sets of simple roles with dependencies. This makes it much easier to share common configuration and define smaller (but related) roles.
 
-While you can define a role's dependencies (i.e., the other roles that are required) on the role overview page, BuildMaster won't behave any differently if a role has dependencies. They are just included so you can [synchronize your infrastructure](/docs/buildmaster/administration-agents-and-infrastructure/sync) across products.
+While you can define a role's dependencies (i.e., the other roles that are required) on the role overview page, BuildMaster won't behave any differently if a role has dependencies. They are just included so you can [synchronize your infrastructure](/docs/buildmaster/infrastructure/sync) across products.
 
 ## Example: Multiple Server Roles
 

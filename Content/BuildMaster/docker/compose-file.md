@@ -11,7 +11,7 @@ BuildMaster's Docker Operations, Docker Compose Files, and Docker Compose Deploy
 ## What is a "Compose File"?
 *Docker Compose Files are a BuildMaster 2026 Feature.*
 
-A "Docker Compose File" is a special type of [application configuration file](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) that's designed to work with BuildMaster's `Docker::Compose-DeployComposeFile` operation.
+A "Docker Compose File" is a special type of [application configuration file](/docs/buildmaster/deployment-cd/configuration-files) that's designed to work with BuildMaster's `Docker::Compose-DeployComposeFile` operation.
 
 ![BuildMaster-DockerComposeFile](/resources/docs/buildmaster-edit-docker-compose-file.png){height="" width=""}
 

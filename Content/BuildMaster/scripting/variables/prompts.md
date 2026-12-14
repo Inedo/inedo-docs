@@ -3,7 +3,7 @@ title: "Variable Prompts (Templates)"
 order: 1
 ---
 
-Variable Prompts help you create reusable [scripts](/docs/buildmaster/otterscript-execution-engine/buildmaster-scripts) and flexible [pipelines](/docs/buildmaster/deployment-cd/pipelines) by prompting users for variable values at different parts of the process. These prompts include descriptions, help text, dropdowns, checkbox inputs, and more.
+Variable Prompts help you create reusable [scripts](/docs/buildmaster/scripting/scripts) and flexible [pipelines](/docs/buildmaster/deployment-cd/pipelines) by prompting users for variable values at different parts of the process. These prompts include descriptions, help text, dropdowns, checkbox inputs, and more.
 
 For example, when creating a new build, your pipeline can prompt `$RunSelenium`, `$EmbeddedKey`, and `$DatabaseVersion` and give the user guidance on what values to enter:
 
@@ -24,15 +24,15 @@ All variable prompts require at least a name. A description is recommended for c
 
 ### Deciding When to Prompt
 The "Prompt at" option controls when users will be prompted to enter a value. 
-* **Create Release** will prompt when a [release](/docs/buildmaster/modeling-your-applications/buildmaster-releases) is created and will create a release-scoped variable
-* **Create Build** will prompt when a [build](/docs/buildmaster/builds-continuous-integration/buildmaster-builds) is created and will create a build-scoped variable
+* **Create Release** will prompt when a [release](/docs/buildmaster/applications-releases/releases) is created and will create a release-scoped variable
+* **Create Build** will prompt when a [build](/docs/buildmaster/builds-and-ci/builds) is created and will create a build-scoped variable
 * **Deploy Build** will prompt when a build is deployed to the stages you specify and will create a deployment-scoped variable
 
 
 If you select Deploy Build, you'll be presented with an additional option:
 * **Prompt for stages** controls which stages the variable prompt will appear; if you enter no stages, then the prompt will appear in all stages at deploy time
 
-If you select more than one option (such as Create Release and Create Build), users will be prompted for the same value at both times. Because of the way [variables cascade](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables), the build-scoped variable will override the value of the release-scoped variable.
+If you select more than one option (such as Create Release and Create Build), users will be prompted for the same value at both times. Because of the way [variables cascade](/docs/buildmaster/scripting/variables), the build-scoped variable will override the value of the release-scoped variable.
 
 If you don't select any options, the user will never be prompted. The only use case for this is to [customize the display of variables](/docs/buildmaster/scripting/variables/customizing-display) that you create in a script using the `Set-BuildVariable` operation.
 

@@ -116,7 +116,7 @@ This step uses the `Java::Maven` operation. The parameters will depend on the op
 :::
 
 ### Running Maven Using a Docker Container
-By default, Maven projects will built by executing the `maven «goals-and-phases» ...` command in a working directory on a target server. However, if you've enabled BuildMaster's [Image-based Services](/docs/buildmaster/administration/buildmaster-image-based-services) feature, you can configure Maven projects to build inside of a Docker container instead.  
+By default, Maven projects will built by executing the `maven «goals-and-phases» ...` command in a working directory on a target server. However, if you've enabled BuildMaster's [Image-based Services](/docs/buildmaster/administration/image-based-services) feature, you can configure Maven projects to build inside of a Docker container instead.  
 
 To do this, select the "Docker" tab, check "Run in container" and then select the image you would like to use to build your Maven project. You can add or customize the images in this list under Admin > Image-based Services. When selected, the script will function mostly the same, except  `maven «goals-and-phases» ...` will be executed in the container using the working directory as a mounted volume.
 

@@ -146,7 +146,7 @@ You can test the Tag or Label script in the same manner; just deploy the earlier
 ### 7. Modify Build and Deploy Scripts
 From here, you can set the application up like any other:
 
-1. Modify your [build script](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts) to compile and test your code
+1. Modify your [build script](/docs/buildmaster/builds-and-ci/build-scripts) to compile and test your code
 2. Modify your [deployment script](/docs/buildmaster/deployment-cd/deployment-scripts) (or use a new script template) to deploy your artifacts
 3. Modify your [pipeline](/docs/buildmaster/deployment-cd/pipelines) to model your process
 

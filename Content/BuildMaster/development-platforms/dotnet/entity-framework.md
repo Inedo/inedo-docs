@@ -8,7 +8,7 @@ order: 6
 
 BuildMaster is capable of deploying database changes resulting from changes to the ORM objects. These changes are known as *migrations*. Migrations can be performed directly from Visual Studio, the .NET Core CLI tool, or the standalone tool `ef6.exe`. 
 
-As an alternative to migrations, change scripts could be [generated](https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/?tabs=dotnet-core-cli#generate-sql-scripts) and executed using BuildMaster's built-in [change script management](/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-databases) process.
+As an alternative to migrations, change scripts could be [generated](https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/?tabs=dotnet-core-cli#generate-sql-scripts) and executed using BuildMaster's built-in [change script management](/docs/buildmaster/deployment-cd/databases) process.
 
 ## Get the `ef6.exe` CLI Tool
 
@@ -62,4 +62,4 @@ Deploy-Artifact Database();
 Exec ef6.exe database update --assembly MyProject.Data.dll --connection-string "Database=MyProject;Server=us-db-stg-01;Integrated Security=true";
 ```
 
-While this example specifies the connection string directly, the connection string can also be stored as a [configuration variable](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables), in a [configuration file](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files), or omitted if the artifact already contains a configuration file (or one was deployed with `Deploy-ConfigFile`) with a valid connection string.
+While this example specifies the connection string directly, the connection string can also be stored as a [configuration variable](/docs/buildmaster/scripting/variables), in a [configuration file](/docs/buildmaster/deployment-cd/configuration-files), or omitted if the artifact already contains a configuration file (or one was deployed with `Deploy-ConfigFile`) with a valid connection string.

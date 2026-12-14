@@ -6,7 +6,7 @@ order: 2
 
 [Ant](https://ant.apache.org) is a Java-based build tool for Java.
 
-Written in Java, the original author, James Duncan Davidson, said the name was an acronym for "Another Neat Tool." Ant was released on April 19, 2000, as part of [Tomcat](/docs/buildmaster/development-platforms/buildmaster-platforms-java/deploying-java-applications-to-tomcat) 3.1 and was used to build Tomcat and nothing else. Ant then split off after being donated to the Apache Software Foundation because it was found to fix many problems developers had with Makefiles, and the first official standalone release was Ant 1.1 on July 19, 2000. It was the most popular build tool for Java until [Maven](/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-maven).
+Written in Java, the original author, James Duncan Davidson, said the name was an acronym for "Another Neat Tool." Ant was released on April 19, 2000, as part of [Tomcat](/docs/buildmaster/development-platforms/java/tomcat) 3.1 and was used to build Tomcat and nothing else. Ant then split off after being donated to the Apache Software Foundation because it was found to fix many problems developers had with Makefiles, and the first official standalone release was Ant 1.1 on July 19, 2000. It was the most popular build tool for Java until [Maven](/docs/buildmaster/development-platforms/java/maven).
 
 Some of Ant's best qualities: 
   - its extreme flexibility

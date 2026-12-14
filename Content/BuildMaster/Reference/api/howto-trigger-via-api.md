@@ -10,7 +10,7 @@ Builds may be created in BuildMaster by sending an HTTP request to the [Release 
  - automatically triggering a BuildMaster build or deployment from an external tool
  - wiring up a custom webhook defined in Slack, Teams, etc.
  - personal preference for using a command line or PowerShell interface instead of the web UI
- - notification from BuildMaster that a build can be created from a  [drop path](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts/buildmaster-drop-folders)
+ - notification from BuildMaster that a build can be created from a  [drop path](/docs/buildmaster/builds-and-ci/artifacts/drop-folders)
  
 ## Example: Deploying a Universal Package from ProGet
 

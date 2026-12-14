@@ -29,7 +29,7 @@ This is the best way to deploy because the artifacts are more stable and reliabl
 The process is simple:
 
 - Get code from your [source control repository](/docs/buildmaster/builds-and-ci/git-source-control/ci-server) regardless of platform, e.g., GitLab, GitHub, SVN
-- You also could use a [drop folder](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts/buildmaster-drop-folders)
+- You also could use a [drop folder](/docs/buildmaster/builds-and-ci/artifacts/drop-folders)
 
 PHP does not require compilation, so you could simply package it as an artifact or universal package.
 
@@ -44,7 +44,7 @@ There are two general approaches for handling this in PHP:
 - .ini files that are parsed using `parse_ini_file()`, which returns an array of configuration values. For more information on this pattern, visit the  [PHP `parse_ini_file` documentation](https://www.php.net/manual/en/function.parse-ini-file.php#refsect1-function.parse-ini-file-examples)
 - .php files that are included and directly incorporate those configuration values as runtime variables
 
-Both methods are equally common; it's generally a matter of your development team's preferences. BuildMaster manages both by using configuration file assets. [Configuration file assets](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) store multi-instance configuration files and provide a multi-tabled editor to edit and compare these instances.
+Both methods are equally common; it's generally a matter of your development team's preferences. BuildMaster manages both by using configuration file assets. [Configuration file assets](/docs/buildmaster/deployment-cd/configuration-files) store multi-instance configuration files and provide a multi-tabled editor to edit and compare these instances.
 
 ## Deploying Your PHP Applications with BuildMaster 
 PHP is commonly hosted in Apache, but may also be hosted by any other webserver including nginx, IIS, etc. 
@@ -55,7 +55,7 @@ We recommend the following process:
 - Deploy files
 - Start website
 
-Since you can't overwrite code that's currently executing, you have to stop it before making your changes, then restart the code for the changes to take effect. There are also advanced patterns like [blue/green](/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-patterns/buildmaster-ci-cd-deployment-patterns-blue-green).
+Since you can't overwrite code that's currently executing, you have to stop it before making your changes, then restart the code for the changes to take effect. There are also advanced patterns like [blue/green](/docs/buildmaster/deployment-cd/deployment-patterns/blue-green).
 
 ## CI/CD for PHP Applications
 

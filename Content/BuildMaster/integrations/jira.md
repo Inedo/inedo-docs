@@ -36,7 +36,7 @@ This issue source tracks the following information about each issue:
 
 | BuildMaster Term | Jira Field | Description |
 |--|--|--|
-| Release | Fix for version | a specific [release](/docs/buildmaster/modeling-your-applications/buildmaster-releases) of a [BuildMaster application](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts) |
+| Release | Fix for version | a specific [release](/docs/buildmaster/applications-releases/releases) of a [BuildMaster application](/docs/buildmaster/applications-releases/applications) |
 | Issue ID | ID | a human-readable identifier, such as HDARS-1281, sometimes referred to as the "visible ID" |
 | Type | Type | the category of issue, such as Bug or Feature |
 | Status | Status | the issue's status, such as Open or Resolved |
@@ -136,7 +136,7 @@ Prior to Issue Tracker Projects, a combination of Issue Sources and [Resource Cr
 
  - [Resource Credential](/docs/buildmaster/configuring-team/credentials-resources) that contains a server URL and username/password to connect to your Jira server
    - To connect, the Jira server URL is required, which for hosted installations follows the format: `https://jira.internal.corp`
- - Issue Source that identifies which Jira issues belong in which [BuildMaster release](/docs/buildmaster/modeling-your-applications/buildmaster-releases) as [outlined below](#issue-source)
+ - Issue Source that identifies which Jira issues belong in which [BuildMaster release](/docs/buildmaster/applications-releases/releases) as [outlined below](#issue-source)
 
 Both Resource Credentials and Issue Sources can be configured at the application level, the application group level, and the system level. This means you can have multiple issue sources per application or use one issue source for multiple applications, and they can all use the same resource credential.
 
@@ -144,4 +144,4 @@ Both Resource Credentials and Issue Sources can be configured at the application
 
 BuildMaster will automatically and periodically perform one synchronization for each active release in the system. This means that a release is always "in context," and you can use any of the [variable functions](/docs/buildmaster/reference/functions) that rely on a release to be in context: [\$ApplicationName](/docs/buildmaster/reference/functions/applications/applicationname), [\$ReleaseNumber](/docs/buildmaster/reference/functions/releases/releasenumber), [\$ReleaseName](/docs/buildmaster/reference/functions/releases/releasename), [\$ReleaseNumberPart()](/docs/buildmaster/reference/functions/releases/releasenumberpart), etc.
 
-You can also use any [configuration variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) that are accessible from a release context: release, application, application-group, or system.
+You can also use any [configuration variables](/docs/buildmaster/scripting/variables) that are accessible from a release context: release, application, application-group, or system.

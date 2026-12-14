@@ -13,7 +13,7 @@ curl -X POST --header "X-ApiKey: abc12345" https://buildmaster.corp.local/api/pu
 ```
 :::
 :::(info) (Deactivating an Application)
-Note that you may choose to simply deactivate the application instead of completely purging it by using the  [Update Application Endpoint](/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-update)
+Note that you may choose to simply deactivate the application instead of completely purging it by using the  [Update Application Endpoint](/docs/buildmaster/reference/api/appmanagement/update)
 :::
 ## Request Specification
 To purge an existing application, simply `POST` to the URL with an [appropriate API Key](/docs/buildmaster/reference/api/appmanagement#authentication) and querystring parameter `application` of the name or id to purge.

@@ -17,7 +17,7 @@ To build these container images, our recommended approach is to use two separate
 This approach greatly simplifies the scripts in your pipeline, and helps keep the platform-specific knowledge (.NET, Maven, etc.) separate from the Docker-specific knowledge. This is only our recommendation, and you could combine everything into one script or even use advanced approaches like [multi-staged builds](#advanced-multistaged-builds) if you'd prefer.
     
 ### Build Stage
-This is an "ordinary" build stage that you'd use for any non-containerized application. It mostly involves creating [build artifacts](/docs/buildmaster/builds-and-ci/artifacts) for your application using a simple [build script/template](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts) like [Build .NET Application](/docs/buildmaster/builds-and-ci/build-scripts/net-project-template) or [Build Maven Project](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-maven-project-script-template). This build script can also run unit tests or static analysis as needed.
+This is an "ordinary" build stage that you'd use for any non-containerized application. It mostly involves creating [build artifacts](/docs/buildmaster/builds-and-ci/artifacts) for your application using a simple [build script/template](/docs/buildmaster/builds-and-ci/build-scripts) like [Build .NET Application](/docs/buildmaster/builds-and-ci/build-scripts/net-project-template) or [Build Maven Project](/docs/buildmaster/builds-and-ci/build-scripts/maven-project-template). This build script can also run unit tests or static analysis as needed.
 
 ### Containzerize Stage
 This stage creates a container image using build artifacts from the previous stage and a Dockerfile. The container is then pushed to a repository in a container registry like ProGet where it can be pulled/deployed later.
@@ -52,7 +52,7 @@ The build logic is as follows:
 6. Associate the container image with your build
 7. Log out of your registry using `docker logout`
 
-Like all [build script templates](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts), you can convert to OtterScript and customize/adapt as needed.
+Like all [build script templates](/docs/buildmaster/builds-and-ci/build-scripts), you can convert to OtterScript and customize/adapt as needed.
 
 :::(Info) (🛠 OtterScript Notes)
 This script template uses the `Deploy-Artifact`, `Docker::Login`, and `Docker::Build-Image` operations.
@@ -115,4 +115,4 @@ That Dockerfile uses Microsoft's `dotnet/sdk` container image to build the appli
 
 You can certainly use this approach in BuildMaster if you'd like; it simply involves running the `Docker::Build-Image` operation without deploying an artifact first. 
 
-However, as mentioned earlier, we recommend splitting these into two separate stages. You can always use an [Image-based Service](/docs/buildmaster/administration/buildmaster-image-based-services) to build/compile your code inside of a container instead.
+However, as mentioned earlier, we recommend splitting these into two separate stages. You can always use an [Image-based Service](/docs/buildmaster/administration/image-based-services) to build/compile your code inside of a container instead.

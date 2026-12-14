@@ -3,7 +3,7 @@ title: "What is a \"Build\" in BuildMaster?"
 order: 1
 ---
 
-A build in BuildMaster is primarily used to take [an application's code](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts) at a particular point in time (a "commit" in Git terms), build/compile it, and then deploy it to a series of test environments before it finally goes into production.
+A build in BuildMaster is primarily used to take [an application's code](/docs/buildmaster/applications-releases/applications) at a particular point in time (a "commit" in Git terms), build/compile it, and then deploy it to a series of test environments before it finally goes into production.
 
 Builds can also be used to:
 * import artifacts from a CI server
@@ -11,7 +11,7 @@ Builds can also be used to:
 * deploy Docker container images
 * run scripts for general purposes or to control other applications
 
-Because of the wide variety of use cases, builds have a lot of features including [pipelines](/docs/buildmaster/deployment-cd/pipelines),  [releases](/docs/buildmaster/modeling-your-applications/buildmaster-releases), [artifacts](/docs/buildmaster/builds-and-ci/artifacts), [unit tests](/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests), [reports](/docs/buildmaster/builds-and-ci/automated-testing-verification/build-reports), [variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables), [notes](/docs/buildmaster/modeling-your-applications/buildmaster-releases/buildmaster-applications-releases-notes), etc.  
+Because of the wide variety of use cases, builds have a lot of features including [pipelines](/docs/buildmaster/deployment-cd/pipelines),  [releases](/docs/buildmaster/applications-releases/releases), [artifacts](/docs/buildmaster/builds-and-ci/artifacts), [unit tests](/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests), [reports](/docs/buildmaster/builds-and-ci/automated-testing-verification/build-reports), [variables](/docs/buildmaster/scripting/variables), [notes](/docs/buildmaster/applications-releases/releases/release-notes), etc.  
 
 This article will cover the high-level use cases of builds, including:
 * [Git & Source Control Integration](#git-source-control-integration)
@@ -61,7 +61,7 @@ When creating a build of your application in the UI, you may first be prompted t
 
 ![buildmaster-builds-select-type](/resources/docs/buildmaster-builds-select-type.png){height="" width="50%"}
 
-This option will appear if your application has multiple active [releases](/docs/buildmaster/modeling-your-applications/buildmaster-releases), multiple [pipelines](/docs/buildmaster/deployment-cd/pipelines), or multiple [build scripts](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts) that could be used.
+This option will appear if your application has multiple active [releases](/docs/buildmaster/applications-releases/releases), multiple [pipelines](/docs/buildmaster/deployment-cd/pipelines), or multiple [build scripts](/docs/buildmaster/builds-and-ci/build-scripts) that could be used.
 
 You may be also prompted to select a [Git branch/commit](/docs/buildmaster/builds-and-ci/git-source-control) to use when building your code and see [variable prompts](/docs/buildmaster/scripting/variables/prompts) that were defined in the pipeline.
 
@@ -97,7 +97,7 @@ Clicking on one of the stages in the build's pipeline will display a Deploy Buil
 
 ![buildmaster-builds-deploy](/resources/docs/buildmaster-builds-deploy.png){height="" width="50%"}
 
-Assuming you have the appropriate [access controls](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security) for the application and environment, you'll be able to do one of the following actions:
+Assuming you have the appropriate [access controls](/docs/buildmaster/configuring-team/security) for the application and environment, you'll be able to do one of the following actions:
 * **Deploy Build** ; if the build was successfully deployed at the previous stage and meets all approval requirements, you can deploy the build at this stage
 * **Override Status**; if the deployment failed, you can override the failure to enable deployment
 * **Force Deploy Build**; if the build wasn't successfully deployed in the previous stage (and the status wasn't overridden), or if the build doesn't have the required approvals, you can force deploy at this stage
@@ -127,7 +127,7 @@ Releases are used to illustrate this process. When a build is associated with a 
 * **Builds from different releases can share a pipeline stage**; by default, pipelines reject an earlier build if a newer build is deployed in the same environment *and* that build belongs to the same release
 * **The release pipeline is used**; instead of selecting a pipeline for the build, the pipeline associated with the release is used
 
-Builds associated with releases will also enable additional features, such as [issue tracking synchronization](/docs/buildmaster/applications-releases/issue-tracking) and selecting specific [configuration file versions](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) to deploy.
+Builds associated with releases will also enable additional features, such as [issue tracking synchronization](/docs/buildmaster/applications-releases/issue-tracking) and selecting specific [configuration file versions](/docs/buildmaster/deployment-cd/configuration-files) to deploy.
 
 ### Changing a Build's Release or Pipeline
 You can change the release or pipeline that an active build is associated with at anytime.

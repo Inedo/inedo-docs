@@ -19,7 +19,7 @@ Database connections are essentially named database connection strings for a spe
 The [database operations](/docs/buildmaster/reference/operations) rely on these connection names, whereas the environment is used for security purposes:     
 
 - Database connections can be restricted to deployment plans targeting a particular environment. This means users who have permission to create and execute deployment plans in testing environments may not use database connections meant for production environments.
-- Users may be prevented from viewing these database connection strings by defining an [access control](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security).
+- Users may be prevented from viewing these database connection strings by defining an [access control](/docs/buildmaster/configuring-team/security).
 
 Database connections are also associated with a server. This server is only for manual database change script deployments. When selected, the deployment will run from the selected server, as if a "for server" statement was used in OtterScript.
 

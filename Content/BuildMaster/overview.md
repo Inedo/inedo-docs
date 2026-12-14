@@ -42,11 +42,11 @@ BuildMaster also includes a number of sample applications that can help you lear
 ![buildmaster-oobe-sample-apps](/resources/docs/buildmaster-oobe-sample-apps.png){height="" width="50%"}
 
 :::(Info) (👨‍🏫 Quick Start: ASP.NET MVC Application)
-For a demonstration of creating an application in BuildMaster, read our guide on [building and deploying an ASP.NET MVC Application (CI/CD)](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-howto-build-and-deploy-an-aspnet-mvc-application). 
+For a demonstration of creating an application in BuildMaster, read our guide on [building and deploying an ASP.NET MVC Application (CI/CD)](/docs/buildmaster/applications-releases/applications/howto-aspnet-mvc-application). 
 
 ![buildmaster-oobe-first-app](/resources/docs/buildmaster-oobe-first-app.png){height="" width="50%"}
 
-[This guide](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-howto-build-and-deploy-an-aspnet-mvc-application) will show you how BuildMaster guides you through configuring an application.
+[This guide](/docs/buildmaster/applications-releases/applications/howto-aspnet-mvc-application) will show you how BuildMaster guides you through configuring an application.
 :::
 
 ## Agents & Servers in BuildMaster

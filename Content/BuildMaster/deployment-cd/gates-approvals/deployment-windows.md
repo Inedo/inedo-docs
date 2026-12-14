@@ -26,7 +26,7 @@ Afterwards, a commit prompt will appear at the top of the page. Select "Commit C
 Note that if you set the end time earlier than the start time, the window will carry over to the following day. For example, specifying “Sundays after 11:00pm and before 2:00am” will create a three-hour window from Sunday at 11:00pm until Monday at 2:00am.
 
 ## Deploying Outside a Deployment Window
-Like [user approvals](/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-user-approvals), a build may be forced to a stage even if it's not within the specified window. You can "force" the deployment by navigating to the build, selecting the relevant build, and then selecting "force".
+Like [user approvals](/docs/buildmaster/deployment-cd/gates-approvals/user-approvals), a build may be forced to a stage even if it's not within the specified window. You can "force" the deployment by navigating to the build, selecting the relevant build, and then selecting "force".
 
 ![View Deployment](/resources/docs/BuildMaster-Pipeline-ForceDeployment.png){height="" width="70%"}
 

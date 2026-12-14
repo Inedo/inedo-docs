@@ -57,16 +57,16 @@ Note that manage is a proxy attribute for all application-related attributes (pi
 :::
 
 ### Builds: Add Notes<sup>A</sup>
-This allows users to create [release/build notes](/docs/buildmaster/modeling-your-applications/buildmaster-releases/buildmaster-applications-releases-notes).
+This allows users to create [release/build notes](/docs/buildmaster/applications-releases/releases/release-notes).
 
 ### Builds: Create<sup>A</sup>
-Create allows users to only create new [builds](/docs/buildmaster/builds-continuous-integration/buildmaster-builds).
+Create allows users to only create new [builds](/docs/buildmaster/builds-and-ci/builds).
 
 ### Builds: Deploy<sup>A E</sup>
 Deploy allows users to promote a build to a stage that it is eligible to deploy to (i.e. passed gates, deployment windows, etc).
 
 ### Builds: Edit Notes<sup>A</sup>
-This allows users to edit or delete [release/build notes](/docs/buildmaster/modeling-your-applications/buildmaster-releases/buildmaster-applications-releases-notes).
+This allows users to edit or delete [release/build notes](/docs/buildmaster/applications-releases/releases/release-notes).
 
 ### Builds: Force<sup>A E</sup>
 Force allows users to bypass gates.
@@ -83,11 +83,11 @@ View Deployment Logs and View Deployment Debug Logs are primarily designed to re
 
 ### Calendars: Manage<sup>A</sup>
 
-This allows users to create, edit, and delete system [calendars](/docs/buildmaster/modeling-your-applications/buildmaster-releases/buildmaster-applications-releases-calendars).
+This allows users to create, edit, and delete system [calendars](/docs/buildmaster/applications-releases/releases/calendars).
 
 
 ### Configuration Files: View Instance<sup>A E</sup>
-View allows users to open [configuration files](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) and view the contents for a specific environment.
+View allows users to open [configuration files](/docs/buildmaster/deployment-cd/configuration-files) and view the contents for a specific environment.
 
 ### Configuration Files: Edit Instance<sup>A E</sup>
 Edit will allow users to create, edit, and delete configuration file instances in a specific environment.
@@ -111,7 +111,7 @@ This attribute primarily exists to allow some users to view credentials only ass
 
 ### Infrastructure; Manage
 
-This allows users to create, edit, and delete [infrastructure](/docs/buildmaster/administration-agents-and-infrastructure/buildmaster-servers) (servers, roles, and environments).
+This allows users to create, edit, and delete [infrastructure](/docs/buildmaster/infrastructure/buildmaster-servers) (servers, roles, and environments).
 
 :::  (info) 
 This can provide transitive access to all connected servers and should be granted with extreme care.
@@ -125,7 +125,7 @@ This allows users to create, edit, and delete [pipelines](/docs/buildmaster/depl
 
 ### Releases: Manage<sup>A</sup>
 
-This allows users to create [releases](/docs/buildmaster/modeling-your-applications/buildmaster-releases), change variables, and change release status.
+This allows users to create [releases](/docs/buildmaster/applications-releases/releases), change variables, and change release status.
 
 ### Releases: Manage Issues <sup>A</sup>
 
@@ -143,7 +143,7 @@ Manage will allow users to create, edit, and delete scripts. Note that this prov
 
 
 ### SQL Scripts: View Contents<sup>A</sup>
-View allows users to view [SQL change scripts](/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-databases) for an application.
+View allows users to view [SQL change scripts](/docs/buildmaster/deployment-cd/databases) for an application.
 
 ### SQL Scripts: Manage<sup>A</sup>
 Manage allows users to edit, delete, and change releases for SQL change scripts in an application, but also manage database connections.

@@ -52,4 +52,4 @@ Perform-ManualOperation
 );
 ```
 
-A Manual Operation is not required in order to do this, a simple email notification will work just as well, followed by a [user approval](/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-user-approvals) in a further stage of the pipeline.
+A Manual Operation is not required in order to do this, a simple email notification will work just as well, followed by a [user approval](/docs/buildmaster/deployment-cd/gates-approvals/user-approvals) in a further stage of the pipeline.

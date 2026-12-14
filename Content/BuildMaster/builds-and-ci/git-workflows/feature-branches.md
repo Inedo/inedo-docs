@@ -40,7 +40,7 @@ The Feature Branch Pipeline template includes three stages:
 
 ![buildmaster-git-featurebranch-pipeline](/resources/docs/buildmaster-git-featurebranch-pipeline.png){height="" width=""}
 
-The first stage (Build) works like most build stages in other pipelines. When you create a new build, you select the feature branch you want, and the pipeline runs your [build script](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts). 
+The first stage (Build) works like most build stages in other pipelines. When you create a new build, you select the feature branch you want, and the pipeline runs your [build script](/docs/buildmaster/builds-and-ci/build-scripts). 
 
 ![buildmaster-git-featurebranch-build](/resources/docs/buildmaster-git-featurebranch-build.png){height="" width="50%"}
 
@@ -67,7 +67,7 @@ After the build is deployed to the final stage, a [pipeline event listener](/doc
 
      
 ## Monitoring Git for New Feature Branches and Commits
-You can configure a [Git Repository Monitor](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-git-repository-monitors) to automatically create new builds when a new feature branch is created or a commit is detected on a feature branch.
+You can configure a [Git Repository Monitor](/docs/buildmaster/builds-and-ci/git-source-control/repository-monitors) to automatically create new builds when a new feature branch is created or a commit is detected on a feature branch.
 
 To do this, navigate to Settings > Resource Monitors in your application, then click Add Monitor. After selecting Git Repository Monitor from the list, you can specify a branch filter that uses a wildcard expression such as `feature/*`:
 

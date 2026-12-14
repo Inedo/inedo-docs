@@ -29,7 +29,7 @@ This tab will only be displayed if the Packages & Dependencies build feature is 
 
 ## Adding to Your Build Scripts
 
-The easiest way to add Packages & Dependencies information to your builds is by checking the Scan for Package Dependencies box in your [Build Script Templates](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts):
+The easiest way to add Packages & Dependencies information to your builds is by checking the Scan for Package Dependencies box in your [Build Script Templates](/docs/buildmaster/builds-and-ci/build-scripts):
 
 ![buildmaster-build-script-template](/resources/docs/buildmaster-build-script-template.png){height="" width="50%"}
 

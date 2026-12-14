@@ -3,7 +3,7 @@ title: "Build Reports"
 order: 2
 ---
 
-Build reports are used to attach some form of generated text output with a specific [build](/docs/buildmaster/builds-continuous-integration/buildmaster-builds) in order to display the output directly on the Build Overview page. Typical use cases for a build report are:
+Build reports are used to attach some form of generated text output with a specific [build](/docs/buildmaster/builds-and-ci/builds) in order to display the output directly on the Build Overview page. Typical use cases for a build report are:
 
 *   Diff comparison report between two sets of files on disk
 *   Diff comparison of most-recent artifact contents vs. previously-captured artifact contents
@@ -12,7 +12,7 @@ Build reports are used to attach some form of generated text output with a speci
 As an implementation detail, build reports are associated with an execution, therefore if a build deployment is re-executed (or executed in a different stage), captured reports of the same name will overwrite the existing report.
 
 :::(Info) (Note:)
- Build reports are not persisted by [application backup/restore](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-applications-concepts-backup-restore). To maintain important information across this boundary, use build artifacts instead.
+ Build reports are not persisted by [application backup/restore](/docs/buildmaster/applications-releases/applications/backup-restore). To maintain important information across this boundary, use build artifacts instead.
 :::
 
 ## Capturing Build Reports

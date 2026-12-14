@@ -6,7 +6,7 @@ order: 2
 
 [Azure DevOps](https://azure.microsoft.com/en-us/services/devops/) is a CI/CD service provided as part of Microsoft's Azure platform. Their [Pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/) support containers natively, so many shops building and deploying containers turn to Azure DevOps Pipelines.
 
-While BuildMaster performs excellent [continuous integration and build automation](/docs/buildmaster/builds-continuous-integration/buildmaster-builds), there are good reasons teams may choose to continue using Azure DevOps:
+While BuildMaster performs excellent [continuous integration and build automation](/docs/buildmaster/builds-and-ci/builds), there are good reasons teams may choose to continue using Azure DevOps:
 
  - **Save time and resources on retraining** - if you're already familiar with Azure DevOps and the processes you've set up, you won't have to spend time learning something new
  - **Reuse complex automations** - processes like automated testing are complex to develop and are often fragile; moving these established, sensitive processes to a new system like BuildMaster will require some degree of effort that might be better spent elsewhere
@@ -23,7 +23,7 @@ A large percentage of customers use BuildMaster alongside Azure DevOps in exactl
 While both Azure DevOps and BuildMaster use the term "build," the concepts are slightly different.
 
  - A "build" in Azure DevOps is effectively the result of a build pipeline running and typically includes build artifacts as part of the attached output. Once a pipeline is configured, it almost always has a one-to-one relationship with a commit to an Azure Repo.
- - A [BuildMaster build](/docs/buildmaster/builds-continuous-integration/buildmaster-builds) is a broader concept. It represents a new version of an application or component that may be released to production using a pipeline with various stages that represent your software delivery process. Builds have a lifecycle that is not only visible to business stakeholders but which can also be approved at different stages in the process and are organized under [releases](/docs/buildmaster/modeling-your-applications/buildmaster-releases) and [applications](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts) that testers, operations, and managers understand.
+ - A [BuildMaster build](/docs/buildmaster/builds-and-ci/builds) is a broader concept. It represents a new version of an application or component that may be released to production using a pipeline with various stages that represent your software delivery process. Builds have a lifecycle that is not only visible to business stakeholders but which can also be approved at different stages in the process and are organized under [releases](/docs/buildmaster/applications-releases/releases) and [applications](/docs/buildmaster/applications-releases/applications) that testers, operations, and managers understand.
 
 ## Installing the Azure DevOps Extension
 
@@ -106,7 +106,7 @@ While leaving the `Branch` property blank will refer to the `<default>` branch f
 
 ## Pushing Artifacts from Azure DevOps to an Artifact Repository 
 
-To push artifacts from Azure DevOps to BuildMaster or an artifact repository like [ProGet](https://inedo.com/proget), refer to the [Trigger from External Systems](/docs/buildmaster/reference/api/buildmaster-ci-cd-continuous-integration-importing-builds-trigger-via-api) documentation to see the variety of ways you can do this.
+To push artifacts from Azure DevOps to BuildMaster or an artifact repository like [ProGet](https://inedo.com/proget), refer to the [Trigger from External Systems](/docs/buildmaster/reference/api/howto-trigger-via-api) documentation to see the variety of ways you can do this.
 
 ## Capturing Azure DevOps Build Numbers 
 
@@ -120,7 +120,7 @@ Capturing this reference at build time is very important so you can see *exactly
 
 BuildMaster gives you a lot of flexibility in capturing this information. Although you could always manually dig through the execution logs to find this information, a simpler approach is as follows:
  1. Specify an *output parameter* on the appropriate operation (such as [import artifact](#importing-builds) or [queue build](#queuing-builds)); the operation will them set the value of runtime variable to Azure DevOps's build number
- 2. Set a [build configuration variable](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) from the runtime variable; because runtime variables only exist during build time, capturing this as a build variable will create a permanent record on the build
+ 2. Set a [build configuration variable](/docs/buildmaster/scripting/variables) from the runtime variable; because runtime variables only exist during build time, capturing this as a build variable will create a permanent record on the build
 
 ### Example: Capturing a Queued Build Number 
 

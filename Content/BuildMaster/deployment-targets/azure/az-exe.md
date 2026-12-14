@@ -6,7 +6,7 @@ order: 2
 When using BuildMaster to deploy applications, you may first need to create the target you want to deploy to. This is a typical solution if you want to access cloud services such as Microsoft Azure.
 
 :::(Info) (NOTE:)
-In BuildMaster 2022.9+, we have added new Azure operations and a script template.  See our [Azure App Services](/docs/buildmaster/deployment-targets/azure/azure) documentation.
+In BuildMaster 2022.9+, we have added new Azure operations and a script template.  See our [Azure App Services](/docs/buildmaster/deployment-targets/azure/app-services) documentation.
 :::
 
 ## Before We Begin

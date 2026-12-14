@@ -3,7 +3,7 @@ title: "Customizing How Variables are Displayed (Rendered)"
 order: 2
 ---
 
-Sometimes, the [variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) that you'll add to your builds or releases may have long and obscure values that are difficult for people to read. 
+Sometimes, the [variables](/docs/buildmaster/scripting/variables) that you'll add to your builds or releases may have long and obscure values that are difficult for people to read. 
 
 [Variable Prompts (Templates)](/docs/buildmaster/scripting/variables/prompts) allow you to control how the values are displayed (rendered) on these pages so that you can better support use-cases such as:
 
@@ -117,4 +117,4 @@ Prior to BuildMaster 7.0, a different feature called Variable Value Renderers wa
 
 A value variable may be specified at the system, application group, or application level, and applies to variables displayed on the following pages: build overview, release overview, application settings, and pipeline details.
 
-To add a custom renderer, visit the Administration > Variables > Value Renderers tab, and enter the name and scope of the variable that will use the custom renderer. Variables denoted as [sensitive](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables#sensitive-variables) in the UI will be rendered as _(hidden)_ regardless of whether a value renderer matches or not.
+To add a custom renderer, visit the Administration > Variables > Value Renderers tab, and enter the name and scope of the variable that will use the custom renderer. Variables denoted as [sensitive](/docs/buildmaster/scripting/variables#sensitive-variables) in the UI will be rendered as _(hidden)_ regardless of whether a value renderer matches or not.

@@ -1402,6 +1402,7 @@
   <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-junit" to="/docs/buildmaster/development-platforms/java/junit" />
   <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-maven" to="/docs/buildmaster/development-platforms/java/maven" />
   <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-scala" to="/docs/buildmaster/development-platforms/java/scala" />
+  <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/deploying-java-applications-to-tomcat" to="/docs/buildmaster/development-platforms/java/tomcat" />
   <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-java/buildmaster-platforms-java-wildfly" to="/docs/buildmaster/development-platforms/java/wildfly" />
   <redirect from="/docs/buildmaster/otterscript-execution-engine" to="/docs/buildmaster/scripting" />
   <redirect from="/docs/buildmaster/otterscript-execution-engine/buildmaster-otterscript-overview" to="/docs/buildmaster/scripting/otterscript-overview" />

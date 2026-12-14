@@ -9,7 +9,7 @@ Variables allow for extreme flexibility when modeling your [deployment plans](/d
 *   Conditional execution using an [If/Else Block](/docs/executionengine/otterscript/statements-and-blocks/if-else)
 *   Iteration/enumeration using a [ForEach Block](/docs/executionengine/otterscript/statements-and-blocks/foreach)
 
-Like [configuration variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables)—which are essentially values that you can assign to a server—application, environment, release, etc., runtime variables are used by the execution engine while running a plan.
+Like [configuration variables](/docs/buildmaster/scripting/variables)—which are essentially values that you can assign to a server—application, environment, release, etc., runtime variables are used by the execution engine while running a plan.
 
 Runtime Variable Types
 ----------------------
@@ -50,7 +50,7 @@ When you create a runtime variable with the [**Set Variable Value**](/docs/execu
 ### Execution Log
 ![](/resources/docs/otterscript-variable-nested-log.png){height="" width=""}
 
-While setting both runtime and [Configuration Variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) may lead to confusion if overused, it does allow for greater reuse of [plans](/docs/buildmaster/deployment-cd/deployment-scripts) and templates by allowing the same plan or template to used at different development environments where things like certificates, keys, and data might _need_ to be different for testing.
+While setting both runtime and [Configuration Variables](/docs/buildmaster/scripting/variables) may lead to confusion if overused, it does allow for greater reuse of [plans](/docs/buildmaster/deployment-cd/deployment-scripts) and templates by allowing the same plan or template to used at different development environments where things like certificates, keys, and data might _need_ to be different for testing.
 
 ## Relation to Configuration Variables
 

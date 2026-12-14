@@ -48,7 +48,7 @@ The CI Badge API provides a simple way to allow external tools to query build st
 
 ### API Usage
 
-Each of these endpoints requires that an API key with CI Badge access be provided with each request. In the examples, a query string is used for simplicity, since most rendered versions are submitted directly to a web page, but you could also use a header, a form value, or a JSON property. See [API Access & API Keys](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security#api-keys) for more information.
+Each of these endpoints requires that an API key with CI Badge access be provided with each request. In the examples, a query string is used for simplicity, since most rendered versions are submitted directly to a web page, but you could also use a header, a form value, or a JSON property. See [API Access & API Keys](/docs/buildmaster/configuring-team/security#api-keys) for more information.
 
 ::: (INFO)
 As a best practice, API keys used for the CI Badge API should _only_ allow access to the CI Badge API and not have access to other APIs, as they are visible to anyone with access to the external system.

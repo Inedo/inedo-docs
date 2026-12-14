@@ -10,15 +10,15 @@ BuildMaster can help you build your Maven-based Java projects, which you can the
 [Maven](https://maven.apache.org/) is a command-line tool that's used to compile Java projects and package them into an artifact (JAR, WAR, EAR, etc.). It's used by all of the major IDEs (Eclipse, Netbeans, IntelliJ), as well as BuildMaster. 
 :::
 
-This article focuses primarily on how to work with Maven in your [build script](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts), so that you can create the artifacts you need to deploy later on in your [pipeline](/docs/buildmaster/deployment-cd/pipelines).
+This article focuses primarily on how to work with Maven in your [build script](/docs/buildmaster/builds-and-ci/build-scripts), so that you can create the artifacts you need to deploy later on in your [pipeline](/docs/buildmaster/deployment-cd/pipelines).
 
 ## Installing and Configuring Maven
 Before building your Maven project using BuildMaster, you'll need to make sure that both [Maven is installed](https://maven.apache.org/install.html) *and* the appropriate JDK is installed on your build server.
 
-Alternatively, you can use a Docker container image like [maven on Docker Hub](https://hub.docker.com/_/maven/); see [Image-based Services (Containerized Builds)](/docs/buildmaster/administration/buildmaster-image-based-services) to learn more.
+Alternatively, you can use a Docker container image like [maven on Docker Hub](https://hub.docker.com/_/maven/); see [Image-based Services (Containerized Builds)](/docs/buildmaster/administration/image-based-services) to learn more.
 
 ## Build Maven Project Script Template
-The easiest way to work with Maven in BuildMaster is with the [Build Maven Project Script Template](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-maven-project-script-template). It's a simple, no-code solution that will check out your code from Git, run Maven, then capture build artifacts for later deployment.
+The easiest way to work with Maven in BuildMaster is with the [Build Maven Project Script Template](/docs/buildmaster/builds-and-ci/build-scripts/maven-project-template). It's a simple, no-code solution that will check out your code from Git, run Maven, then capture build artifacts for later deployment.
 
 ![buildmaster-maven-build-with-npm-template](/resources/docs/buildmaster-maven-build-with-npm-template.png){height="" width="50%"}
 

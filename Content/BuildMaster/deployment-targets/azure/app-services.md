@@ -11,9 +11,9 @@ BuildMaster 2022.9 and later includes built-in operations for deploying your app
 BuildMaster's Azure Web App operations require the [Azure CLI (az.exe)](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-windows?view=azure-cli-latest) to be installed on the server that is executing Azure deployment stage. Typically, this is the BuildMaster server itself.
 
 ## Connecting to Azure
-To connect to Azure, you will need to use an [Azure Service Principal](https://learn.microsoft.com/en-us/azure/active-directory/develop/howto-create-service-principal-portal) on your Azure portal, and then an [Azure Service Principal resource in BuildMaster](/docs/buildmaster/deployment-targets/azure/buildmaster-azure-howto-connect). 
+To connect to Azure, you will need to use an [Azure Service Principal](https://learn.microsoft.com/en-us/azure/active-directory/develop/howto-create-service-principal-portal) on your Azure portal, and then an [Azure Service Principal resource in BuildMaster](/docs/buildmaster/deployment-targets/azure/howto-connect). 
 
-See [HOWTO: Connect BuildMaster to Azure](/docs/buildmaster/deployment-targets/azure/buildmaster-azure-howto-connect) for step-by-step guidance on how to do this.
+See [HOWTO: Connect BuildMaster to Azure](/docs/buildmaster/deployment-targets/azure/howto-connect) for step-by-step guidance on how to do this.
 
 ## Deploying to Azure Web Apps
 When deploying to an Azure Web, there are two different methods to deploying your application; slotted deploy and direct deploy.  

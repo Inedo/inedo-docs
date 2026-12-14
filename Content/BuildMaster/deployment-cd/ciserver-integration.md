@@ -106,7 +106,7 @@ Describe how work.
 :::
 
 ### CI Server OtterScript Operations
-Under the hood, the Import CI Server Artifacts Template uses an operation like `Jenkins::ImportArtifacts` or `TeamCity::ImportArtifacts` to import your CI server artifacts into BuildMaster. You can also use this—and other CI-based operations—when creating OtterScripts for more complex or advanced scenarios.  There are slight differences in each operation, but the concepts are all the same. View our [Jenkins](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jenkins) and [TeamCity](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-teamcity) documentation for more details.
+Under the hood, the Import CI Server Artifacts Template uses an operation like `Jenkins::ImportArtifacts` or `TeamCity::ImportArtifacts` to import your CI server artifacts into BuildMaster. You can also use this—and other CI-based operations—when creating OtterScripts for more complex or advanced scenarios.  There are slight differences in each operation, but the concepts are all the same. View our [Jenkins](/docs/buildmaster/integrations/jenkins) and [TeamCity](/docs/buildmaster/integrations/teamcity) documentation for more details.
 
 
 #### Import-Artifacts Operations

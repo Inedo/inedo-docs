@@ -61,11 +61,11 @@ The Add Server menu in the BuildMaster UI will present you with three options fo
 * **PowerShell:** Connects to the remote server using PowerShell remoting 
 * **SSH:** Connects to the remote server using SSH (Linux-only) 
 
-After adding a server, you'll be able to assign a [server role](/docs/buildmaster/administration-agents-and-infrastructure/server-roles) that describes a purpose or function of the server. This will also let you deploy to server role target so that you don't have to explicitly specify server names.
+After adding a server, you'll be able to assign a [server role](/docs/buildmaster/infrastructure/server-roles) that describes a purpose or function of the server. This will also let you deploy to server role target so that you don't have to explicitly specify server names.
 
 ## Deploying to Servers
 
-In addition to using [Server Roles](/docs/buildmaster/administration-agents-and-infrastructure/server-roles), there are two ways to deploy to a server:
+In addition to using [Server Roles](/docs/buildmaster/infrastructure/server-roles), there are two ways to deploy to a server:
 
 ### Pipeline Stage Target
 
@@ -94,7 +94,7 @@ Server variables can be created and modified on the Overview page of a given ser
 ![](/resources/docs/Server-variables-alt.png){height="" width=""}
 
 ## Servers and Environments  
-[Environments](/docs/buildmaster/infrastructure/environments) are a logical grouping of Servers, and generally describes one stage of the development process (development, testing, Q/A, production, staging, etc.).  They're also used in [security and access controls](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security) to allow or restrict users from performing various tasks. 
+[Environments](/docs/buildmaster/infrastructure/environments) are a logical grouping of Servers, and generally describes one stage of the development process (development, testing, Q/A, production, staging, etc.).  They're also used in [security and access controls](/docs/buildmaster/configuring-team/security) to allow or restrict users from performing various tasks. 
 
 You can associate one server with multiple environments, but [this is not recommended](/docs/buildmaster/infrastructure/environments#multiple-environments-per-server) as it can lead to unexpected behaviors.
 

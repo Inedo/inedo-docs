@@ -6,7 +6,7 @@ order: 1
 Resource Monitors have a wide variety of uses in BuildMaster, including:
 * Creating a build when a pull request on a [Git feature branches](/docs/buildmaster/builds-and-ci/git-workflows/feature-branches) is open
 * [Importing from a Jenkins server)](/docs/buildmaster/deployment-cd/ciserver-integration) when a successful Jenkins build has a custom parameter named `RELEASE_CANDIDATE` set to `TRUE`
-* Running an OtterScript when a change is detected in a [Subversion repository](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-subversion)
+* Running an OtterScript when a change is detected in a [Subversion repository](/docs/buildmaster/integrations/subversion)
     
 There are three aspects to a resource monitor:
 * **[Resource](/docs/buildmaster/configuring-team/credentials-resources)** to monitor, such as a Git Repo, SVN repo, CI Project, etc.
@@ -24,9 +24,9 @@ Resource monitors can be configured under Application > Settings.
 
 Depending on the [extensions](/docs/buildmaster/reference/extensions) you have installed, you will see different options available.  Common ones include:
 
- * **[Git Repository Monitors](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-git-repository-monitors)**; monitors one or many branches in a Git repository for new commits, and optionally filters if there is an open pull request. You can also create/edit by clicking the ⚡icon next to the branch name, on the Branches page.
+ * **[Git Repository Monitors](/docs/buildmaster/builds-and-ci/git-source-control/repository-monitors)**; monitors one or many branches in a Git repository for new commits, and optionally filters if there is an open pull request. You can also create/edit by clicking the ⚡icon next to the branch name, on the Branches page.
 * **CI Project Monitor**; monitors a [CI project)](/docs/buildmaster/deployment-cd/ciserver-integration) for new builds, and optionally filters by status (e.g. `SUCCCESS`) and custom parameters (`RELEASE_CANDIDATE`). You can also create/edit by clicking the ⚡icon on the CI Builds page.
-* **Subversion**; monitors a path within a [Subversion Repository](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-subversion) for a new revision number
+* **Subversion**; monitors a path within a [Subversion Repository](/docs/buildmaster/integrations/subversion) for a new revision number
 
 Note that [GitLab & GitHub Webhook Monitors](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-webhooks) will also be displayed when you click add monitor. These are considered legacy features, and we do not recommend using them.
 
@@ -42,7 +42,7 @@ There are four options for scheduling recurring jobs:
 Custom schedules are defined with a Quartz-flavored cron expression. These can be complex (see [cron expression syntax](https://en.wikipedia.org/wiki/Cron#CRON_expression)), but if you search online for "cron expression generators" you may find a tool that matches your needs. For example: [https://freeformatter.com/cron-expression-generator-quartz.html](https://freeformatter.com/cron-expression-generator-quartz.html)
 
 ## Action: Create Build Using a Release
-This action is used to create new builds in a [releases](/docs/buildmaster/modeling-your-applications/buildmaster-releases), as well as create new releases.
+This action is used to create new builds in a [releases](/docs/buildmaster/applications-releases/releases), as well as create new releases.
 
 ### Git Repositories & CI Projects
 Releases can be associated with a branch in a Git repository or a CI project. When monitoring these resource types, BuildMaster will only create a new build if a change is detected in this context.

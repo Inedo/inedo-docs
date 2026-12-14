@@ -3,7 +3,7 @@ title: "HOWTO: Build and Deploy an ASP.NET MVC Application (CI/CD)"
 order: 1
 ---
 
-BuildMaster can [build](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts) and [deploy](/docs/buildmaster/deployment-cd/deployment-scripts) a multitude of applications to various environments, each with their own specific settings.
+BuildMaster can [build](/docs/buildmaster/builds-and-ci/build-scripts) and [deploy](/docs/buildmaster/deployment-cd/deployment-scripts) a multitude of applications to various environments, each with their own specific settings.
 
 In this guide we will look at creating an ASP.NET CORE application called ["vatcompweb"](https://gitlab.com/inedo-samples/vatcompweb) in BuildMaster from code hosted in a GitLab repository. We will then look at how we can deploy it to IIS in Integration, Testing and Production environments in a pipeline, which determines where the build will be deployed, as well as what approvals are required before deploying to each stage.
 
@@ -13,13 +13,13 @@ In this guide we will look at creating an ASP.NET CORE application called ["vatc
 
 ## Step 1: Create Application
 
-An [Application](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts) in Buildmaster is connected to a source like a Git Repository and is used to build and/or deploy a web application or other project. 
+An [Application](/docs/buildmaster/applications-releases/applications) in Buildmaster is connected to a source like a Git Repository and is used to build and/or deploy a web application or other project. 
 
 Start by creating a new application by navigating to "Applications" and selecting "Create Application".
 
 ![Create Application](/resources/docs/buildmaster-newapp-createapp.png){height="" width="50%"}
 
-Next select the source of the application. BuildMaster will offer several sources, the most common being [Git Repositories](/docs/buildmaster/builds-and-ci/git-source-control) and CI Tools such as [Jenkins](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jenkins) and [TeamCity](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-teamcity). As we are connecting to GitLab, select "Git Repository".
+Next select the source of the application. BuildMaster will offer several sources, the most common being [Git Repositories](/docs/buildmaster/builds-and-ci/git-source-control) and CI Tools such as [Jenkins](/docs/buildmaster/integrations/jenkins) and [TeamCity](/docs/buildmaster/integrations/teamcity). As we are connecting to GitLab, select "Git Repository".
 
 ![Select Source](/resources/docs/buildmaster-newapp-source.png){height="" width="50%"}
 
@@ -27,7 +27,7 @@ Now select the Source Control. BuildMaster will offer a range of sources for you
 
 ![Select GitLab](/resources/docs/buildmaster-gitrepo-gitlab.png){height="" width="50%"}
 
-From here enter your Gitlab user name and Personal Access Token [generated from your Gitlab profile](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-gitlab#generating-a-gitlab-personal-access-token). Then select "Select GitLab Repository".
+From here enter your Gitlab user name and Personal Access Token [generated from your Gitlab profile](/docs/buildmaster/integrations/gitlab#generating-a-gitlab-personal-access-token). Then select "Select GitLab Repository".
 
 ![Enter Credentials](/resources/docs/buildmaster-gitrepo-credentials.png){height="" width="50%"}
 
@@ -71,7 +71,7 @@ BuildMaster will offer a range of script templates. Again, BuildMaster will dete
 
 From here, first select your applications solution ".csproj" file.
 
-Then, you'll need to select your Nuget Package Source. We recommend [setting up a NuGet feed in ProGet](/docs/proget/overview#step-2-create-your-first-feed-in-proget?highlight=getting%20started%20with%20proget#step-2-create-your-first-feed-in-proget) and using that to manage the packages you use, For this example we have created one previously, that we named “public-nuget”, and will select that. For more information we recommend reading [Packages and Dependencies](/docs/buildmaster/builds-continuous-integration/buildmaster-build-packages-dependencies?highlight=packages%20and%20dependencies) to learn more.
+Then, you'll need to select your Nuget Package Source. We recommend [setting up a NuGet feed in ProGet](/docs/proget/overview#step-2-create-your-first-feed-in-proget?highlight=getting%20started%20with%20proget#step-2-create-your-first-feed-in-proget) and using that to manage the packages you use, For this example we have created one previously, that we named “public-nuget”, and will select that. For more information we recommend reading [Packages and Dependencies](/docs/buildmaster/builds-and-ci/packages-dependencies?highlight=packages%20and%20dependencies) to learn more.
 
 For "Build Configuration" select "Release" as we are creating a release build. 
 
@@ -101,7 +101,7 @@ The next step will be to inspect and confirm them. Start by selecting the files 
 
 ## Step 4: Create Configuration File
 
-[Configuration Files](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) allow you set and deploy environment-specific configuration values without the need for code changes, manually logging into servers, or deploying the entire application.
+[Configuration Files](/docs/buildmaster/deployment-cd/configuration-files) allow you set and deploy environment-specific configuration values without the need for code changes, manually logging into servers, or deploying the entire application.
 
 To create one navigate to "Settings" > "Configuration Files" and then select "Create Application Configuration File". BuildMaster provides several configuration options. To view these, select "All Options".
 
@@ -125,7 +125,7 @@ The "Instance Security" tab allows us to ensure the security of our environment 
 
 ![Instance Security Tab](/resources/docs/buildmaster-configurationfiles-security.png){height="" width="50%"}
 
-You can also specify deployment options which are covered in more detail on our [Configuration Files](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files#creating-an-application-configuration-file?#creating-an-application-configuration-file) page. For now though, select "Create Configuration File".
+You can also specify deployment options which are covered in more detail on our [Configuration Files](/docs/buildmaster/deployment-cd/configuration-files#creating-an-application-configuration-file?#creating-an-application-configuration-file) page. For now though, select "Create Configuration File".
 
 ## Step 5: Create Deploy Script
 
@@ -175,7 +175,7 @@ You will be redirected to your application's release page. From here select "Cre
 
 ## Step 7: Create Release
 
-Next we will need to create a [Release](/docs/buildmaster/modeling-your-applications/buildmaster-releases). This is used to model and visualize a software release, that is, to create, test, and deliver code changes to a production environment in a consistent process, grouping related builds together under a common release number and deployment pipeline.
+Next we will need to create a [Release](/docs/buildmaster/applications-releases/releases). This is used to model and visualize a software release, that is, to create, test, and deliver code changes to a production environment in a consistent process, grouping related builds together under a common release number and deployment pipeline.
 
 To create a release, navigate to "Release" > "Create Release". Specify the release "Branch", "Pipeline", "Release Number" and "Release Name", and then select "Create Release".
 

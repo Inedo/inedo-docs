@@ -16,7 +16,7 @@ This page will walk you through setting up a multi-cadence release in BuildMaste
 ## Prerequisites
 
 This guide assumes that you have already:
-* [Created your application](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-howto-build-and-deploy-an-aspnet-mvc-application) in BuildMaster and connected it to source control (e.g., GitHub), so that branches and commits are visible on each build.
+* [Created your application](/docs/buildmaster/applications-releases/applications/howto-aspnet-mvc-application) in BuildMaster and connected it to source control (e.g., GitHub), so that branches and commits are visible on each build.
 * Connected the rest of your toolchain to the application, so BuildMaster can show what’s inside each build. For example, [connecting an issue tracker](/docs/buildmaster/applications-releases/issue-tracking) (e.g., Jira) lets issues be associated with builds and releases.
 
 ## Step 1: Create a Major Release Pipeline
@@ -173,7 +173,7 @@ Finally, make sure you scroll up to the top of the pipeline page and select "Com
 Unlike the Major pipeline, we haven't added any manual approvals here. Builds that meet these requirements are free to move forward, which keeps your fixed-cadence releases on schedule.
 
 ### Creating Variable Prompts
-[Variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) let you write a single deployment script that works across multiple environments, and have BuildMaster ask users for parameter values before a build is created or deployed using Variable Prompts. For example, a prompt at the Testing stage can let the tester choose whether to enable new features after deployment, so the same build can be checked with a feature off and then on without needing a separate build. In addition we'll add a prompt to define whether or not to restart services after deployment.
+[Variables](/docs/buildmaster/scripting/variables) let you write a single deployment script that works across multiple environments, and have BuildMaster ask users for parameter values before a build is created or deployed using Variable Prompts. For example, a prompt at the Testing stage can let the tester choose whether to enable new features after deployment, so the same build can be checked with a feature off and then on without needing a separate build. In addition we'll add a prompt to define whether or not to restart services after deployment.
 
 Navigate to your **<span style="color: #4CAF50;">Routine Release</span>** pipeline, scroll down to the Testing stage and select "Add an input prompt or constant".
 
@@ -201,7 +201,7 @@ With both pipelines in place, we will now create a release in each one to see ho
 Then we will create a Routine release, which will pre-populate with just a code cutoff and a short QA window. Putting the two side by side shows how much more planning a Major release involves compared with a Routine one. It also gives us something to look at in the next step, where we will view both tracks on the calendar.
 
 ### Creating a Major Release
-To create a Major release, navigate to your Major release pipeline and [create a new release](/docs/buildmaster/modeling-your-applications/buildmaster-releases). When prompted, set the [release target date](/docs/buildmaster/modeling-your-applications/buildmaster-releases#target-dates) for the scheduled deployment.
+To create a Major release, navigate to your Major release pipeline and [create a new release](/docs/buildmaster/applications-releases/releases). When prompted, set the [release target date](/docs/buildmaster/applications-releases/releases#target-dates) for the scheduled deployment.
 
 ![](/resources/docs/buildmaster-release-major-create.png){height="" width="50%"}
 
@@ -237,4 +237,4 @@ To create a custom calendar, navigate to "Administration" > "Manage Calendars" (
 
 ![](/resources/docs/buildmaster-calendar-create.png){height="" width="50%"}
 
-For more details on the options available when creating a customized calendar, read [Creating Custom Calendars](/docs/buildmaster/modeling-your-applications/buildmaster-releases/buildmaster-applications-releases-calendars)
+For more details on the options available when creating a customized calendar, read [Creating Custom Calendars](/docs/buildmaster/applications-releases/releases/calendars)

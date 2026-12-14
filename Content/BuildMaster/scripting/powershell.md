@@ -51,7 +51,7 @@ psexec >>
 >>;
 ```
 
-BuildMaster automatically replaces [variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) within the script. In the example above, `$ApplicationName` would be replaced with the name of the application being built or deployed.
+BuildMaster automatically replaces [variables](/docs/buildmaster/scripting/variables) within the script. In the example above, `$ApplicationName` would be replaced with the name of the application being built or deployed.
 
 ## Using PowerShell Parameters
 BuildMaster uses [Comment-based Help](https://blog.inedo.com/powershell/what-is-comment-based-help) to generate descriptions and inputs for your PowerShell scripts. This makes it easy to find and use your scripts in the OtterScript editor:
@@ -80,7 +80,7 @@ After selecting the statement, you'll also see the input parameters as follows:
 
 ![buildmaster-scripts-osve](/resources/docs/buildmaster-scripts-osve-statement.png){height="" width="50%"}
 
-BuildMaster expands upon PowerShell's `.SYNOPSIS` and `.PARAMETER` keywords with [Augmented Help](/docs/buildmaster/otterscript-execution-engine/buildmaster-scripting-augmented-help), allowing you to add more details, like default values, restricted values, etc.—all of which improve the GUI generated for the OtterScript Visual Editor.  
+BuildMaster expands upon PowerShell's `.SYNOPSIS` and `.PARAMETER` keywords with [Augmented Help](/docs/buildmaster/scripting/augmented-help), allowing you to add more details, like default values, restricted values, etc.—all of which improve the GUI generated for the OtterScript Visual Editor.  
 
 ### Using a PowerShell Output Parameter
 The easiest way to return a value from PowerShell to OtterScript is using an output parameter:

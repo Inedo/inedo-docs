@@ -241,8 +241,8 @@ Inedo Docs is the documentation portal for our software products (ProGet, BuildM
 
 ### **BuildMaster** {.icon .buildmaster}
 - [Getting Started With BuildMaster](/docs/buildmaster/overview)
-- [What is a "Build" in BuildMaster?](/docs/buildmaster/builds-continuous-integration/buildmaster-builds)
-- [Build Scripts & Templates](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts)
+- [What is a "Build" in BuildMaster?](/docs/buildmaster/builds-and-ci/builds)
+- [Build Scripts & Templates](/docs/buildmaster/builds-and-ci/build-scripts)
       
 </div><div class="block">
 

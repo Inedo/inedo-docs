@@ -58,7 +58,7 @@ To help mitigate an accidental deployment, deploying into Production requires an
 After a build is deployed to Production, you must manually set it as deployed.
 
 ## Monitoring Git for New Hotfix Branches and Commits
-You can configure a [Git Repository Monitor](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-git-repository-monitors) to automatically create new builds when a new hotfix branch is created or a commit is detected on a hotfix branch.
+You can configure a [Git Repository Monitor](/docs/buildmaster/builds-and-ci/git-source-control/repository-monitors) to automatically create new builds when a new hotfix branch is created or a commit is detected on a hotfix branch.
 
 To do this, navigate to Settings > Resource Monitors in your application and click Add Monitor. After selecting Git Repository Monitor from the list, you can specify a branch filter that uses a wildcard expression such as hotfix/*`:
 

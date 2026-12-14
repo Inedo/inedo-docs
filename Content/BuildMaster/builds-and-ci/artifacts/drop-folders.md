@@ -51,7 +51,7 @@ The Drop Folder Import application template will automatically create the follow
 
  - Import [plan](/docs/buildmaster/deployment-cd/deployment-scripts) - a script that captures the build output from the drop folder
  - Release [pipeline](/docs/buildmaster/deployment-cd/pipelines) - a pipeline that uses the import plan in the first stage
- - `$DropFolder` [configuration variable](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) - referenced in the import plan as the root folder for the build output
+ - `$DropFolder` [configuration variable](/docs/buildmaster/scripting/variables) - referenced in the import plan as the root folder for the build output
 
 Once the application is generated in BuildMaster, creating a new build will capture all files in `$DropFolder\$ReleaseNumber` into a [build artifact](/docs/buildmaster/builds-and-ci/artifacts) that can be deployed to future pipeline stages.
 
@@ -72,7 +72,7 @@ The Drop Folder Monitor application template will automatically create the follo
  - Monitor [plan](/docs/buildmaster/deployment-cd/deployment-scripts) - a script that runs periodically, and if `ready.txt` exists in the `$DropFolder`, the import plan is run
  - Import [plan](/docs/buildmaster/deployment-cd/deployment-scripts) - a script that captures the build output from the drop folder
  - Release [pipeline](/docs/buildmaster/deployment-cd/pipelines) - a pipeline that uses the import plan in the first stage
- - `$DropFolder` &nbsp;[configuration variable](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) - referenced in the import plan as the root folder for the build output
+ - `$DropFolder` &nbsp;[configuration variable](/docs/buildmaster/scripting/variables) - referenced in the import plan as the root folder for the build output
 
 Once the application is generated, BuildMaster will continuously monitor `$DropFolder` for a file named `ready.txt` and when found, will create a new build to capture all other files in `$DropFolder` into a [build artifact](/docs/buildmaster/builds-and-ci/artifacts) that can be deployed to future pipeline stages. After the files are captured, they are deleted from the drop folder to prepare for the next time files are dropped into it.
 

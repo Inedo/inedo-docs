@@ -72,7 +72,7 @@ Create-Artifact InfraConfig;
 
 When Terraform is run interactively (i.e., manually on the command line), it prompts the user for input. This usually involves environment-specific values (such as DNS or host names) or sensitive secrets (such as a password or API key).
 
-While you could use a [Release Template](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-applications-releases-templates) to prompt for input at various points in the delivery process, it's simpler and more secure to use a [configuration file asset](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) to store these values. 
+While you could use a [Release Template](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-applications-releases-templates) to prompt for input at various points in the delivery process, it's simpler and more secure to use a [configuration file asset](/docs/buildmaster/deployment-cd/configuration-files) to store these values. 
 
 The easiest way to do this is by creating a `env-config.tfvars` configuration file asset with one instance per environment you intend to deploy to.
 

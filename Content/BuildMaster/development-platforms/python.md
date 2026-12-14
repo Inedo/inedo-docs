@@ -23,7 +23,7 @@ BuildMaster ensures consistently fast and reliable deployment, regardless of sco
 The process of using Python in BuildMaster is simple:
 
  - Start by getting code from your [source control repository](/docs/buildmaster/builds-and-ci/git-source-control/ci-server) (from GitLab, GitHub, SVN, etc.)
- - You can also use a [drop folder](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts/buildmaster-drop-folders)
+ - You can also use a [drop folder](/docs/buildmaster/builds-and-ci/artifacts/drop-folders)
  - Next [install dependent packages using pip](#using-pip-and-buildmaster)
  - Then [execute unit tests against your code](#using-pyunit-and-buildmaster)
 
@@ -58,7 +58,7 @@ There are several approaches to handling this type of configuration in Python:
  - .py files that are included and directly incorporate those configuration values as runtime variables
  - .json, .yaml, .ini, or other data files that are parsed and read by the application
 
-Both methods are equally popular; it's generally a matter of preference for your development team. Regardless, BuildMaster manages both in the same way, using configuration files. Configuration file assets store configuration files with multiple instances and provide a multi-table editor for editing and comparing those instances. (See the [Configuration Files documentation](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) to learn more.)  
+Both methods are equally popular; it's generally a matter of preference for your development team. Regardless, BuildMaster manages both in the same way, using configuration files. Configuration file assets store configuration files with multiple instances and provide a multi-table editor for editing and comparing those instances. (See the [Configuration Files documentation](/docs/buildmaster/deployment-cd/configuration-files) to learn more.)  
   
 ## Deploying Python Web Applications with BuildMaster 
 
@@ -79,7 +79,7 @@ exec systemctl start uwsgi;
   
 Since you cannot overwrite code that is running, you must stop it before you make your changes, then restart the code for the changes to take effect.
 
-There are also advanced patterns like [blue/green](/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-patterns/buildmaster-ci-cd-deployment-patterns-blue-green).  
+There are also advanced patterns like [blue/green](/docs/buildmaster/deployment-cd/deployment-patterns/blue-green).  
     
 ### Deploying Python Desktop/Utility Applications with BuildMaster 
 

@@ -8,7 +8,7 @@ A script template is a simple, no-code solution for performing common build or d
 The Deploy Windows Service script template will:
 * [Stop Windows Service](#stop-windows-service) to allow for the artifact to be deployed
 * [Deploy Artifact](#deploying-artifact), which will synchronize the contents of the artifacts file and target directory by performing an incremental transfer
-* optionally [Deploy an application configuration file](#deploying-config-files), which can be either a [built-in configuration file](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) or a configuration transform
+* optionally [Deploy an application configuration file](#deploying-config-files), which can be either a [built-in configuration file](/docs/buildmaster/deployment-cd/configuration-files) or a configuration transform
 * [Start Windows Service](#start-windows-service) again.
 
 This article will detail the options for these steps, as well as how they're performed.
@@ -43,7 +43,7 @@ The `Deploy-Artifact` operation will be run with the target path as the `To` par
 If you selected an option for the "Configuration file" field, the script template will deploy or transform a configuration file.
 
 ### Deploy BuildMaster Configuration File
-If "Deploy BuildMaster Configuration File" is selected, you must have first created a [configuration file](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) in your BuildMaster application. You may select this configuration file from the Config File Options tab to include it as part of your deployment.
+If "Deploy BuildMaster Configuration File" is selected, you must have first created a [configuration file](/docs/buildmaster/deployment-cd/configuration-files) in your BuildMaster application. You may select this configuration file from the Config File Options tab to include it as part of your deployment.
 
 :::(Info) (🛠 OtterScript Notes)
 The `Deploy-ConfigFile` operation will be run with the `ConfigFile` parameter set as the selected configuration file, the `Instance` parameter set as the selected instance, and the `To` parameter as the target path.

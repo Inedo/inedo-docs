@@ -10,7 +10,7 @@ BuildMaster is licensed by number of users on an annual or perpetual basis. Thre
 BuildMaster Free has no user limit and includes all the features of BuildMaster Enterprise with two important differences:
 
 1.  Every authenticated user in the system is authorized to perform any function, effectively making every authenticated user a System Administrator
-2.  View-only access for all unauthenticated users (see [Specific Guest Account Tasks](/docs/buildmaster/administration/buildmaster-licensing#guest-tasks) for a complete list of granted task attributes)
+2.  View-only access for all unauthenticated users (see [Specific Guest Account Tasks](/docs/buildmaster/administration/licensing#guest-tasks) for a complete list of granted task attributes)
 
 BuildMaster Basic allows up to 20 users, but does not allow high availability/load balancing or single sign-on authentication.
 

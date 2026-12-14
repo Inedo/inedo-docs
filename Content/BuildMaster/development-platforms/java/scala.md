@@ -19,7 +19,7 @@ $ sbt
 
 ## Deploying Scala Applications 
 
-Scala applications are packaged in the same way as Java applications (e.g., JAR, WAR, or EAR files). This means, they can be deployed in exactly the same way as any other Java application (refer to the [Deploying Java Applications](/docs/buildmaster/development-platforms/buildmaster-platforms-java#deployment) documentation to see a list of deployment methods).
+Scala applications are packaged in the same way as Java applications (e.g., JAR, WAR, or EAR files). This means, they can be deployed in exactly the same way as any other Java application (refer to the [Deploying Java Applications](/docs/buildmaster/development-platforms/java#deployment) documentation to see a list of deployment methods).
 
 ## Automation with BuildMaster 
 

@@ -109,7 +109,7 @@ This step uses the `DotNet::Build` or `DotNet::Publish` operation, depending on 
 :::
 
 ### Building Using a Docker Container
-By default, .NET projects will built by executing `dotnet build` or `dotnet publish` commands in a working directory on a target server. However, if you've enabled BuildMaster's [Image-based Services](/docs/buildmaster/administration/buildmaster-image-based-services) feature, you can configure .NET projects to build inside of a Docker container instead.  
+By default, .NET projects will built by executing `dotnet build` or `dotnet publish` commands in a working directory on a target server. However, if you've enabled BuildMaster's [Image-based Services](/docs/buildmaster/administration/image-based-services) feature, you can configure .NET projects to build inside of a Docker container instead.  
 
 To do this, select the "Docker" tab, check "Run in container" and then select the image you would like to use to build your project or solution. You can add or customize the images in this list under Admin > Image-based Services. When selected, the script will function mostly the same, except `dotnet build` or `dotnet publish` will be executed in the container using the working directory as a mounted volume.
 

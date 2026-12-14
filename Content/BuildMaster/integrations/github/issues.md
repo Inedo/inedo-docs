@@ -22,7 +22,7 @@ After connecting to your issue or project tracker, BuildMaster will periodically
 
 This issue store tracks the following information about each issue:
 
-- **Release** - a specific [Release](/docs/buildmaster/modeling-your-applications/buildmaster-releases) of a [BuildMaster Application](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts)
+- **Release** - a specific [Release](/docs/buildmaster/applications-releases/releases) of a [BuildMaster Application](/docs/buildmaster/applications-releases/applications)
 - **Issue ID** - the number GitHub assigned to an issue, such as 1281
 - **Type** - the *first* label on an issue, usually something like bug or feature
 - **Status** - the issue's state, either open or closed
@@ -51,7 +51,7 @@ This issue source will periodically synchronize with GitHub. We've configured an
 
 BuildMaster will automatically and periodically perform one synchronization for each active release in the system. This means that a release is always in context and you can use any of the [variable functions](/docs/buildmaster/reference/functions) that rely on a release to be in context: [$ApplicationName](/docs/buildmaster/reference/functions/applications/applicationname), [$ReleaseNumber](/docs/buildmaster/reference/functions/releases/releasenumber), [$ReleaseName](/docs/buildmaster/reference/functions/releases/releasename), [$ReleaseNumberPart()](/docs/buildmaster/reference/functions/releases/releasenumberpart), etc.
 
-You can also use any [configuration variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) that are accessible from a release context: release, application, application group, or system.
+You can also use any [configuration variables](/docs/buildmaster/scripting/variables) that are accessible from a release context: release, application, application group, or system.
 
 ## Creating Milestones
 

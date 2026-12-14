@@ -8,8 +8,8 @@ The Deploy Azure Web App Script Template is a simple, no-code solution for deplo
 This script template will:
 * [Stop Azure Web App](#stop-azure-web-app) to allow for the artifact to be deployed
 * [Deploy Artifact](#deploying-artifact), which will synchronize the contents of the artifacts file and target directory by performing an incremental transfer
-* [Deploy Azure Web App](#deploying-azure-web-app), which will deploy a specified web app, including the option to [deploy to a slot](/docs/buildmaster/deployment-targets/azure/azure#deploying-to-azure-web-apps)
-* optionally [Deploy an application configuration file](#deploying-config-files), which can be a [built-in configuration file](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files)
+* [Deploy Azure Web App](#deploying-azure-web-app), which will deploy a specified web app, including the option to [deploy to a slot](/docs/buildmaster/deployment-targets/azure/app-services#deploying-to-azure-web-apps)
+* optionally [Deploy an application configuration file](#deploying-config-files), which can be a [built-in configuration file](/docs/buildmaster/deployment-cd/configuration-files)
 * [Start Azure Web App](#start-azure-web-app) again.
 
 This article will detail the options for these steps, as well as how they're performed.
@@ -80,7 +80,7 @@ The `Azure::Deploy-AzureWebApp` operation will be run with the following paramet
 If you selected an option for the "Configuration file" field, the script template will deploy a configuration file.
 
 ### Deploy BuildMaster Configuration File
-If "Deploy BuildMaster Configuration File" is selected, you must have first created a [configuration file](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) in your BuildMaster application. You may select this configuration file from the Config File Options tab to include it as part of your deployment.  
+If "Deploy BuildMaster Configuration File" is selected, you must have first created a [configuration file](/docs/buildmaster/deployment-cd/configuration-files) in your BuildMaster application. You may select this configuration file from the Config File Options tab to include it as part of your deployment.  
 
 The script template will first deploy the configuration to the working directory and then deploy it as a static file to your Azure Web App at the specified target path.
 

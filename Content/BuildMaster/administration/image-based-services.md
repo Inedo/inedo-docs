@@ -13,7 +13,7 @@ Image-based Services are a BuildMaster 2023 Feature, and available on a preview 
 To enable Image-based Services, navigate to Admin > Image-based Servers.
 
 :::(Warning) (Docker Engine is Required)
-Before enabling this feature, a Docker engine must be installed on either the BuildMaster server, or on [a server connected to BuildMaster](/docs/buildmaster/administration-agents-and-infrastructure/buildmaster-servers). If BuildMaster cannot detect a Docker engine, you won't be able to enable or use image-based services.
+Before enabling this feature, a Docker engine must be installed on either the BuildMaster server, or on [a server connected to BuildMaster](/docs/buildmaster/infrastructure/buildmaster-servers). If BuildMaster cannot detect a Docker engine, you won't be able to enable or use image-based services.
 
 See [Installing & Integrating with Docker Engine](/docs/buildmaster/docker/engine-integration) to learn more.
 :::
@@ -35,7 +35,7 @@ An Image-based Service  is essentially a reference to a Docker image in a reposi
 BuildMaster includes references to the official container images for a variety of platforms; you can edit these or add your own.
 
 ## Using Containers to Build 
-When [Image-based Services](/docs/buildmaster/administration/buildmaster-image-based-services) are enabled, script templates like [Build .NET Project](/docs/buildmaster/builds-and-ci/build-scripts/net-project-template) and [Build Maven Project](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-maven-project-script-template) will display a "Docker Options" tab that lets you select the Image-based Service to run your build script in.
+When [Image-based Services](/docs/buildmaster/administration/image-based-services) are enabled, script templates like [Build .NET Project](/docs/buildmaster/builds-and-ci/build-scripts/net-project-template) and [Build Maven Project](/docs/buildmaster/builds-and-ci/build-scripts/maven-project-template) will display a "Docker Options" tab that lets you select the Image-based Service to run your build script in.
 
 The list of available services will depend on the capabilities; for example, the "Build .NET Project" template will show `.NET`-capable services.
 

@@ -14,11 +14,11 @@ BuildMaster is designed to continuously deliver your applications and components
 
 ## Connecting to Azure DevOps 
 
-Before you connect Azure DevOps to BuildMaster, you must integrate Azure DevOps with your BuildMaster instance. To integrate Azure DevOps, [install the Azure DevOps extension](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-azure-devops#extension) and, if necessary, [configure authentication](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-azure-devops#authentication).
+Before you connect Azure DevOps to BuildMaster, you must integrate Azure DevOps with your BuildMaster instance. To integrate Azure DevOps, [install the Azure DevOps extension]((/docs/buildmaster/integrations/azure-devops#extension) and, if necessary, [configure authentication](/docs/buildmaster/integrations/azure-devops/importing-builds#authentication).
 
 ## Associating Issues with BuildMaster Releases
 
-To associate issues with an Azure DevOps [issue source](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking#issues-sources), the following fields need to be configured:
+To associate issues with an Azure DevOps [issue source](/docs/buildmaster/applications-releases/issue-tracking#issue-sources), the following fields need to be configured:
 
  - **Project** - should be the name of the project
  - **Iteration path** - used to associated work item versions/sprints with release numbers in BM (commonly something like `Sprint $ReleaseNumber`)
@@ -33,7 +33,7 @@ All issues stored in Azure Boards are implemented as work items under the hood. 
 
 BuildMaster will automatically and periodically perform one synchronization for each active release in the system. This means that a release is always in context and you can use any of the [variable functions](/docs/buildmaster/reference/functions) that rely on a release to be in context: [`$ApplicationName`](/docs/buildmaster/reference/functions/applications/applicationname), [`$ReleaseNumber`](/docs/buildmaster/reference/functions/releases/releasenumber), [$ReleaseName](/docs/buildmaster/reference/functions/releases/releasename), [`$ReleaseNumberPart()`](/docs/buildmaster/reference/functions/releases/releasenumberpart), etc.
 
-You can also use any [configuration variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) that are accessible from a release context: release, application, application-group, or system.
+You can also use any [configuration variables](/docs/buildmaster/scripting/variables) that are accessible from a release context: release, application, application-group, or system.
 
 ### Syncing Issues in BuildMaster
 
@@ -43,7 +43,7 @@ This issue source tracks the following information about each issue:
 
 | BuildMaster Term | Azure Boards Field | Description |
 |--|--|--|
-| Release | Iteration Path | a specific [release](/docs/buildmaster/modeling-your-applications/buildmaster-releases) of a [BuildMaster application](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts) |
+| Release | Iteration Path | a specific [release](/docs/buildmaster/applications-releases/releases) of a [BuildMaster application](/docs/buildmaster/applications-releases/applications) |
 | Issue ID | ID | a human-readable identifier, such has HDARS-1281, sometimes referred to as the visible ID |
 | Type | Type | the kind of work item (e.g. Epic, Issue, Task) |
 | Status | State | the issue's status (e.g. To Do, Doing, Done) |
