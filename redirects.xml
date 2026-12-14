@@ -257,7 +257,7 @@
   <redirect from="/docs/buildmaster-reference-extensions" to="/docs/buildmaster/reference/extensions" modified="7/18/2024 2:59:32 PM" />
   <redirect from="/docs/howto-import-generated-docs" to="/docs/buildmaster/reference/howto-import-generated-docs" modified="7/18/2024 2:59:32 PM" />
   <redirect from="/docs/buildmaster-reference-api" to="/docs/buildmaster/reference/api" modified="7/18/2024 2:59:32 PM" />
-  <redirect from="/docs/buildmaster-ci-cd-continuous-integration-server-badges" to="/docs/buildmaster/reference/api/buildmaster-ci-cd-continuous-integration-server-badges" modified="7/18/2024 2:59:32 PM" />
+  <redirect from="/docs/buildmaster-ci-cd-continuous-integration-server-badges" to="/docs/buildmaster/reference/api/badges" modified="7/18/2024 2:59:32 PM" />
   <redirect from="/docs/buildmaster-ci-cd-continuous-integration-importing-builds-trigger-via-api" to="/docs/buildmaster/reference/api/buildmaster-ci-cd-continuous-integration-importing-builds-trigger-via-api" modified="7/18/2024 2:59:32 PM" />
   <redirect from="/docs/buildmaster-reference-api-variables" to="/docs/buildmaster/reference/api/variables" modified="7/18/2024 2:59:32 PM" />
   <redirect from="/docs/buildmaster-reference-api-health" to="/docs/buildmaster/reference/api/health" modified="7/18/2024 2:59:32 PM" />
@@ -1124,7 +1124,7 @@
   <redirect from="/docs/buildmaster-integrations-github-branching" to="/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control" modified="12/6/2022 12:00:00 AM" />
   <redirect from="/docs/buildmaster-integrations-github-ci" to="/docs/buildmaster-git-source-control#git-workflows-pipelines" modified="12/6/2022 12:00:00 AM" />
   <redirect from="/docs/buildmaster-integrations-github-source-control" to="/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control" modified="12/6/2022 12:00:00 AM" />
-  <redirect from="/docs/buildmaster-reference-api-ci-badge" to="/docs/buildmaster/reference/api/buildmaster-ci-cd-continuous-integration-server-badges" modified="12/6/2022 12:00:00 AM" />
+  <redirect from="/docs/buildmaster-reference-api-ci-badge" to="/docs/buildmaster/reference/api/badges" modified="12/6/2022 12:00:00 AM" />
   <redirect from="/docs/buildmaster-ci-cd-deployment-plans" to="/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts" modified="12/5/2022 12:00:00 AM" />
   <redirect from="/docs/buildmaster-ci-cd-continuous-integration-server-plans" to="/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts" modified="12/5/2022 12:00:00 AM" />
   <redirect from="/docs/buildmaster-applications-concepts-templates" to="/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-application-templates" modified="11/30/2022 12:00:00 AM" />
@@ -1370,16 +1370,16 @@
   <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security" to="/docs/buildmaster/configuring-team/security" />
   <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security/buildmaster-administration-security-creating-tasks" to="/docs/buildmaster/configuring-team/security/creating-tasks" />
   <redirect from="/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security/buildmaster-administration-security-preventing-restricted" to="/docs/buildmaster/configuring-team/security/preventing-deployment" />
-  <redirect from="/docs/buildmaster/modeling-your-application" to="/docs/buildmaster/applications-releases" />
+  <redirect from="/docs/buildmaster/modeling-your-applications" to="/docs/buildmaster/applications-releases" />
   <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts" to="/docs/buildmaster/applications-releases/applications" />
   <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-applications-concepts-backup-restore" to="/docs/buildmaster/applications-releases/applications/backup-restore" />
   <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-howto-build-and-deploy-an-aspnet-mvc-application" to="/docs/buildmaster/applications-releases/applications/howto-aspnet-mvc-application" />
-  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases" to="/docs/buildmaster/applications-releases/releases" />
-  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases/buildmaster-applications-releases-calendars" to="/docs/buildmaster/applications-releases/releases/calendars" />
-  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases/buildmaster-applications-releases-notes" to="/docs/buildmaster/applications-releases/releases/release-notes" />
-  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-releases/howto-multi-cadence" to="/docs/buildmaster/applications-releases/releases/howto-multi-cadence" />
-  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-applications-issue-tracking" to="/docs/buildmaster/applications-releases/issue-tracking" />
-  <redirect from="/docs/buildmaster/modeling-your-application/buildmaster-applications-issue-tracking/buildmaster-applications-creating-issues-automatically" to="/docs/buildmaster/applications-releases/issue-tracking/creating-issues-automatically" />
+  <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-releases" to="/docs/buildmaster/applications-releases/releases" />
+  <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-releases/buildmaster-applications-releases-calendars" to="/docs/buildmaster/applications-releases/releases/calendars" />
+  <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-releases/buildmaster-applications-releases-notes" to="/docs/buildmaster/applications-releases/releases/release-notes" />
+  <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-releases/howto-multi-cadence" to="/docs/buildmaster/applications-releases/releases/howto-multi-cadence" />
+  <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking" to="/docs/buildmaster/applications-releases/issue-tracking" />
+  <redirect from="/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking/buildmaster-applications-creating-issues-automatically" to="/docs/buildmaster/applications-releases/issue-tracking/creating-issues-automatically" />
   <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-node-js" to="/docs/buildmaster/development-platforms/node-js" />
   <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-php" to="/docs/buildmaster/development-platforms/php" />
   <redirect from="/docs/buildmaster/development-platforms/buildmaster-platforms-python" to="/docs/buildmaster/development-platforms/python" />
@@ -1431,7 +1431,7 @@
   <redirect from="/docs/buildmaster/deployment-targets/azure/buildmaster-azure-howto-connect" to="/docs/buildmaster/deployment-targets/azure/howto-connect" />
   <redirect from="/docs/buildmaster/reference/api/buildmaster-administration-security-api-keys" to="/docs/buildmaster/reference/api/access-keys" />
   <redirect from="/docs/buildmaster/reference/api/buildmaster-ci-cd-continuous-integration-importing-builds-trigger-via-api" to="/docs/buildmaster/reference/api/howto-trigger-via-api" />
-  <redirect from="/docs/otter/reference/api/buildmaster-ci-cd-continuous-integration-server-badges" to="/docs/buildmaster/reference/api/badges" />
+  <redirect from="/docs/buildmaster/reference/api/buildmaster-ci-cd-continuous-integration-server-badges" to="/docs/buildmaster/reference/api/badges" />
   <redirect from="/docs/buildmaster/reference/api/buildmaster-appmanagement-api" to="/docs/buildmaster/reference/api/appmanagement" />
   <redirect from="/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-clone" to="/docs/buildmaster/reference/api/appmanagement/clone" />
   <redirect from="/docs/buildmaster/reference/api/buildmaster-appmanagement-api/buildmaster-appmanagement-create" to="/docs/buildmaster/reference/api/appmanagement/create" />
