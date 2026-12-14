@@ -14,7 +14,7 @@ BuildMaster is designed to continuously deliver your applications and components
 
 ## Connecting to GitHub 
 
-Before connecting GitHub issues with BuildMaster, you must integrate GitHub with your BuildMaster instance. To integrate with GitHub, [install the GitHub extension](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-github#extension) and, if necessary, [configure authentication](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-github#authentication).
+Before connecting GitHub issues with BuildMaster, you must integrate GitHub with your BuildMaster instance. To integrate with GitHub, [install the GitHub extension](/docs/buildmaster/integrations/github#extension) and, if necessary, [configure authentication](/docs/buildmaster/integrations/github#authentication).
 
 ### Synchronizing Issues to BuildMaster
 

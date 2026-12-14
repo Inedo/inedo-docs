@@ -15,11 +15,11 @@ With development and coding effort, you can convert some of your existing .NET p
  - [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads) installed
  - Ensure that ".NET Core build tools" is chosen during installation/modification
 
-A further [comparison between the tools](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-core#comparison) is documented below.
+A further [comparison between the tools](/docs/buildmaster/development-platforms/dotnet/core#comparison) is documented below.
 
 ### Building with MSBuild
 
-Refer to the [Building .NET Console Applications](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-console-app#building) documentation to see how to use MSBuild. .NET Core projects can be built exactly the same way.
+Refer to the [Building .NET Console Applications](/docs/buildmaster/development-platforms/dotnet/console-app#building) documentation to see how to use MSBuild. .NET Core projects can be built exactly the same way.
 
 ### Building with `dotnet.exe`
 
