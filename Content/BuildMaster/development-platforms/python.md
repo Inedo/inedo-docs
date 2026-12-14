@@ -22,7 +22,7 @@ BuildMaster ensures consistently fast and reliable deployment, regardless of sco
 
 The process of using Python in BuildMaster is simple:
 
- - Start by getting code from your [source control repository](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-ci-cd-continuous-integration-server-source-control) (from GitLab, GitHub, SVN, etc.)
+ - Start by getting code from your [source control repository](/docs/buildmaster/builds-and-ci/git-source-control/ci-server) (from GitLab, GitHub, SVN, etc.)
  - You can also use a [drop folder](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts/buildmaster-drop-folders)
  - Next [install dependent packages using pip](#using-pip-and-buildmaster)
  - Then [execute unit tests against your code](#using-pyunit-and-buildmaster)
@@ -106,7 +106,7 @@ Now that you have an artifact with your bundled Python executable, you can send 
   
 ## Running Unit Tests Against Your Python Application
 
-BuildMaster supports [automatically running unit tests](/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-unit-tests) for your Python applications.  
+BuildMaster supports [automatically running unit tests](/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests) for your Python applications.  
 Unit testing offers several benefits, including automatically detecting issues before human testing, which saves time and moves issues further to the left in your pipeline.
 
 To test with BuildMaster, use the `Python::Execute-PyUnit` operation. You can also see this live in the `Build-Advanced` OtterScript plan in the template application.  

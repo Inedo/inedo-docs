@@ -70,7 +70,7 @@ The arguments for both endpoints are the same, an API key (supplied as `key` or 
 | `$BuildNumber` | _(indexed)_ The latest execution of the specified build; it is recommended to supply an application specifier with this argument |
 | `_$CustomVariable_` | Using a custom variable name and value pair as an argument will locate a build with a matching variable value in context. Common examples are `$GitCommit`, `$Branch`, `$Tag` such that the first build found that matches this specified build variable and value will be used for the badge status. |
 
-Refer to the [examples](/docs/buildmaster/reference/api/buildmaster-ci-cd-continuous-integration-server-badges#examples) section for more information and use-cases.
+Refer to the [examples](/docs/buildmaster/reference/api/badges#examples) section for more information and use-cases.
 
 #### Image Endpoint
 

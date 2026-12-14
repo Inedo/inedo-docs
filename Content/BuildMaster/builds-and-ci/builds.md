@@ -11,7 +11,7 @@ Builds can also be used to:
 * deploy Docker container images
 * run scripts for general purposes or to control other applications
 
-Because of the wide variety of use cases, builds have a lot of features including [pipelines](/docs/buildmaster/deployment-cd/pipelines),  [releases](/docs/buildmaster/modeling-your-applications/buildmaster-releases), [artifacts](/docs/buildmaster/builds-and-ci/artifacts), [unit tests](/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-unit-tests), [reports](/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-reports), [variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables), [notes](/docs/buildmaster/modeling-your-applications/buildmaster-releases/buildmaster-applications-releases-notes), etc.  
+Because of the wide variety of use cases, builds have a lot of features including [pipelines](/docs/buildmaster/deployment-cd/pipelines),  [releases](/docs/buildmaster/modeling-your-applications/buildmaster-releases), [artifacts](/docs/buildmaster/builds-and-ci/artifacts), [unit tests](/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests), [reports](/docs/buildmaster/builds-and-ci/automated-testing-verification/build-reports), [variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables), [notes](/docs/buildmaster/modeling-your-applications/buildmaster-releases/buildmaster-applications-releases-notes), etc.  
 
 This article will cover the high-level use cases of builds, including:
 * [Git & Source Control Integration](#git-source-control-integration)
@@ -21,7 +21,7 @@ This article will cover the high-level use cases of builds, including:
 * [Build Lifecycle, Pipelines, and Releases](#build-lifecycle-pipelines-and-releases)
 
 ## Git & Source Control Integration
-Builds can be [tightly integrated with Git services](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control) such as GitHub, GitLab, Azure DevOps, and BitBucket. This makes it easy to create a build from any commit in a repository: 
+Builds can be [tightly integrated with Git services](/docs/buildmaster/builds-and-ci/git-source-control) such as GitHub, GitLab, Azure DevOps, and BitBucket. This makes it easy to create a build from any commit in a repository: 
 
 ![git-create-build](/resources/docs/git-create-build.png){height="" width="50%"}
 
@@ -29,11 +29,11 @@ This also allows you to quickly compare changes between builds and navigate dire
 
 ![git-build-commits](/resources/docs/git-build-commits.png){width="50%"}
 
-See [Git & Source Control](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control)  to learn more.
+See [Git & Source Control](/docs/buildmaster/builds-and-ci/git-source-control)  to learn more.
 
 
 ### SVN, TFS, and Other Source Control
-BuildMaster also supports other source control providers; see [Using SVN, TFS, etc.](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-ci-cd-continuous-integration-server-source-control) to learn more.
+BuildMaster also supports other source control providers; see [Using SVN, TFS, etc.](/docs/buildmaster/builds-and-ci/git-source-control/ci-server) to learn more.
 
 ## CI Server (Jenkins, etc.) Integration
 Builds can be [tightly integrated with CI servers](/docs/buildmaster/deployment-cd/ciserver-integration) like Jenkins or TeamCity, so you can "import" artifacts from a build on those servers and then deploy those artifacts later with BuildMaster.
@@ -63,7 +63,7 @@ When creating a build of your application in the UI, you may first be prompted t
 
 This option will appear if your application has multiple active [releases](/docs/buildmaster/modeling-your-applications/buildmaster-releases), multiple [pipelines](/docs/buildmaster/deployment-cd/pipelines), or multiple [build scripts](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts) that could be used.
 
-You may be also prompted to select a [Git branch/commit](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control) to use when building your code and see [variable prompts](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variable-prompts) that were defined in the pipeline.
+You may be also prompted to select a [Git branch/commit](/docs/buildmaster/builds-and-ci/git-source-control) to use when building your code and see [variable prompts](/docs/buildmaster/scripting/variables/prompts) that were defined in the pipeline.
 
 ![buildmaster-pipeline-variables-prompts](/resources/docs/buildmaster-pipeline-variables-prompts.png){height="" width=""}
 

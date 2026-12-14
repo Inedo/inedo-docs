@@ -13,7 +13,7 @@ curl -X POST -H "Content-Type: application/json" -H "X-ApiKey: abc12345" -d "{\"
 ```
 :::
 
-Importing and Exporting in BuildMaster can be quite complex, see [Migrating Application-by-Application](/docs/buildmaster/installation-maintenance/buildmaster-migrating-instance-to-new-server#additional-migration-notes) for more details on performing these. 
+Importing and Exporting in BuildMaster can be quite complex, see [Migrating Application-by-Application](/docs/buildmaster/installation-maintenance/migrating-instance-to-new-server#additional-migration-notes) for more details on performing these. 
 
 ## Request
 To import an application, simply `POST` to the URL with an [appropriate API Key](/docs/buildmaster/reference/api/appmanagement#authentication) and an  [ImportApplication](/docs/buildmaster/reference/api/appmanagement#import-application) object as the request body.

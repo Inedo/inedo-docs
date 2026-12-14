@@ -3,10 +3,10 @@ title: "GitLab"
 order: 2
 ---
 
-[GitLab](https://about.gitlab.com/) is a DevOps platform that has support for source control hosting, issue tracking, collaboration tools, and cloud-native deployment. While GitLab has support for its own pipelines, BuildMaster is designed to work alongside GitLab to provide a self-managed CI/CD solution using BuildMaster's [Git Integration](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control) and [Issue Tracking](/docs/buildmaster/applications-releases/issue-tracking).
+[GitLab](https://about.gitlab.com/) is a DevOps platform that has support for source control hosting, issue tracking, collaboration tools, and cloud-native deployment. While GitLab has support for its own pipelines, BuildMaster is designed to work alongside GitLab to provide a self-managed CI/CD solution using BuildMaster's [Git Integration](/docs/buildmaster/builds-and-ci/git-source-control) and [Issue Tracking](/docs/buildmaster/applications-releases/issue-tracking).
 
 ## Connecting to GitLab
-BuildMaster's [Git Integration](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control) allows you to connect to GitLab at application creation or through the application's settings page.  To connect BuildMaster to GitLab:
+BuildMaster's [Git Integration](/docs/buildmaster/builds-and-ci/git-source-control) allows you to connect to GitLab at application creation or through the application's settings page.  To connect BuildMaster to GitLab:
 
 1. Either create a new application or add a new connection on the application settings page, then select Git Repository
 ![select-connection-type](/resources/docs/select-connection-type.png){width="50%"}
@@ -53,11 +53,11 @@ Document GitLab Issue Source.
 :::
 
 ## GitLab and Scripting
-When your application uses a synchronized GitLab repository, you'll be able to create a build from any commit in the repository. When creating a build in this manner, the selected commit - along with its branch and repository - will be associated with that build and displayed throughout the UI. You can access those values in scripts with the `$Commit`, `$Branch`, and `$Repository` variable functions.  See [Git Build Scripts & Automations](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control#build-scripts-operations) for more information.
+When your application uses a synchronized GitLab repository, you'll be able to create a build from any commit in the repository. When creating a build in this manner, the selected commit - along with its branch and repository - will be associated with that build and displayed throughout the UI. You can access those values in scripts with the `$Commit`, `$Branch`, and `$Repository` variable functions.  See [Git Build Scripts & Automations](/docs/buildmaster/builds-and-ci/git-source-control#build-scripts-operations) for more information.
 
 ### GitLab Git Operations
 
-The GitLab integration supports all the standard [BuildMaster Git operations](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control#build-scripts-operations), but there are a couple things to keep in mind when using these operations.  
+The GitLab integration supports all the standard [BuildMaster Git operations](/docs/buildmaster/builds-and-ci/git-source-control#build-scripts-operations), but there are a couple things to keep in mind when using these operations.  
 
 
 #### Using Other Git Repositories
@@ -118,7 +118,7 @@ Git::Create-PullRequest
 This operation will also record the ID of the Pull Request on the Build, so that you can later access it with `$PullRequestId`.
 
 :::(Info) 
-The [Feature Branch Workflow Pipeline](/docs/buildmaster/builds-continuous-integration/buildmaster-ci-git-workflows/buildmaster-git-feature-branches) will create a script with the `Git::Create-PullRequest` operation. Try it out to see this in action.
+The [Feature Branch Workflow Pipeline](/docs/buildmaster/builds-and-ci/git-workflows/feature-branches) will create a script with the `Git::Create-PullRequest` operation. Try it out to see this in action.
 :::
 
 You may want to extend your Feature Branch workflow and let BuildMaster do the merging.

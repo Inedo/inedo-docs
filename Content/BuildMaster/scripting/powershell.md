@@ -20,7 +20,7 @@ By default, PowerShell will prefer using Windows PowerShell 5.1 when available. 
 If you are executing PowerShell from OtterScript, all the PowerShell operations have a `PreferWindowsPowerShell` parameter that can be set also.  This parameter will default to use `$PreferWindowsPowerShell`.
 :::
 
-You can also use [OtterScript](/docs/buildmaster/otterscript-execution-engine/buildmaster-otterscript-overview) to run these scripts on different servers, whether sequentially, in parallel, or even with branching and iterating (looping) logic.
+You can also use [OtterScript](/docs/buildmaster/scripting/otterscript-overview) to run these scripts on different servers, whether sequentially, in parallel, or even with branching and iterating (looping) logic.
 
 ### Using PSCall to Run PowerShell
 

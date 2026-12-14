@@ -45,7 +45,7 @@ BuildMaster facilitates both the technology side of MarketingOps—the process o
 
 ## Configuration in Source Control
 
-The first step is to put your WordPress theme or plugin code into source control.  Next, create a delivery pipeline for your custom Wordpress theme or plugin. BuildMaster integrates with a variety of [source control systems](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-ci-cd-continuous-integration-server-source-control), but we'll use GitHub for our examples in this document.
+The first step is to put your WordPress theme or plugin code into source control.  Next, create a delivery pipeline for your custom Wordpress theme or plugin. BuildMaster integrates with a variety of [source control systems](/docs/buildmaster/builds-and-ci/git-source-control/ci-server), but we'll use GitHub for our examples in this document.
 
 ### Example: Getting Your Code from GitHub
 

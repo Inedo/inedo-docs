@@ -14,7 +14,7 @@ FxCop is executed during a build in Visual Studio, and also by the `FxCopCmd.exe
 
 Any configured Roslyn Analyzers will already automatically be executed during the build process as long as a project's NuGet packages are restored, and the project is compiled with MSBuild.
 
-Alternatively, BuildMaster can execute FxCop in a build or deploy plan, then capture the output from the report into a [build report](/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-reports). 
+Alternatively, BuildMaster can execute FxCop in a build or deploy plan, then capture the output from the report into a [build report](/docs/buildmaster/builds-and-ci/automated-testing-verification/build-reports). 
  
 ### Pre-requisites: 
 

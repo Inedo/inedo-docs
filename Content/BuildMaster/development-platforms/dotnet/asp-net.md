@@ -32,7 +32,7 @@ The general process for building an ASP.NET application is as follows:
  - Capture artifact for deployment
 
 ### Using BuildMaster's Build .NET Project Script Template
-BuildMaster includes a number of script templates that offer a simple, no-code solution for performing common build or deployment operations and can be converted to OtterScript to allow more advanced solutions.  The [Build .NET Project Script Template](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-net-project-script-template) contains the most common operations needed to pull the source code, build, test (optional), and create an artifact of your ASP.NET application.
+BuildMaster includes a number of script templates that offer a simple, no-code solution for performing common build or deployment operations and can be converted to OtterScript to allow more advanced solutions.  The [Build .NET Project Script Template](/docs/buildmaster/builds-and-ci/build-scripts/net-project-template) contains the most common operations needed to pull the source code, build, test (optional), and create an artifact of your ASP.NET application.
 
 ![buildmaster-dotnet-build-with-npm-template](/resources/docs/buildmaster-dotnet-build-with-npm-template.png){ width="50%"}
 

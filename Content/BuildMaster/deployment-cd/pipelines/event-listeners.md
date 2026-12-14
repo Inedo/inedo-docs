@@ -55,7 +55,7 @@ These event listeners help you add flexibility to your pipeline and enable advan
 The script execution listener is particularly powerful, in that, you can use it to do anything from deprovisioning temporary environments to automating build/release status in BuildMaster.
 
 ### Advanced Usage:  “Run on Server”
-Under the hood, most of the event listeners implemented using [OtterScript & Operations](/docs/buildmaster/otterscript-execution-engine/buildmaster-otterscript-overview) that run on the local BuildMaster server (i.e. `localhost`).
+Under the hood, most of the event listeners implemented using [OtterScript & Operations](/docs/buildmaster/scripting/otterscript-overview) that run on the local BuildMaster server (i.e. `localhost`).
 
 In some cases (especially when Executing a Script), you may use a different server name. On the advanced tab of these OtterScript-backed operations, you can select a different server to use. 
 

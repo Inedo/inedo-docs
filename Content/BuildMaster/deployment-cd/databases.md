@@ -14,7 +14,7 @@ Database support is implemented through an [extensible feature](/docs/buildmaste
 
 ## Database Connections
 
-Database connections are essentially named database connection strings for a specific type of database (SQL Server, MySQL, Oracle, Postgres, etc.) that are associated with an [environment](/docs/buildmaster/administration-agents-and-infrastructure/environments).
+Database connections are essentially named database connection strings for a specific type of database (SQL Server, MySQL, Oracle, Postgres, etc.) that are associated with an [environment](/docs/buildmaster/infrastructure/environments).
 
 The [database operations](/docs/buildmaster/reference/operations) rely on these connection names, whereas the environment is used for security purposes:     
 

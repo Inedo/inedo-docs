@@ -69,7 +69,7 @@ In addition to using [Server Roles](/docs/buildmaster/administration-agents-and-
 
 ### Pipeline Stage Target
 
-You can specify a list of servers as a stage target in a [pipeline stage](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines#pipeline-stages). When the build is deployed to that stage, the stage target's deployment plan will be run against all those servers.
+You can specify a list of servers as a stage target in a [pipeline stage](/docs/buildmaster/deployment-cd/pipelines#pipeline-stages). When the build is deployed to that stage, the stage target's deployment plan will be run against all those servers.
 
 ### Servers and OtterScript
 
@@ -94,9 +94,9 @@ Server variables can be created and modified on the Overview page of a given ser
 ![](/resources/docs/Server-variables-alt.png){height="" width=""}
 
 ## Servers and Environments  
-[Environments](/docs/buildmaster/administration-agents-and-infrastructure/environments) are a logical grouping of Servers, and generally describes one stage of the development process (development, testing, Q/A, production, staging, etc.).  They're also used in [security and access controls](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security) to allow or restrict users from performing various tasks. 
+[Environments](/docs/buildmaster/infrastructure/environments) are a logical grouping of Servers, and generally describes one stage of the development process (development, testing, Q/A, production, staging, etc.).  They're also used in [security and access controls](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security) to allow or restrict users from performing various tasks. 
 
-You can associate one server with multiple environments, but [this is not recommended](/docs/buildmaster/administration-agents-and-infrastructure/environments#multiple-environments-per-server) as it can lead to unexpected behaviors.
+You can associate one server with multiple environments, but [this is not recommended](/docs/buildmaster/infrastructure/environments#multiple-environments-per-server) as it can lead to unexpected behaviors.
 
 ## Resource Pools
 

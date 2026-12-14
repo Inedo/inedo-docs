@@ -20,7 +20,7 @@ Regardless of when you started using BuildMaster, you wont be able to upgrade to
 We recommend upgrading to BuildMaster 4.9.10, and then BuildMaster 6.1. See [Upgrading from BuildMaster v3 and v4](/docs/buildmaster/installation-maintenance/buildmaster-upgrading/upgrading-from-buildmaster-v3-and-v4) to learn more.
 :::
 
-If moving away from legacy features is infeasible, we recommend installing a new instance of BuildMaster 6.2 side-by-side, and [migrating application-by-application](/docs/buildmaster/installation-maintenance/buildmaster-migrating-instance-to-new-server#migrating-applicationbyapplication) to the new system.  Your license will allow you use both instances, and you can migrate historical data using the [application back up/restore functionality](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-applications-concepts-backup-restore).
+If moving away from legacy features is infeasible, we recommend installing a new instance of BuildMaster 6.2 side-by-side, and [migrating application-by-application](/docs/buildmaster/installation-maintenance/migrating-instance-to-new-server#migrating-applicationbyapplication) to the new system.  Your license will allow you use both instances, and you can migrate historical data using the [application back up/restore functionality](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-applications-concepts-backup-restore).
 
 
 ## Changes in BuildMaster 6.2

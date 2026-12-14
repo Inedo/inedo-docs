@@ -45,7 +45,7 @@ On our [public instance of BuildMaster](https://buildmaster.inedo.com/), we have
 
 This issue source will only be active for applications within the [Extensions application group](https://buildmaster.inedo.com/all-applications?applicationGroupId=1) we've configured. Each of the applications in this group are named similarly to the repository; for example, there is a [Subversion application](https://buildmaster.inedo.com/applications/23/overview) in BuildMaster and an [inedox-subversion repository](https://github.com/inedo/inedox-subversion) in GitHub. When the issue source is synchronized, the expression `inedox-$ToLower($ApplicationName)` maps these together.
 
-This issue source will periodically synchronize with GitHub. We've configured an automatic check that [prevents deployments until all issues are resolved](/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-unit-tests).
+This issue source will periodically synchronize with GitHub. We've configured an automatic check that [prevents deployments until all issues are resolved](/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests).
 
 ### Variables and Issue Sources
 
@@ -67,7 +67,7 @@ Closing a milestone in GitHub means the version represented by that milestone wa
 
 Once you have BuildMaster connected to GitHub, the next step should be to ensure that releases with unresolved or uncompleted issues aren't deployed. This is an incredibly important part of pushing left, to ensure that issues are identified earlier in the CI/CD process, where they're cheaper and faster to fix and do less damage to the business.
 
-This can be done by configuring one of two [automated checks](/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-automated-checks) on your [release pipeline](/docs/buildmaster/deployment-cd/pipelines) that will prevent builds from being deployed to a particular stage unless all issues are closed. You can also permit builds to continue when a certain status is indicated, such as Resolved. Prior to deployment, these approvals will evaluate any issue associated with the release and block deployment if the approval is not met or is unresolved. For example:
+This can be done by configuring one of two [automated checks](/docs/buildmaster/deployment-cd/gates-approvals/automated-checks)) on your [release pipeline](/docs/buildmaster/deployment-cd/pipelines) that will prevent builds from being deployed to a particular stage unless all issues are closed. You can also permit builds to continue when a certain status is indicated, such as Resolved. Prior to deployment, these approvals will evaluate any issue associated with the release and block deployment if the approval is not met or is unresolved. For example:
 
 - **Issues in Status**; if you specified a status text (such as Resolved and Complete), any issue that doesn't have one of those statuses will cause the approval to be not met
 - **Require Issues Closed**; issues still open (i.e., with any status other than closed) will fail to be approved and will be blocked from moving on

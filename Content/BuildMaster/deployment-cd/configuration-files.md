@@ -72,7 +72,7 @@ If you have several configuration files with the same name - for example, that a
 :::
 
 ### Advanced: Securing Instances
-The "Instance security" tab allows you to associate each instance with an [Environment](/docs/buildmaster/administration-agents-and-infrastructure/environments). By doing so, you can control which users can view, edit, and deploy different instances of a configuration file. For example:
+The "Instance security" tab allows you to associate each instance with an [Environment](/docs/buildmaster/infrastructure/environments). By doing so, you can control which users can view, edit, and deploy different instances of a configuration file. For example:
 * A configuration file instance that's associated with a Production environment cannot be deployed to a server that's not in the Production environment.
 * Users can view configuration files instances in all instances except Production
 

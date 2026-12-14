@@ -23,7 +23,7 @@ There are also a few built-in resource types:
 * **NuGet Package Feed**; Interact with packages on a NuGet feed.
 * **Universal Package Feed**; Interact with packages on a ProGet-hosted universal feed.
 
-However, because these are implemented as [extensions](/docs/buildmaster/reference/extensions), many integrations like [Azure DevOps](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control), [Jira](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jira), [Jenkins](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jenkins), etc. will add additional types.
+However, because these are implemented as [extensions](/docs/buildmaster/reference/extensions), many integrations like [Azure DevOps](/docs/buildmaster/builds-and-ci/git-source-control), [Jira](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jira), [Jenkins](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jenkins), etc. will add additional types.
 
 ## Creating & Editing Secure Credentials
 

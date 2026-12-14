@@ -50,7 +50,7 @@ Resources refer to a specific resource in a service, e.g., a Git repository, a C
 In general, we don't recommend adding Git repositories or CI projects to the Administration pages, as the fields have no validation and aren't very intuitive. Instead, you should link them to individual applications or use variables and operations in your OtterScript.
 
 See the following documentation to learn more:
-* [Git & Source Control](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control)
+* [Git & Source Control](/docs/buildmaster/builds-and-ci/git-source-control)
 * [Importing Builds (Jenkins, TeamCity, etc.)](/docs/buildmaster/deployment-cd/ciserver-integration)
 
 ### Other Resource Types

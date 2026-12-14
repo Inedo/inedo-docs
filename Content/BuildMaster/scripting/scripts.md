@@ -9,7 +9,7 @@ order: 1
 :::
 
 
-BuildMaster uses scripts that you create to build and deploy your applications and perform other automation tasks that may be required. [OtterScript](/docs/buildmaster/otterscript-execution-engine/buildmaster-otterscript-overview) is the primary scripting language, but since OtterScript can be edited with a low-code, drag-and-drop editor, it may not feel like you're writing scripts at all.
+BuildMaster uses scripts that you create to build and deploy your applications and perform other automation tasks that may be required. [OtterScript](/docs/buildmaster/scripting/otterscript-overview) is the primary scripting language, but since OtterScript can be edited with a low-code, drag-and-drop editor, it may not feel like you're writing scripts at all.
 
 BuildMaster also supports other scripting languages—PowerShell, Bash (Shell), Windows Batch and Python—which means you can reuse your existing scripts and use them in the same way. Regardless of the type of script or how you edit it, scripts are versioned in BuildMaster and can even be stored in an external Git repository. See [Rafts & Git Storage](/docs/otter/scripting-in-otter/otter-rafts-and-git-storage) to learn more.
 

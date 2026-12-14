@@ -3,7 +3,7 @@ title: "Hotfix Branches"
 order: 3
 ---
 
-Hotfix branches allow developers to quickly fix critical issues in a production environment by working with the exact code deployed in production. Once the code is fixed, it can be quickly tested and deployed, and later merged into the main code. Like [feature branches](/docs/buildmaster/builds-continuous-integration/buildmaster-ci-git-workflows/buildmaster-git-feature-branches), hotfix branches prevent interfering with ongoing development. 
+Hotfix branches allow developers to quickly fix critical issues in a production environment by working with the exact code deployed in production. Once the code is fixed, it can be quickly tested and deployed, and later merged into the main code. Like [feature branches](/docs/buildmaster/builds-and-ci/git-workflows/feature-branches), hotfix branches prevent interfering with ongoing development. 
 
 There are a few options for integrating hotfix branches into your CI/CD pipeline. In this article, we'll discuss:
  * [Creating hotfix branches in Git that work best with automation](#using-hotfix-branches-in-git)

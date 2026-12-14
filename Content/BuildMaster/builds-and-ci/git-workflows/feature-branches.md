@@ -44,7 +44,7 @@ The first stage (Build) works like most build stages in other pipelines. When yo
 
 ![buildmaster-git-featurebranch-build](/resources/docs/buildmaster-git-featurebranch-build.png){height="" width="50%"}
 
-The next stage (Integration) works a little differently: it will [prompt the user](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variable-prompts) to select a target server for deployment:
+The next stage (Integration) works a little differently: it will [prompt the user](/docs/buildmaster/scripting/variables/prompts) to select a target server for deployment:
 
 ![buildmaster-git-featurebranch-deployint](/resources/docs/buildmaster-git-featurebranch-deployint.png){height="" width="50%"}
 
@@ -63,7 +63,7 @@ The `$Branch` variable refers to the branch of the current build, and the user w
 
 ![buildmaster-git-featurebranch-deployprod](/resources/docs/buildmaster-git-featurebranch-deployprod.png){height="" width="50%"}
 
-After the build is deployed to the final stage, a [pipeline event listener](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines/buildmaster-pipeline-event-listeners) will sets the build status to Rejected, so that it's not accidentally deployed later.
+After the build is deployed to the final stage, a [pipeline event listener](/docs/buildmaster/deployment-cd/pipelines/event-listeners) will sets the build status to Rejected, so that it's not accidentally deployed later.
 
      
 ## Monitoring Git for New Feature Branches and Commits

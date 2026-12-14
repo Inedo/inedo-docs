@@ -5,7 +5,7 @@ order: 2
 
 Sometimes, the [variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) that you'll add to your builds or releases may have long and obscure values that are difficult for people to read. 
 
-[Variable Prompts (Templates)](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variable-prompts) allow you to control how the values are displayed (rendered) on these pages so that you can better support use-cases such as:
+[Variable Prompts (Templates)](/docs/buildmaster/scripting/variables/prompts) allow you to control how the values are displayed (rendered) on these pages so that you can better support use-cases such as:
 
 *   Linking to another page within BuildMaster
 *   Linking to an external tool

@@ -55,7 +55,7 @@ Once you've [connected BuildMaster to Jira](#connecting), the next step should b
 
 This can be done by configuring one of two automated checks on your [release pipeline](/docs/buildmaster/deployment-cd/pipelines) that will prevent builds from being deployed to a particular stage unless all issues are closed. You can also permit builds to move forward after a certain status such as "Resolved" appears. Prior to deployment, these approvals will evaluate each issue associated with the release and block the deployment if the approval is not met or is unresolved. 
 
-BuildMaster supports two automated checks out of the box, checks that can be used without further configuration once Jira is set up to [associate issues](#issue-source). These use the following [automated checks](/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-automated-checks):
+BuildMaster supports two automated checks out of the box, checks that can be used without further configuration once Jira is set up to [associate issues](#issue-source). These use the following [automated checks](/docs/buildmaster/deployment-cd/gates-approvals/automated-checks)):
 
  - **All Issues Closed** - ensures that deployments are blocked to a certain pipeline stage unless all issues have a resolution date in Jira
  - **All Issues in Status** - ensures that deployments are blocked to a certain pipeline stage unless the "status" field in Jira matches a specified status defined in a BuildMaster pipeline
@@ -64,7 +64,7 @@ Like all automatic approvals, a build may be forced into a stage even if issues 
 
 ## Automatically Changing Issue Status 
 
-Updating an issue's status is commonly done to indicate that an issue was deployed to a new environment and is ready for the next action (e.g.,"ready for testing") or has passed the previous stage (e.g., "approved by QA") if an [automated check](/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-automated-checks) is configured in a BuildMaster pipeline.
+Updating an issue's status is commonly done to indicate that an issue was deployed to a new environment and is ready for the next action (e.g.,"ready for testing") or has passed the previous stage (e.g., "approved by QA") if an [automated check](/docs/buildmaster/deployment-cd/gates-approvals/automated-checks)) is configured in a BuildMaster pipeline.
 
 After you've [connected BuildMaster to Jira](#connecting), you can use BuildMaster to automatically change issue statuses as part of a deployment [using operations in OtterScript](#Jira-issue-status-example). BuildMaster reduces the tedious labor of changing issue statuses after a deployment (e.g., moving all issues from "In Progress" to "Ready to Test"). Additionally, the strength and ease of BuildMaster's Jira integration harnesses the full, best functionality of Jira: its highly customizable issue workflows.
 

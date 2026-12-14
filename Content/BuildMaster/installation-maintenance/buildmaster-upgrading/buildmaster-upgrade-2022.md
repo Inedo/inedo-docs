@@ -47,7 +47,7 @@ Most of the changes will be in BuildMaster 2022. So read through exactly what ha
 :::(Warning)
 If you're upgrading from BuildMaster 6.1 or earlier, upgrading to BuildMaster 2022 may be challenging.
 :::
-In BuildMaster 6.2, all [Legacy Features](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-features) were removed from the product. See [Upgrading to BuildMaster 6.2](/docs/buildmaster-upgrading-to-6-2) to learn more about what else changed in that release. Alternatively, you may want to consider an [application-by-application migration approach](/docs/buildmaster/installation-maintenance/buildmaster-migrating-instance-to-new-server#migrating-applicationbyapplication).
+In BuildMaster 6.2, all [Legacy Features](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-features) were removed from the product. See [Upgrading to BuildMaster 6.2](/docs/buildmaster-upgrading-to-6-2) to learn more about what else changed in that release. Alternatively, you may want to consider an [application-by-application migration approach](/docs/buildmaster/installation-maintenance/migrating-instance-to-new-server#migrating-applicationbyapplication).
 
 You wont be able to upgrade to BuildMaster 2022 until the [Legacy Feature Detector](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-features#legacy-feature-detector) has reported no legacy features. This is only available in the latest versions of BuildMaster 6.1, which means you will need to [upgrade to BuildMaster 6.1](/docs/buildmaster-upgrading-to-6-1) first.
 
@@ -63,7 +63,7 @@ BuildMaster 2022 is now tightly integrated with Git services such as GitHub, Git
 * Create and merge pull requests
 * Monitor repositories to create or deploy builds
 
-See our [Git integration documentation](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control) to learn more.
+See our [Git integration documentation](/docs/buildmaster/builds-and-ci/git-source-control) to learn more.
 
 This feature required significant changes to the various Git extensions (Git, GitHub, GitLab, and AzureDevOps). Instead of using service-specific operations like ` GitHub::Get-Source`, you can simply use operations like `Git::Checkout-Code`. The service-specific operations will still work, but will issue a warning.
 
@@ -108,7 +108,7 @@ If you find it to be really off-putting, please [contact our product engineers](
 
 
 ### New Feature: Pipeline Event Listeners
-Pipelines now have [Event Listeners](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines/buildmaster-pipeline-event-listeners) that can perform actions such as sending emails, setting statuses, or tagging Git repositories when certain things happen to a build:
+Pipelines now have [Event Listeners](/docs/buildmaster/deployment-cd/pipelines/event-listeners) that can perform actions such as sending emails, setting statuses, or tagging Git repositories when certain things happen to a build:
 * Pipeline Complete; when a build has reached the last stage of the pipeline. This is often used to set statuses and create new versions.
 * Build Rejected; when a build has been rejected and will not exit the pipeline. This is commonly used for tearing down temporary environments/resources.
 * Failed Deployment; when there are errors deploying to a stage. This is commonly used for notifications.
@@ -134,7 +134,7 @@ If you need to rollback, you will also need to revert all edited pipelines, whic
 :::
 
 ### New Feature: Pipeline Variable Prompts
-Users have always been able to [prompt for variable values](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variable-prompts) at build, release, and deployment time. 
+Users have always been able to [prompt for variable values](/docs/buildmaster/scripting/variables/prompts) at build, release, and deployment time. 
 * In BuildMaster 5.3, we introduced Release Templates to allow users to define different prompts based on different release types.
 * In BuildMaster 7.0, we added more variable prompts types.
 * In BuildMaster 2022, we added variable prompts to Pipelines, which let you prompt users for values at build, release, and deployment time. 

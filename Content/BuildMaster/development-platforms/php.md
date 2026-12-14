@@ -28,7 +28,7 @@ This is the best way to deploy because the artifacts are more stable and reliabl
 
 The process is simple:
 
-- Get code from your [source control repository](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-ci-cd-continuous-integration-server-source-control) regardless of platform, e.g., GitLab, GitHub, SVN
+- Get code from your [source control repository](/docs/buildmaster/builds-and-ci/git-source-control/ci-server) regardless of platform, e.g., GitLab, GitHub, SVN
 - You also could use a [drop folder](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts/buildmaster-drop-folders)
 
 PHP does not require compilation, so you could simply package it as an artifact or universal package.
@@ -89,7 +89,7 @@ You can also use tools like [Grunt](https://gruntjs.com/) or [Gulp](https://gulp
 - Transpile LESS or SASS resources to CSS
 - Transpile TypeScript to JavaScript
 
-Ideally, your developer experience and BuildMaster experience should be as close as possible, but you also want BuildMaster to record unit test results. In addition, you may want to capture open-source licenses from third-party packages as a [build report](/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-reports).
+Ideally, your developer experience and BuildMaster experience should be as close as possible, but you also want BuildMaster to record unit test results. In addition, you may want to capture open-source licenses from third-party packages as a [build report](/docs/buildmaster/builds-and-ci/automated-testing-verification/build-reports).
 
 ## Using Composer and BuildMaster
 
@@ -113,7 +113,7 @@ See it **live** in the `Build-Advanced` OtterScript plan in the template applica
 
 ## Using PHPUnit and BuildMaster 
 
-BuildMaster supports [automatically running unit tests](/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-unit-tests) for your PHP applications.
+BuildMaster supports [automatically running unit tests](/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests) for your PHP applications.
 
 Unit testing offers several benefits, including automatically detecting issues before human testing, which saves time and moves issues further to the left in your pipeline.
 

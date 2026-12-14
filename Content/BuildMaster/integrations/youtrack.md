@@ -83,7 +83,7 @@ Once you've [connected BuildMaster to YouTrack](#connecting), the next step shou
 
 This can be done configuring one of two automatic checks in your [release pipeline](/docs/buildmaster/deployment-cd/pipelines) that prevent builds from being deployed at a particular stage until all issues are closed. You can also allow builds to be deployed only after a certain status, such as Resolved, is indicated. Before deployment, these approvals will evaluate any issue associated with the release and block deployment if the approval is not met or unresolved.
 
-BuildMaster natively supports two automated checks that can be used without further configuration once YouTrack is set up to [associate issues](#issue-source) with the following [automated checks](/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-automated-checks):
+BuildMaster natively supports two automated checks that can be used without further configuration once YouTrack is set up to [associate issues](#issue-source) with the following [automated checks](/docs/buildmaster/deployment-cd/gates-approvals/automated-checks)):
 
  - **All Issues Closed** - ensures that deployments are blocked to a certain pipeline stage until all issues are marked as Resolved in YouTrack; note that this is a separate flag (similar to "Archived") from the issue status which could contain the text "closed" or "resolved"
  - **All Issues in Status** - ensures that deployments are blocked to a certain pipeline stage unless the "state" field in YouTrack matches a specified status defined in a BuildMaster pipeline
@@ -92,7 +92,7 @@ As with all automatic approvals, a build may be forced into a phase even if issu
 
 ## Automatically Changing Issue Status 
 
-Updating the status of an issue is typically done to indicate that an issue has been deployed to a new environment and is "ready for testing" or "approved by QA" if an [automated check](/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-automated-checks) is configured in a BuildMaster pipeline.
+Updating the status of an issue is typically done to indicate that an issue has been deployed to a new environment and is "ready for testing" or "approved by QA" if an [automated check](/docs/buildmaster/deployment-cd/gates-approvals/automated-checks)) is configured in a BuildMaster pipeline.
 
 After you've [connected BuildMaster to YouTrack](#connecting), you can use BuildMaster to automatically change the status of an issue as part of a deployment using operations in OtterScript. BuildMaster not only reduces the tedious labor of changing issue statuses after a deployment (for example, moving all issues from "In Progress" to "Ready to Test"), but also allows you to use the full power of custom statuses in YouTrack to provide instant status to all team members.
 
@@ -120,7 +120,7 @@ Similar to [Automatically Changing Issue Statuses](#changing-issue-status), you 
 
 ### Example: `YouTrack::Add-Comment` Operation
 
-The most common use-case for commenting on issues is to add "deployed by BuildMaster to $EnvironmentName", likely with links directly to the build or artifact, possibly using the [CI Badge API](/docs/buildmaster/reference/api/buildmaster-ci-cd-continuous-integration-server-badges) to generate links with images. To add comments to an issue, use the `YouTrack::Add-Comment` operation:
+The most common use-case for commenting on issues is to add "deployed by BuildMaster to $EnvironmentName", likely with links directly to the build or artifact, possibly using the [CI Badge API](/docs/buildmaster/reference/api/badges) to generate links with images. To add comments to an issue, use the `YouTrack::Add-Comment` operation:
 
 ```
 YouTrack::Add-Comment

@@ -4,7 +4,7 @@ order: 1
 ---
 
 Resource Monitors have a wide variety of uses in BuildMaster, including:
-* Creating a build when a pull request on a [Git feature branches](/docs/buildmaster/builds-continuous-integration/buildmaster-ci-git-workflows/buildmaster-git-feature-branches) is open
+* Creating a build when a pull request on a [Git feature branches](/docs/buildmaster/builds-and-ci/git-workflows/feature-branches) is open
 * [Importing from a Jenkins server)](/docs/buildmaster/deployment-cd/ciserver-integration) when a successful Jenkins build has a custom parameter named `RELEASE_CANDIDATE` set to `TRUE`
 * Running an OtterScript when a change is detected in a [Subversion repository](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-subversion)
     
@@ -73,7 +73,7 @@ This action is used to create new builds in an application using a build script 
 
 The "Script to run" is the name of the script whose execution you want the Resource Monitor to trigger. This can be an OtterScript or any other type of script that should be executed.
 
-The "Server to use" works like a [deployment target](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines#deployment-targets) for a single server. If you wish to use more advanced server targeting, you can specify `localhost`, and then use `for server` and `foreach server` statements within your script.
+The "Server to use" works like a [deployment target](/docs/buildmaster/deployment-cd/pipelines#deployment-targets) for a single server. If you wish to use more advanced server targeting, you can specify `localhost`, and then use `for server` and `foreach server` statements within your script.
 
 ## Action: Execute Custom Script
 When a custom script is selected, that script is run instead of automatically creating a new build. This allows for advanced scenarios, such as creating multiple builds for multiple releases or across multiple applications.

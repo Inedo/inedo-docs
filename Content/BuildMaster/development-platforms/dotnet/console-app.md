@@ -32,7 +32,7 @@ To see an example of building a .NET console application in BuildMaster, create 
 
 ## Creating a Build Script
 
-BuildMaster includes a number of script templates that offer a simple, no-code solution for performing common build or deployment operations and can be converted to OtterScript to allow more advanced solutions. The [Build .NET Project Script Template](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-net-project-script-template) contains the most common operations needed to pull the source code, build, test (optional), and create an artifact of your .NET console application.
+BuildMaster includes a number of script templates that offer a simple, no-code solution for performing common build or deployment operations and can be converted to OtterScript to allow more advanced solutions. The [Build .NET Project Script Template](/docs/buildmaster/builds-and-ci/build-scripts/net-project-template) contains the most common operations needed to pull the source code, build, test (optional), and create an artifact of your .NET console application.
 
 ![BuildMaster-BuildDotNetProject-Desktop](/resources/docs/BuildMaster-BuildDotNetProject-Desktop.png){width="50%"}
 
@@ -44,7 +44,7 @@ At a high level, your OtterScript should follows the general pattern:
  - Compile project with MSBuild or dotnet publish
  - Capture artifact for deployment
 
-Getting the code from source control is often as simple as using `Git::Checkout-Code`; see our [Git & Source Control](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control) documentation to learn more.
+Getting the code from source control is often as simple as using `Git::Checkout-Code`; see our [Git & Source Control](/docs/buildmaster/builds-and-ci/git-source-control) documentation to learn more.
 
 To build a .NET console application, the first step is to acquire the source code from your SCM of choice, . Once the source code is obtained, simply run the `MSBuild::Build-Project` or the `DotNet::Publish` operation.
 
@@ -71,7 +71,7 @@ If you are using Operating System dependant code and/or libraries, you may also 
 
 #### Testing the Build
 
-Once your project or solution is compiled, BuildMaster can run [unit tests](/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-unit-tests) or other automated tests against the build using [VSTest](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-vstest), [NUnit](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-nunit), or any other testing framework.
+Once your project or solution is compiled, BuildMaster can run [unit tests](/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests) or other automated tests against the build using [VSTest](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-vstest), [NUnit](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-nunit), or any other testing framework.
 
 #### Capturing the Build Output for Deployment
 

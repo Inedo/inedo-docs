@@ -25,7 +25,7 @@ In this first step we will create a **<span style="color: #FF5733;">Major Releas
 ### Creating The Pipeline
 For our Major release pipeline we recommend including Build, Integration, Testing, Staging, and Production stages. Integration confirms the build works with everything else, Testing covers QA, and Staging mirrors production before the final deployment. 
 
-To [create a pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines#creating-pipelines) for your major releases, navigate to "Settings" > "Pipelines" then select "Create Pipeline". Then select "Show all" and choose "Main/Release Branch".
+To [create a pipeline](/docs/buildmaster/deployment-cd/pipelines#creating-pipelines) for your major releases, navigate to "Settings" > "Pipelines" then select "Create Pipeline". Then select "Show all" and choose "Main/Release Branch".
 
 ![](/resources/docs/buildmaster-pipeline-create-main.png){height="" width="50%"}
 

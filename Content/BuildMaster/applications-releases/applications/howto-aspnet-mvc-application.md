@@ -19,7 +19,7 @@ Start by creating a new application by navigating to "Applications" and selectin
 
 ![Create Application](/resources/docs/buildmaster-newapp-createapp.png){height="" width="50%"}
 
-Next select the source of the application. BuildMaster will offer several sources, the most common being [Git Repositories](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control) and CI Tools such as [Jenkins](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jenkins) and [TeamCity](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-teamcity). As we are connecting to GitLab, select "Git Repository".
+Next select the source of the application. BuildMaster will offer several sources, the most common being [Git Repositories](/docs/buildmaster/builds-and-ci/git-source-control) and CI Tools such as [Jenkins](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jenkins) and [TeamCity](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-teamcity). As we are connecting to GitLab, select "Git Repository".
 
 ![Select Source](/resources/docs/buildmaster-newapp-source.png){height="" width="50%"}
 
@@ -79,7 +79,7 @@ BuildMaster allows us to set dotnet specific options, so select the "dotnet opti
 
 ![dotnet Options](/resources/docs/buildmaster-buildscript-create-dotnet.png){height="" width="50%"}
 
-Here You can specify "dotnet" settings based on your preference. BuildMaster allows you to edit your script using the built in OtterScript editor. You can read ["Build .NET Project Script Template" here](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-net-project-script-template) to learn more. For now, select "Save” to create the script. 
+Here You can specify "dotnet" settings based on your preference. BuildMaster allows you to edit your script using the built in OtterScript editor. You can read ["Build .NET Project Script Template" here](/docs/buildmaster/builds-and-ci/build-scripts/net-project-template) to learn more. For now, select "Save” to create the script. 
 
 ![dotnet Options](/resources/docs/buildmaster-script-build-dotnet.png){height="" width="50%"}
 

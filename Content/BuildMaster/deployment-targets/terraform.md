@@ -18,7 +18,7 @@ BuildMaster provides a lot of flexibility in creating pipelines for Terraform, a
 
 ## Configuration in Source Control
 
-The first step is creating a delivery pipeline for your Terraform configurations will be putting your HCL code in source control. BuildMaster integrates with a variety of [source control systems](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-ci-cd-continuous-integration-server-source-control), but we'll use GitHub for our [sample repository](https://github.com/Inedo/terraform-sample) and examples in this document.
+The first step is creating a delivery pipeline for your Terraform configurations will be putting your HCL code in source control. BuildMaster integrates with a variety of [source control systems](/docs/buildmaster/builds-and-ci/git-source-control/ci-server), but we'll use GitHub for our [sample repository](https://github.com/Inedo/terraform-sample) and examples in this document.
 
 ### Example: Getting Configuration from GitHub
 

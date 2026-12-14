@@ -137,7 +137,7 @@ x:::
 ## Running Unit Tests
 If any unit test projects are detected, you can select one to run as part of your build script. You can also enter the name of a project if one wasn't detected.
 
-Select a test project will call [dotnet test](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test) and record the results in BuildMaster. See our [unit tests](/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-unit-tests)  documentation to learn more.
+Select a test project will call [dotnet test](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test) and record the results in BuildMaster. See our [unit tests](/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests)  documentation to learn more.
 
 x:::(Info) (🛠 OtterScript Notes)
 This step uses the `DotNet::Test` operation with the `Project` parameter set to the value of the "Test project".

@@ -18,7 +18,7 @@ There are two ways to deploy to a server role:
 
 ### Pipeline Stage Target
 
-You can specify a role name instead of a list of servers as a stage target in a [pipeline stage](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines#Pipeline-stages). When the build is deployed to that stage, the stage target's deployment plan will be run against all servers with that role and in that environment.
+You can specify a role name instead of a list of servers as a stage target in a [pipeline stage](/docs/buildmaster/deployment-cd/pipelines#Pipeline-stages). When the build is deployed to that stage, the stage target's deployment plan will be run against all servers with that role and in that environment.
 
 ### Server Roles and OtterScript
 

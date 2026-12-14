@@ -35,7 +35,7 @@ An Image-based Service  is essentially a reference to a Docker image in a reposi
 BuildMaster includes references to the official container images for a variety of platforms; you can edit these or add your own.
 
 ## Using Containers to Build 
-When [Image-based Services](/docs/buildmaster/administration/buildmaster-image-based-services) are enabled, script templates like [Build .NET Project](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-net-project-script-template) and [Build Maven Project](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-maven-project-script-template) will display a "Docker Options" tab that lets you select the Image-based Service to run your build script in.
+When [Image-based Services](/docs/buildmaster/administration/buildmaster-image-based-services) are enabled, script templates like [Build .NET Project](/docs/buildmaster/builds-and-ci/build-scripts/net-project-template) and [Build Maven Project](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-maven-project-script-template) will display a "Docker Options" tab that lets you select the Image-based Service to run your build script in.
 
 The list of available services will depend on the capabilities; for example, the "Build .NET Project" template will show `.NET`-capable services.
 

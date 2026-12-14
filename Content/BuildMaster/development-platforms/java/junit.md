@@ -14,7 +14,7 @@ java -jar junit-platform-console-standalone-1.6.0.jar
 
 ## JUnit Testing in BuildMaster
 
-BuildMaster's [built-in unit test reporting](/docs/buildmaster/builds-continuous-integration/automated-testing-verification/buildmaster-ci-cd-testing-and-verification-unit-tests) is designed to work with the JUnit test framework. 
+BuildMaster's [built-in unit test reporting](/docs/buildmaster/builds-and-ci/automated-testing-verification/unit-tests) is designed to work with the JUnit test framework. 
 
 To enable integration with JUnit:
 
@@ -63,4 +63,4 @@ catch
 ```
 
 ## Preventing Deployment of Builds with Failed Unit Tests 
-To ensure that a build with failed unit tests is never deployed, add a Unit Tests Passed [automated check](/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-automated-checks) to the pipeline stage immediately following the build stage (typically, Integration). This prevents a build with failed unit tests (and optionally inconclusive tests) from being promoted, regardless of whether the errors were logged in the build plan or ignored. Of course, this build can still be forced to the next phase, but this requires special administrative permissions.
+To ensure that a build with failed unit tests is never deployed, add a Unit Tests Passed [automated check](/docs/buildmaster/deployment-cd/gates-approvals/automated-checks)) to the pipeline stage immediately following the build stage (typically, Integration). This prevents a build with failed unit tests (and optionally inconclusive tests) from being promoted, regardless of whether the errors were logged in the build plan or ignored. Of course, this build can still be forced to the next phase, but this requires special administrative permissions.

@@ -9,7 +9,7 @@ There are several different testing frameworks in .NET, including as NUnit, xUni
 This article will show you how to add this step to your .NET build scripts, compare different test runners you can use, and explain how it works behind the scenes so that you can adjust your scripts as needed.
 
 ## Running your .NET Tests
-The easiest way to run automated .NET tests is by selecting an option for "Run test project" on the the [Build.NET Project Script Template](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-net-project-script-template) or [Build NuGet Package Script Template](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/build-nuget-package-script-template). 
+The easiest way to run automated .NET tests is by selecting an option for "Run test project" on the the [Build.NET Project Script Template](/docs/buildmaster/builds-and-ci/build-scripts/net-project-template) or [Build NuGet Package Script Template](/docs/buildmaster/builds-and-ci/build-scripts/nuget-package-template). 
 
 ![](/resources/docs/buildmaster-dotnet-build-with-npm-template.png){width="50%"}
 
@@ -101,6 +101,6 @@ catch
 
 ## Blocking Deployment of Builds with Failed Unit Tests 
 
-To ensure that a build with failed unit tests is never deployed, add a Unit Tests Passed [automated check](/docs/buildmaster/deployment-continuous-delivery/automated-testing-verification-automatic-manual-approvals/buildmaster-ci-cd-testing-and-verification-approvals-automated-checks) to the pipeline stage immediately following the build stage (typically, Integration). 
+To ensure that a build with failed unit tests is never deployed, add a Unit Tests Passed [automated check](/docs/buildmaster/deployment-cd/gates-approvals/automated-checks)) to the pipeline stage immediately following the build stage (typically, Integration). 
 
 This will prevent a build with failed unit tests (and optionally inconclusive tests) from being promoted, regardless whether errors were logged or ignored in the build plan. Of course, the build can still be forced to the next stage, but special administrative permissions are required in order to do so.

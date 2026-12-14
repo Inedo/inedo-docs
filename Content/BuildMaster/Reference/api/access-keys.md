@@ -21,7 +21,7 @@ You can select how you'd like the API key to be used. A key can only be used for
 - [Release & Build Deployment API](/docs/buildmaster/reference/api/release-and-build)
 - [Infrastructure Management API](/docs/buildmaster/reference/api/infrastructure)
 - [Variables Management API](/docs/buildmaster/reference/api/variables)
-- [CI Badge API](/docs/buildmaster/reference/api/buildmaster-ci-cd-continuous-integration-server-badges)
+- [CI Badge API](/docs/buildmaster/reference/api/badges)
 <br>
 
 :::(info)

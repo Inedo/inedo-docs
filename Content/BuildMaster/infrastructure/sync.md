@@ -7,7 +7,7 @@ BuildMaster allows you to visualize the infrastructure your pipelines are target
 
 ## Exporting Infrastructure Configuration
 
-You can export all of your instance's infrastructure configuration ([servers](/docs/buildmaster/administration-agents-and-infrastructure/buildmaster-servers), [environments](/docs/buildmaster/administration-agents-and-infrastructure/environments), and [server roles](/docs/buildmaster/administration-agents-and-infrastructure/server-roles)) as a JSON file. Once exported, you can edit the file (adding or removing any number of infrastructure items), import, and share it with another instance of Otter or BuildMaster, or maintain it as a simple back-up.
+You can export all of your instance's infrastructure configuration ([servers](/docs/buildmaster/administration-agents-and-infrastructure/buildmaster-servers), [environments](/docs/buildmaster/infrastructure/environments), and [server roles](/docs/buildmaster/administration-agents-and-infrastructure/server-roles)) as a JSON file. Once exported, you can edit the file (adding or removing any number of infrastructure items), import, and share it with another instance of Otter or BuildMaster, or maintain it as a simple back-up.
 
 ![Export Config](/resources/docs/export-config.png){height="" width="50%"}
 

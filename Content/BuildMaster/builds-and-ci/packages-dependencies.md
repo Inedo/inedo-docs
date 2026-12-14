@@ -71,7 +71,7 @@ To learn more about how `pgscan` works in detail, see ProGet's [SCA and Continuo
 
 
 ## Pipeline Stage Requirements
-After [adding dependency scanning to your build script](#adding-to-your-build-scripts), you'll be able configure a [Pipeline Stage Requirement](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines#stage-requirements-checks-approval-gates) that can prevent deployment when:
+After [adding dependency scanning to your build script](#adding-to-your-build-scripts), you'll be able configure a [Pipeline Stage Requirement](/docs/buildmaster/deployment-cd/pipelines#stage-requirements-checks-approval-gates) that can prevent deployment when:
 *  there are issues like vulnerabilities, license violations, and missing packages
 *  unstable (pre-release) package dependencies were used to build the code
 

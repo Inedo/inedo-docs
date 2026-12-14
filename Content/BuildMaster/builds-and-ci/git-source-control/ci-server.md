@@ -3,7 +3,7 @@ title: "Using SVN, TFS, Etc."
 order: 2
 ---
 
-Although BuildMaster makes it really easy to [connect to Git servers and repositories](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control), not all of your applications or projects may use Git for source control.
+Although BuildMaster makes it really easy to [connect to Git servers and repositories](/docs/buildmaster/builds-and-ci/git-source-control), not all of your applications or projects may use Git for source control.
 
 You can also work with other source control systems such as Subversion (SVN) and Team Foundation Version Control (TFVC) and get many of the same benefits as with Git:
 - Retrieving code from a specific target (such as a branch or a source folder)
@@ -135,7 +135,7 @@ TFS::Tfs-Label
 
 Note that the operations above rely on the build variables created in the Build script with the `Set-BuildVariable` operation.
 
-The best way to run this script is with "Build Completed" [pipeline event listener](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines/buildmaster-pipeline-event-listeners). 
+The best way to run this script is with "Build Completed" [pipeline event listener](/docs/buildmaster/deployment-cd/pipelines/event-listeners). 
 
 ![buildmaster-scm-create-pipeline-listener.png](/resources/docs/buildmaster-scm-create-pipeline-listener.png){height="" width="50%"}
 
@@ -150,7 +150,7 @@ From here, you can set the application up like any other:
 2. Modify your [deployment script](/docs/buildmaster/deployment-cd/deployment-scripts) (or use a new script template) to deploy your artifacts
 3. Modify your [pipeline](/docs/buildmaster/deployment-cd/pipelines) to model your process
 
-If you use branches (or different subfolders) in your source control repository, you can add [variable prompts](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variable-prompts) that users will have to select at build time.
+If you use branches (or different subfolders) in your source control repository, you can add [variable prompts](/docs/buildmaster/scripting/variables/prompts) that users will have to select at build time.
 
 
 ## Using Repository Monitors
