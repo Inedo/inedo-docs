@@ -9,9 +9,9 @@ This guide explains how to configure your BuildMaster application to use ProGet 
 
 :::(info) (⭐ Prerequisites)
 For this guide, you will need to have the following:
-* [Application](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts) created in BuildMaster
-* [Build Script](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts) Created
-* [Pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines) Created
+* [Application](/docs/buildmaster/applications-releases/applications) created in BuildMaster
+* [Build Script](/docs/buildmaster/builds-and-ci/build-scripts) Created
+* [Pipeline](/docs/buildmaster/deployment-cd/pipelines) Created
 :::
 
 ## Step 1: Connect to ProGet

@@ -23,7 +23,7 @@ There are also a few built-in resource types:
 * **NuGet Package Feed**; Interact with packages on a NuGet feed.
 * **Universal Package Feed**; Interact with packages on a ProGet-hosted universal feed.
 
-However, because these are implemented as [extensions](/docs/buildmaster/reference/extensions), many integrations like [Azure DevOps](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control), [Jira](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jira), [Jenkins](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-jenkins), etc. will add additional types.
+However, because these are implemented as [extensions](/docs/buildmaster/reference/extensions), many integrations like [Azure DevOps](/docs/buildmaster/builds-and-ci/git-source-control), [Jira](/docs/buildmaster/integrations/jira), [Jenkins](/docs/buildmaster/integrations/jenkins), etc. will add additional types.
 
 ## Creating & Editing Secure Credentials
 
@@ -59,7 +59,7 @@ Note that, if the credential has "restricted to environment use" configured, the
 
 ## Limiting Secure Credential Access
 
-You may want to permit or restrict certain users from accessing certain secure credentials, such as allowing Developers to manage credentials in the Integration and Testing environments. This is done by associating credentials with an environment, and then creating the appropriate [access controls](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-security) scoped to that environment.
+You may want to permit or restrict certain users from accessing certain secure credentials, such as allowing Developers to manage credentials in the Integration and Testing environments. This is done by associating credentials with an environment, and then creating the appropriate [access controls](/docs/buildmaster/configuring-team/security) scoped to that environment.
 
 There are two task attributes you can use to control this access:
 

@@ -39,7 +39,7 @@ In [BuildMaster 7.0](/docs/buildmaster-upgrading-to-v7), there was very little t
 :::(Warning)
 If you're upgrading from BuildMaster 6.1 or earlier, upgrading to BuildMaster 2023 may be challenging.
 :::
-In BuildMaster 6.2, all [Legacy Features](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-features) were removed from the product. See [Upgrading to BuildMaster 6.2](/docs/buildmaster-upgrading-to-6-2) to learn more about what else changed in that release. Alternatively, you may want to consider an [application-by-application migration approach](/docs/buildmaster/installation-maintenance/buildmaster-migrating-instance-to-new-server#migrating-applicationbyapplication).
+In BuildMaster 6.2, all [Legacy Features](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-features) were removed from the product. See [Upgrading to BuildMaster 6.2](/docs/buildmaster-upgrading-to-6-2) to learn more about what else changed in that release. Alternatively, you may want to consider an [application-by-application migration approach](/docs/buildmaster/installation-maintenance/migrating-instance-to-new-server#migrating-applicationbyapplication).
 
 You wont be able to upgrade to BuildMaster 2022 until the [Legacy Feature Detector](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-features#legacy-feature-detector) has reported no legacy features. This is only available in the latest versions of BuildMaster 6.1, which means you will need to [upgrade to BuildMaster 6.1](/docs/buildmaster-upgrading-to-6-1) first.
 
@@ -59,7 +59,7 @@ This feature leverages existing components within BuildMaster, and provides spec
 #### New: Run Build Scripts in Containers
 Instead of configuring build servers to run your builds, you can use pre-built containers like `microsoft-dotnet-sdk` and `maven` that have the tools and components already installed, or customerize those containers as well. 
 
-When [Image-based Services](/docs/buildmaster/administration/buildmaster-image-based-services) is enabled, script templates like [Build .NET Project](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-net-project-script-template) and [Build Maven Project](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-maven-project-script-template) will display a "Docker" tab that lets you select the container to run your build script in.
+When [Image-based Services](/docs/buildmaster/administration/image-based-services) is enabled, script templates like [Build .NET Project](/docs/buildmaster/builds-and-ci/build-scripts/net-project-template) and [Build Maven Project](/docs/buildmaster/builds-and-ci/build-scripts/maven-project-template) will display a "Docker" tab that lets you select the container to run your build script in.
 
 #### Changes: Docker Resources/Credentials
 In previous versions, you could create a "Docker Container Registry" resource and specify
@@ -84,11 +84,11 @@ All of the Docker-based operations were modified to support the Resource/Credent
 This is available as a preview feature in BuildMaster 2022.12, and we do not anticipate substantial changes in BuildMaster 2023.
 :::
 
-If your web application uses `npm` to build or enhance their front-end pages, there is now an option to enable building an npm project on the "npm Options" tab of script templates like [Build .NET Project](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-net-project-script-template) and [Build Maven Project](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts/buildmaster-build-maven-project-script-template).
+If your web application uses `npm` to build or enhance their front-end pages, there is now an option to enable building an npm project on the "npm Options" tab of script templates like [Build .NET Project](/docs/buildmaster/builds-and-ci/build-scripts/net-project-template) and [Build Maven Project](/docs/buildmaster/builds-and-ci/build-scripts/maven-project-template).
 
 Once enabled,  the script template will set an npm version (optional), install npm packages (`npm install`), and run the build script (`npm run build`). You'll be able to select an npm feed from a connected PRoGet instance, and publish those dependencies as a SCA Project Release in ProGet.
 
-This feature is powered by the newly-created [Node integration (extension)](/docs/buildmaster/development-platforms/buildmaster-platforms-node-js), which is also included with BuildMaster.
+This feature is powered by the newly-created [Node integration (extension)](/docs/buildmaster/development-platforms/node-js), which is also included with BuildMaster.
 
 
 ## New Feature: First-Class Azure App Services Integration
@@ -96,13 +96,13 @@ This feature is powered by the newly-created [Node integration (extension)](/doc
 This is available as a preview feature in BuildMaster 2022.9, and we do not anticipate substantial changes in BuildMaster 2023.
 :::
 
-It's now much easier to deploy your applications to [Azure App Services](/docs/buildmaster/deployment-targets/azure/azure) with a Built-in Azure Connection Wizard and Script Templates/Operations that simplify working with Slotted Deployments.
+It's now much easier to deploy your applications to [Azure App Services](/docs/buildmaster/deployment-targets/azure/app-services) with a Built-in Azure Connection Wizard and Script Templates/Operations that simplify working with Slotted Deployments.
 
 
 BuildMaster 2022.9 and later includes built-in operations for deploying your applications to an Azure Web App.  For other Azure operations, please see our [deployment using az.exe](/docs/buildmaster/deployment-targets/azure/az-exe) documentation.
 
 ## Redesigned Feature: Issue Tracking Integration
-BuildMaster's [Issue Tracker Integration](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking) had a major overhaul in BuildMaster 2023. Functionally, it's works the same, and BuildMaster will still:
+BuildMaster's [Issue Tracker Integration](/docs/buildmaster/applications-releases/issue-tracking) had a major overhaul in BuildMaster 2023. Functionally, it's works the same, and BuildMaster will still:
 * Connect to issue trackers like Jira, Azure DevOps, GitHub, YouTrack, etc.
 * Pull issues associated with active releases
 * Quickly see release notes (and generate them)

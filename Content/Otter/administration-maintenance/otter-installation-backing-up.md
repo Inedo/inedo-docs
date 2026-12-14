@@ -6,7 +6,7 @@ order: 5
 There are three components to back up on the Otter server:
 
 - **Otter Database** - a SQL Server database that contains all of Otter's configuration data; this is absolutely vital to back-up
-- **Shared Configuration** - the file `%PROGRAMDATA%\Inedo\SharedConfig\Otter.config` contains the encryption key that's used to encrypt/decrypt sensitive data, most notably [resource credentials](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials)
+- **Shared Configuration** - the file `%PROGRAMDATA%\Inedo\SharedConfig\Otter.config` contains the encryption key that's used to encrypt/decrypt sensitive data, most notably [resource credentials](/docs/buildmaster/configuring-team/credentials-resources)
 - **Non-database Rafts** - any [rafts](/docs/otter/scripting-in-otter/otter-rafts-and-git-storage) you created that aren't otherwise backed-up
 
 ## Backing-up the Otter Database

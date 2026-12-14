@@ -30,7 +30,7 @@ Scripts are run against a server, and there are three ways a job can target serv
 * **Indirect** (requires some planning ahead): specify a combination of roles and/or environments that will be used to specify the servers the script is run against.
 * **Custom** (most complex but most flexible): perform complex orchestration that can run different commands or scripts on different servers. These servers can be targeted sequentially, in parallel, and with branching and iterating (looping) logic. 
 
-Note that, when using direct or indirect targeting, you can use variables names. See [variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) to learn more.
+Note that, when using direct or indirect targeting, you can use variables names. See [variables](/docs/buildmaster/scripting/variables) to learn more.
 
 #### Overriding Server Targeting
 By default, server targeting is restricted. This means that the user creating a job from a template cannot change the server targeting defined in the template. 

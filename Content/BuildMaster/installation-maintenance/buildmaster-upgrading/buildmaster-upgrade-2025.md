@@ -38,7 +38,7 @@ Please read the upgrade notes from each version to learn what changed and how to
 :::(Warning)
 If you're upgrading from BuildMaster 6.1 or earlier, upgrading to BuildMaster 2025 may be challenging.
 :::
-In BuildMaster 6.2, a significant number of [Legacy Features](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-features) were removed from the product. See [Upgrading to BuildMaster 6.2](/docs/buildmaster-upgrading-to-6-2) to learn more about what else changed in that release. Alternatively, you may want to consider an [application-by-application migration approach](/docs/buildmaster/installation-maintenance/buildmaster-migrating-instance-to-new-server#migrating-applicationbyapplication).
+In BuildMaster 6.2, a significant number of [Legacy Features](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-features) were removed from the product. See [Upgrading to BuildMaster 6.2](/docs/buildmaster-upgrading-to-6-2) to learn more about what else changed in that release. Alternatively, you may want to consider an [application-by-application migration approach](/docs/buildmaster/installation-maintenance/migrating-instance-to-new-server#migrating-applicationbyapplication).
 
 You wont be able to upgrade to BuildMaster 2025 until the [Legacy Feature Detector](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-features#legacy-feature-detector) has reported no legacy features. This is only available in the latest versions of BuildMaster 6.1, which means you will need to [upgrade to BuildMaster 6.1](/docs/buildmaster-upgrading-to-6-1) first.
 
@@ -74,9 +74,9 @@ To make it easier to handle this in the future, we cleaned up existing SQL Serve
 As discussed in our [Legacy (Deprecated) Features](/docs/buildmaster/installation-maintenance/buildmaster-legacy) guide, several features were removed:
 
 * [Deployables](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-applications-concepts-deployables) (obsolete since the introduction of OtterScript and hidden from the UI since BuildMaster 2022)
-* [Release Templates](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-applications-releases-templates) (duplicative feature since the introduction of [Pipeline Variable Prompts](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables))
-* [GitHub & GitLab Webhook Monitors](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-webhooks) (replaced with [Git Resource Monitors](/docs/buildmaster/administration/buildmaster-resource-monitors))
-* [Issue Sources](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking#buildmaster-2022-and-earlier)  (replaced with [Issue Tracker Projects](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking))
+* [Release Templates](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-applications-releases-templates) (duplicative feature since the introduction of [Pipeline Variable Prompts](/docs/buildmaster/scripting/variables))
+* [GitHub & GitLab Webhook Monitors](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-webhooks) (replaced with [Git Resource Monitors](/docs/buildmaster/administration/resource-monitors))
+* [Issue Sources](/docs/buildmaster/applications-releases/issue-tracking#buildmaster-2022-and-earlier)  (replaced with [Issue Tracker Projects](/docs/buildmaster/applications-releases/issue-tracking))
 
 Note that the underlying database tables were not dropped, which means rolling back will work fine if you somehow were using these features.
 

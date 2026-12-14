@@ -6,7 +6,7 @@ order: 2
 The Infrastructure Management API endpoints can query, create, and update servers, environments, and server roles; they are designed to automate the setup and management of a BuildMaster instance.
 
 ## API Key Usage
-All of these endpoints require that an API key with Infrastructure Management access is passed into each request. The examples use a query string for simplicity, but you can also use a header, a form value, or a JSON property. For more information, see  [API Access and API Keys](/docs/buildmaster/reference/api/buildmaster-administration-security-api-keys) for more information.
+All of these endpoints require that an API key with Infrastructure Management access is passed into each request. The examples use a query string for simplicity, but you can also use a header, a form value, or a JSON property. For more information, see  [API Access and API Keys](/docs/buildmaster/reference/api/access-keys) for more information.
 
 ### Data Specification
 

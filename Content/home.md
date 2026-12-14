@@ -241,8 +241,8 @@ Inedo Docs is the documentation portal for our software products (ProGet, BuildM
 
 ### **BuildMaster** {.icon .buildmaster}
 - [Getting Started With BuildMaster](/docs/buildmaster/overview)
-- [What is a "Build" in BuildMaster?](/docs/buildmaster/builds-continuous-integration/buildmaster-builds)
-- [Build Scripts & Templates](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts)
+- [What is a "Build" in BuildMaster?](/docs/buildmaster/builds-and-ci/builds)
+- [Build Scripts & Templates](/docs/buildmaster/builds-and-ci/build-scripts)
       
 </div><div class="block">
 
@@ -259,7 +259,7 @@ Inedo Docs is the documentation portal for our software products (ProGet, BuildM
 ### **Installation** {.icon .installation}
 
 - [ProGet Installation Guide](/docs/proget/installation/installation-guide)
-- [BuildMaster Installation Guide](/docs/buildmaster/installation-maintenance/buildmaster-installation-guide)
+- [BuildMaster Installation Guide](/docs/buildmaster/installation-maintenance/installation-guide)
 - [Otter Installation Guide](/docs/otter/installation-upgrading/otter-installation-guide)
 - [Windows Installation (Inedo Hub)](/docs/installation/windows/howto-install)
 - [Linux Installation (Docker)](/docs/installation/linux/docker-guide)

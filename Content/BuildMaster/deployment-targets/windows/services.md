@@ -14,7 +14,7 @@ Services can be developed in .NET or in C/C++ using the Win32 API. Regardless of
 
 ## Building Windows Services 
 
-Building a service application in BuildMaster is essentially the same as [Building .NET Console Applications in BuildMaster](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-console-app). The main difference is in how you deploy it.
+Building a service application in BuildMaster is essentially the same as [Building .NET Console Applications in BuildMaster](/docs/buildmaster/development-platforms/dotnet/console-app). The main difference is in how you deploy it.
 
 ## Deploying Windows Services
 
@@ -30,7 +30,7 @@ While there are various methods for deploying a Windows Service, we recommend de
  - Deploy build artifact to the directory that contains the executable
  - Start service (`Windows::Start-Service` operation)
 
-This group of operations can be performed on any server configured in BuildMaster. BuildMaster can interact with remote servers through [agents](/docs/buildmaster/administration-agents-and-infrastructure/buildmaster-servers). To specify which server to deploy the service to, use a `for server` block in the OtterScript plan, or as a best practice, specify a target server in the [pipeline stage target](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines#pipeline-stages).
+This group of operations can be performed on any server configured in BuildMaster. BuildMaster can interact with remote servers through [agents](/docs/buildmaster/infrastructure/buildmaster-servers). To specify which server to deploy the service to, use a `for server` block in the OtterScript plan, or as a best practice, specify a target server in the [pipeline stage target](/docs/buildmaster/deployment-cd/pipelines#pipeline-stages).
 
 An example BuildMaster plan that deploys a service on a server is:
 

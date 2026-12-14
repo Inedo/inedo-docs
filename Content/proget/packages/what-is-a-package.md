@@ -71,7 +71,7 @@ You can avoid wasting time waiting for third-party packages to download by pulli
 
 ## Creating and Publishing Proprietary Packages 
 
-Many third-party package formats, such as NuGet, can be built internally for your own use. Using a tool like BuildMaster, you can [apply CI/CD's rigorous tests to the creation of .nupkg packages](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-nuget) that you make for private use. See out the detailed documentation for [more popular package types](/docs/proget/packages/what-is-a-package#supported) for instructions on creating proprietary packages.
+Many third-party package formats, such as NuGet, can be built internally for your own use. Using a tool like BuildMaster, you can [apply CI/CD's rigorous tests to the creation of .nupkg packages](/docs/buildmaster/development-platforms/dotnet/nuget) that you make for private use. See out the detailed documentation for [more popular package types](/docs/proget/packages/what-is-a-package#supported) for instructions on creating proprietary packages.
 
 After you create a package, there are four ways to publish it to ProGet for use:
 

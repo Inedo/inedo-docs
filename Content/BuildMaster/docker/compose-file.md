@@ -3,7 +3,7 @@ title: "Deployment With Docker Compose"
 order: 4
 ---
 
-Like most software, containerized applications should use a repeatable release process (i.e., a [pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines)) that can deploy containers across multiple testing and production environments.
+Like most software, containerized applications should use a repeatable release process (i.e., a [pipeline](/docs/buildmaster/deployment-cd/pipelines)) that can deploy containers across multiple testing and production environments.
 
 BuildMaster's Docker Operations, Docker Compose Files, and Docker Compose Deployment Operations make it easy to tag and push container images, as well as stop and start containers using sensitive, environment-specific configuration.
 
@@ -11,7 +11,7 @@ BuildMaster's Docker Operations, Docker Compose Files, and Docker Compose Deploy
 ## What is a "Compose File"?
 *Docker Compose Files are a BuildMaster 2026 Feature.*
 
-A "Docker Compose File" is a special type of [application configuration file](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) that's designed to work with BuildMaster's `Docker::Compose-DeployComposeFile` operation.
+A "Docker Compose File" is a special type of [application configuration file](/docs/buildmaster/deployment-cd/configuration-files) that's designed to work with BuildMaster's `Docker::Compose-DeployComposeFile` operation.
 
 ![BuildMaster-DockerComposeFile](/resources/docs/buildmaster-edit-docker-compose-file.png){height="" width=""}
 
@@ -43,7 +43,7 @@ The deployment logic is as follows:
 1. Deploy the Docker Compose File
 2. Use `docker up -d` to pull and start the containers
 
-Like all [Deployment Scripts Templates](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts), you can convert to OtterScript for more advanced properties and scenarios.
+Like all [Deployment Scripts Templates](/docs/buildmaster/deployment-cd/deployment-scripts), you can convert to OtterScript for more advanced properties and scenarios.
 
 ## BuildMaster Deployment Operations
 BuildMaster Docker Compose operations are designed to work with a [Docker Repository](/docs/buildmaster/docker) that you've connected to your application. This repository can be connected to credentials that can be used to authenticate using `Docker::Login` (`docker login`) to the registry where the image is hosted.

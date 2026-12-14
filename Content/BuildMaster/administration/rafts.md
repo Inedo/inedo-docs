@@ -42,7 +42,7 @@ Click the Browse link for any raft on the Admin > Raft Repositories page to brow
 
 ### Rafts and Applications
 
-An [Application](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts) may be associated with a raft. If a raft is specified, the application's configuration (pipelines, release templates, etc.) is kept in that raft. If no raft is specified, the "Default" raft (if one exists) is used.
+An [Application](/docs/buildmaster/applications-releases/applications) may be associated with a raft. If a raft is specified, the application's configuration (pipelines, release templates, etc.) is kept in that raft. If no raft is specified, the "Default" raft (if one exists) is used.
 
 Application assets are stored in subfolders on a raft.  Assets are stored in the folder structure of `/projects/{application}/{asset type}/{asset}`.  This folder path structure exists for rafts configured at the server and application levels.
 

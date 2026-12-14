@@ -3,7 +3,7 @@ title: "Deployment With Docker Run Config"
 order: 3
 ---
 
-Like most software, containerized applications should use a repeatable release process (i.e., a [pipeline](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines)) that can deploy containers across multiple testing and production environments.
+Like most software, containerized applications should use a repeatable release process (i.e., a [pipeline](/docs/buildmaster/deployment-cd/pipelines)) that can deploy containers across multiple testing and production environments.
 
 BuildMaster's Docker Run Config and Docker Deployment Operations make it easy to tag and push container images, as well as stop  and start containers using sensitive, environment-specific configuration.
 
@@ -11,7 +11,7 @@ BuildMaster's Docker Run Config and Docker Deployment Operations make it easy to
 ## What is a "Docker Run Config"?
 *Docker Run Config is a BuildMaster 2023 Feature, and available on a preview basis in BuildMaster 2022.13 and later.*
 
-A "Docker Run Config" is a special type of [application configuration file](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) that's designed to work with BuildMaster's `Docker::Run` operation.
+A "Docker Run Config" is a special type of [application configuration file](/docs/buildmaster/deployment-cd/configuration-files) that's designed to work with BuildMaster's `Docker::Run` operation.
 
 ![BuildMaster-DockerRunConfig](/resources/docs/BuildMaster-DockerRunConfig.png){height="" width="50%"}
 
@@ -70,7 +70,7 @@ The deployment logic is as follows:
 
 The "Container name" (on the "Docker Options" tab) is set when running the image, which is why the stop command will terminate the previously-deployed container.
 
-Like all [Deployment Scripts Templates](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts), you can convert to OtterScript for more advanced properties and scenarios.
+Like all [Deployment Scripts Templates](/docs/buildmaster/deployment-cd/deployment-scripts), you can convert to OtterScript for more advanced properties and scenarios.
 
 ## BuildMaster Deployment Operations
 BuildMaster Docker operations are designed to work with a [Docker Repository](/docs/buildmaster/docker) that you've connected to your application. This repository will be connected to credentials that can be used to authenticate (`docker login`) to the registry where the image is hosted.

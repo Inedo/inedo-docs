@@ -18,11 +18,11 @@ BuildMaster provides a lot of flexibility in creating pipelines for Terraform, a
 
 ## Configuration in Source Control
 
-The first step is creating a delivery pipeline for your Terraform configurations will be putting your HCL code in source control. BuildMaster integrates with a variety of [source control systems](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-ci-cd-continuous-integration-server-source-control), but we'll use GitHub for our [sample repository](https://github.com/Inedo/terraform-sample) and examples in this document.
+The first step is creating a delivery pipeline for your Terraform configurations will be putting your HCL code in source control. BuildMaster integrates with a variety of [source control systems](/docs/buildmaster/builds-and-ci/git-source-control/ci-server), but we'll use GitHub for our [sample repository](https://github.com/Inedo/terraform-sample) and examples in this document.
 
 ### Example: Getting Configuration from GitHub
 
-After creating a GitHub Project [secure resource](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials), you can get the source code as follows.
+After creating a GitHub Project [secure resource](/docs/buildmaster/configuring-team/credentials-resources), you can get the source code as follows.
 
 ```
 Git::Checkout-Code
@@ -44,7 +44,7 @@ with configs\my-app
 
 ## Creating Verified Artifacts 
 
-A [build artifact](/docs/buildmaster/builds-continuous-integration/buildmaster-artifacts) is essentially a .zip file that is captured in the first stage of a pipeline and then deployed in each subsequent stage. They ensure that the exact same code is deployed in each environment.
+A [build artifact](/docs/buildmaster/builds-and-ci/artifacts) is essentially a .zip file that is captured in the first stage of a pipeline and then deployed in each subsequent stage. They ensure that the exact same code is deployed in each environment.
 
 Terraform code is not compiled, but used to generate an environment-specific configuration plan (the `plan` command), which is then applied to a specific environment (the `apply` command).
 
@@ -72,7 +72,7 @@ Create-Artifact InfraConfig;
 
 When Terraform is run interactively (i.e., manually on the command line), it prompts the user for input. This usually involves environment-specific values (such as DNS or host names) or sensitive secrets (such as a password or API key).
 
-While you could use a [Release Template](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-applications-releases-templates) to prompt for input at various points in the delivery process, it's simpler and more secure to use a [configuration file asset](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) to store these values. 
+While you could use a [Release Template](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-applications-releases-templates) to prompt for input at various points in the delivery process, it's simpler and more secure to use a [configuration file asset](/docs/buildmaster/deployment-cd/configuration-files) to store these values. 
 
 The easiest way to do this is by creating a `env-config.tfvars` configuration file asset with one instance per environment you intend to deploy to.
 

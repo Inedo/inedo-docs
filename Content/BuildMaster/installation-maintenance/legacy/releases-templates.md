@@ -5,7 +5,7 @@ url-slug: "buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-a
 ---
 
 :::(Error) (Release Templates were Removed in BuildMaster 2025)
-With the introduction of [variable prompts](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variable-prompts) to Pipelines in BuildMaster 2022, and the planned removal of Deployables, Release Templates have become redundant, so they were removed in BuildMaster 2025.
+With the introduction of [variable prompts](/docs/buildmaster/scripting/variables/prompts) to Pipelines in BuildMaster 2022, and the planned removal of Deployables, Release Templates have become redundant, so they were removed in BuildMaster 2025.
 :::
 
 Release templates serve to add a layer of consistency to the release creation process by assigning default properties (e.g., pipeline selection, initial included deployables ), prompting for variables at various points in the release lifecycle, and simplifying Release & Deployment API usage.
@@ -45,7 +45,7 @@ Each of the four template variable types can be configured in different ways, bu
 
 * **Initial value** - the pre-filled value that will appear in a rendered variable prompt
 * **Required** - indicates that a value must be present to proceed with version/build creation or to perform deployment
-* **Obscure the value of this variable from casual viewing** - indicates that a corresponding release or build variable is hidden from UI when it is created and requires additional editing permissions to view it. Note that this is not a means to "secure" a variable value, which is handled by [Resource Credentials](/docs/buildmaster/configuring-for-your-team/buildmaster-administration-resource-credentials).
+* **Obscure the value of this variable from casual viewing** - indicates that a corresponding release or build variable is hidden from UI when it is created and requires additional editing permissions to view it. Note that this is not a means to "secure" a variable value, which is handled by [Resource Credentials](/docs/buildmaster/configuring-team/credentials-resources).
 
 ## Creating a Release Template
 

@@ -17,7 +17,7 @@ IIS also supports [virtual directories](https://docs.microsoft.com/en-us/iis/get
 
 IIS supports a variety of development platforms, from static HTML to ASP.NET, and there are many ways you can use these platforms to build applications for IIS in BuildMaster.
 
-See [Building an ASP.NET Web Application](/docs/buildmaster/development-platforms/buildmaster-platforms-dotnet/buildmaster-platforms-dot-net-asp-net), as well as [NodeJS](/docs/buildmaster/development-platforms/buildmaster-platforms-node-js), [PHP](/docs/buildmaster/development-platforms/buildmaster-platforms-php), and [Python](/docs/buildmaster/development-platforms/buildmaster-platforms-python) for some examples.
+See [Building an ASP.NET Web Application](/docs/buildmaster/development-platforms/dotnet/asp-net), as well as [NodeJS](/docs/buildmaster/development-platforms/node-js), [PHP](/docs/buildmaster/development-platforms/php), and [Python](/docs/buildmaster/development-platforms/python) for some examples.
 
 
 ## Deploying IIS Websites 
@@ -27,7 +27,7 @@ IIS websites are typically deployed in two stages. As a pre-requisite for new we
 Once the site infrastructure exists on a server, website build artifacts may be repeatedly deployed as long as:
 
  - The application pool is stopped to prevent conflicts (or an  `app_offline.htm` file is present in the home directory). 
- - The files are deployed to a different directory and the home directory is swapped at the site level (see [Blue/Green deployment](/docs/buildmaster/deployment-continuous-delivery/buildmaster-ci-cd-deployment-patterns/buildmaster-ci-cd-deployment-patterns-blue-green))
+ - The files are deployed to a different directory and the home directory is swapped at the site level (see [Blue/Green deployment](/docs/buildmaster/deployment-cd/deployment-patterns/blue-green))
 
 ## Automating IIS Deployment with BuildMaster
 
@@ -41,7 +41,7 @@ Although there are several methods for deploying to IIS, we recommend deploying 
  - Deploy the build artifact to the home directory
  - Start the application pool (`IIS::Start-AppPool` operation)
 
-This group of operations can be performed on any server configured in BuildMaster. BuildMaster can interact with remote servers through [agents](/docs/buildmaster/administration-agents-and-infrastructure/buildmaster-servers). To specify which server to deploy the website to, use a `for server` block in the OtterScript plan, or as a best practice, specify a target server in the [pipeline stage target](/docs/buildmaster/deployment-continuous-delivery/buildmaster-pipelines#pipeline-stages).
+This group of operations can be performed on any server configured in BuildMaster. BuildMaster can interact with remote servers through [agents](/docs/buildmaster/infrastructure/buildmaster-servers). To specify which server to deploy the website to, use a `for server` block in the OtterScript plan, or as a best practice, specify a target server in the [pipeline stage target](/docs/buildmaster/deployment-cd/pipelines#pipeline-stages).
 
 An example BuildMaster plan that deploys a website to IIS on a remote server is:
 
