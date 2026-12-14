@@ -108,11 +108,11 @@ Set-BuildVariable GitHubIssueId
 
 The second operation will then set `$GitHubIssueId ` as a build variable, meaning it will not only be visible on the build page, but you can also use it in all future deployments on that build.
 
-You can then use `$GitHubIssueId` in later operations to automatically [change issue status](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking) or [add comments and notes](/docs/buildmaster/reference/operations/github/create-issuecomment).
+You can then use `$GitHubIssueId` in later operations to automatically [change issue status](/docs/buildmaster/applications-releases/issue-tracking) or [add comments and notes](/docs/buildmaster/reference/operations/github/create-issuecomment).
 
 ### Tip: Use a Variable Renderer for User-friendly Display
 
-You can do this in BuildMaster with [Variable Value Renderers](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variables-customizing-display). These are essentially instructions for how to render variables in the UI that have certain names (such as `$GitHubIssueId`). Since you can specify HTML in a value renderer, you link directly to your issue tracker. This provides easy navigation for users. For example, adding a renderer with the following HTML will render a link back to GitHub:
+You can do this in BuildMaster with [Variable Value Renderers](/docs/buildmaster/scripting/variables/customizing-display). These are essentially instructions for how to render variables in the UI that have certain names (such as `$GitHubIssueId`). Since you can specify HTML in a value renderer, you link directly to your issue tracker. This provides easy navigation for users. For example, adding a renderer with the following HTML will render a link back to GitHub:
 
 ```
 <a href="https://github.com/Inedo/inedox-git/issues/$Value" class="ci-icon github">$Value</a>

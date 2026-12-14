@@ -3,7 +3,7 @@ title: "HOWTO: Build and Deploy an ASP.NET MVC Application (CI/CD)"
 order: 1
 ---
 
-BuildMaster can [build](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts) and [deploy](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts) a multitude of applications to various environments, each with their own specific settings.
+BuildMaster can [build](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts) and [deploy](/docs/buildmaster/deployment-cd/deployment-scripts) a multitude of applications to various environments, each with their own specific settings.
 
 In this guide we will look at creating an ASP.NET CORE application called ["vatcompweb"](https://gitlab.com/inedo-samples/vatcompweb) in BuildMaster from code hosted in a GitLab repository. We will then look at how we can deploy it to IIS in Integration, Testing and Production environments in a pipeline, which determines where the build will be deployed, as well as what approvals are required before deploying to each stage.
 
@@ -129,7 +129,7 @@ You can also specify deployment options which are covered in more detail on our 
 
 ## Step 5: Create Deploy Script
 
-A [deploy script](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts) in BuildMaster is used to deploy artifacts or packages that are created with a build script, which will be run during the several stages of the  pipeline we will create later in this guide.
+A [deploy script](/docs/buildmaster/deployment-cd/deployment-scripts) in BuildMaster is used to deploy artifacts or packages that are created with a build script, which will be run during the several stages of the  pipeline we will create later in this guide.
 
 To create a deploy script, navigate to "Settings" > "Scripts" and select "Add Script".
 
@@ -187,7 +187,7 @@ Your application is now set up, complete with the build stages ready in the pipe
 
 ## Step 8: Add Issue Tracker
 
-Finally, we will add an [Issue Tracker](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking) to our application. This will automatically pull issues associated with our application, allowing us to see release notes, or prevent deployment if there are open issues. 
+Finally, we will add an [Issue Tracker](/docs/buildmaster/applications-releases/issue-tracking) to our application. This will automatically pull issues associated with our application, allowing us to see release notes, or prevent deployment if there are open issues. 
 
 To add an issue tracker, navigate to "Issues" and select "Connect to an Issue Tracker".
 

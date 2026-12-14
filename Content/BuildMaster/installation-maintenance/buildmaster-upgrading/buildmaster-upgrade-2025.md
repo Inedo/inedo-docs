@@ -75,8 +75,8 @@ As discussed in our [Legacy (Deprecated) Features](/docs/buildmaster/installatio
 
 * [Deployables](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-applications-concepts-deployables) (obsolete since the introduction of OtterScript and hidden from the UI since BuildMaster 2022)
 * [Release Templates](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-applications-releases-templates) (duplicative feature since the introduction of [Pipeline Variable Prompts](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables))
-* [GitHub & GitLab Webhook Monitors](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-webhooks) (replaced with [Git Resource Monitors](/docs/buildmaster/administration/buildmaster-resource-monitors))
-* [Issue Sources](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking#buildmaster-2022-and-earlier)  (replaced with [Issue Tracker Projects](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking))
+* [GitHub & GitLab Webhook Monitors](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-webhooks) (replaced with [Git Resource Monitors](/docs/buildmaster/administration/resource-monitors))
+* [Issue Sources](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking#buildmaster-2022-and-earlier)  (replaced with [Issue Tracker Projects](/docs/buildmaster/applications-releases/issue-tracking))
 
 Note that the underlying database tables were not dropped, which means rolling back will work fine if you somehow were using these features.
 

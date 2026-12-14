@@ -11,7 +11,7 @@ By integrating BuildMaster with [Atlassian Jira](https://www.atlassian.com/softw
 - Quickly identify the issues and changes that are blocking a release
 - Create fully automated deployments using issue statuses as checks and balances
 
-BuildMaster is designed to work especially well with Jira as an [issue tracker](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking).
+BuildMaster is designed to work especially well with Jira as an [issue tracker](/docs/buildmaster/applications-releases/issue-tracking).
 
 ## Connecting to Jira
 To connect your application to a Jira Project, navigate to the Settings page under your application. Then click "add" under Connections, and select "Issue Tracker Project".
@@ -47,7 +47,7 @@ This issue source tracks the following information about each issue:
 
 ### Manual Synchronization
 
-See [Manual Synchronization](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking) for details on manually refreshing issues for an issue source.
+See [Manual Synchronization](/docs/buildmaster/applications-releases/issue-tracking) for details on manually refreshing issues for an issue source.
 
 ## Blocking Deployments with Untested/Unresolved Changes 
 
@@ -118,7 +118,7 @@ You can then use the `$DeploymentIssueId` in later operations to automatically [
 
 #### Tip: Use a Variable Renderer for User-friendly Display
 
-You can do this in BuildMaster with [Variable Value Renderers](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variables-customizing-display). These are essentially instructions for how to render variables in the UI that have certain names (such as `$JiraIssueId`). Because you can specify HTML in a value renderer, you link directly to your issue tracker. This provides easy navigation for users. 
+You can do this in BuildMaster with [Variable Value Renderers](/docs/buildmaster/scripting/variables/customizing-display). These are essentially instructions for how to render variables in the UI that have certain names (such as `$JiraIssueId`). Because you can specify HTML in a value renderer, you link directly to your issue tracker. This provides easy navigation for users. 
 
 An example renderer HTML that links back to Jira would be:
 

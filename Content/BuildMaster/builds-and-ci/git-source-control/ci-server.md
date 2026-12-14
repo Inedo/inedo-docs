@@ -147,14 +147,14 @@ You can test the Tag or Label script in the same manner; just deploy the earlier
 From here, you can set the application up like any other:
 
 1. Modify your [build script](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts) to compile and test your code
-2. Modify your [deployment script](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts) (or use a new script template) to deploy your artifacts
+2. Modify your [deployment script](/docs/buildmaster/deployment-cd/deployment-scripts) (or use a new script template) to deploy your artifacts
 3. Modify your [pipeline](/docs/buildmaster/deployment-cd/pipelines) to model your process
 
 If you use branches (or different subfolders) in your source control repository, you can add [variable prompts](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variable-prompts) that users will have to select at build time.
 
 
 ## Using Repository Monitors
-Repository monitors allow BuildMaster to monitor your repository for changes and execute an action when a change is detected.  See our [Resource Monitors & Scheduled Jobs](/docs/buildmaster/administration/buildmaster-resource-monitors) documentation for more information.
+Repository monitors allow BuildMaster to monitor your repository for changes and execute an action when a change is detected.  See our [Resource Monitors & Scheduled Jobs](/docs/buildmaster/administration/resource-monitors) documentation for more information.
 
 To create a repository monitor:
 1. Navigate to your Application > Settings > All Settings
@@ -173,7 +173,7 @@ The Action determines what happens when a change is detected, and can be:
 - Create a build using a script
 - Execute a custom script
 
-See the [resource monitor documentation](/docs/buildmaster/administration/buildmaster-resource-monitors) to learn more about how these actions work.
+See the [resource monitor documentation](/docs/buildmaster/administration/resource-monitors) to learn more about how these actions work.
 
 ## Other Source Control Providers
 

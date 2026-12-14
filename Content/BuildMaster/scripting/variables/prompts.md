@@ -34,7 +34,7 @@ If you select Deploy Build, you'll be presented with an additional option:
 
 If you select more than one option (such as Create Release and Create Build), users will be prompted for the same value at both times. Because of the way [variables cascade](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables), the build-scoped variable will override the value of the release-scoped variable.
 
-If you don't select any options, the user will never be prompted. The only use case for this is to [customize the display of variables](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variables-customizing-display) that you create in a script using the `Set-BuildVariable` operation.
+If you don't select any options, the user will never be prompted. The only use case for this is to [customize the display of variables](/docs/buildmaster/scripting/variables/customizing-display) that you create in a script using the `Set-BuildVariable` operation.
 
 ### Types of Variable Prompts
 There are three basic types of variable prompts—Text, Checkbox, and List—each are described in more detail below. 
@@ -106,6 +106,6 @@ Dynamic Prompts are an extensible component, which means installing certain exte
 ## Variable Display Options
 You can control how a variable is displayed (rendered) on the Build Overview and Release Overview pages by using a variable prompt's Display Options.
 * **Obscure the value of this variable from casual viewing** will display `(hidden)` instead of the value that was entered in the prompt
-* **Customize the rendering (display) of the value of this variable** allows you to enter HTML to display the value however you'd like; see [Customizing how variables are displayed (rendered)](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variables-customizing-display) to learn more
+* **Customize the rendering (display) of the value of this variable** allows you to enter HTML to display the value however you'd like; see [Customizing how variables are displayed (rendered)](/docs/buildmaster/scripting/variables/customizing-display) to learn more
 
 Note that the Obscure option is not intended as a security feature and you should not use this to store important secrets. Instead, you can use [Secure Credentials](/docs/buildmaster/configuring-team/credentials-resources).

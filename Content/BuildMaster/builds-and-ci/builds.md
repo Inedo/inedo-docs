@@ -36,7 +36,7 @@ See [Git & Source Control](/docs/buildmaster/builds-continuous-integration/build
 BuildMaster also supports other source control providers; see [Using SVN, TFS, etc.](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-ci-cd-continuous-integration-server-source-control) to learn more.
 
 ## CI Server (Jenkins, etc.) Integration
-Builds can be [tightly integrated with CI servers](/docs/buildmaster/deployment-continuous-delivery/buildmaster-ciserver-import) like Jenkins or TeamCity, so you can "import" artifacts from a build on those servers and then deploy those artifacts later with BuildMaster.
+Builds can be [tightly integrated with CI servers](/docs/buildmaster/deployment-cd/ciserver-integration) like Jenkins or TeamCity, so you can "import" artifacts from a build on those servers and then deploy those artifacts later with BuildMaster.
 
 For example, after integrating your application into a Jenkins project, a Jenkins tab becomes available showing the latest builds and their status:
 
@@ -46,13 +46,13 @@ Clicking on an individual Jenkins build displays the Jenkins metadata for that b
 
 ![buildmaster-ciserver-cibuild](/resources/docs/buildmaster-ciserver-cibuild.png){height="" width="50%"}
 
-See [CI Server (Jenkins, TeamCity, etc.) Integration](/docs/buildmaster/deployment-continuous-delivery/buildmaster-ciserver-import) to learn more.
+See [CI Server (Jenkins, TeamCity, etc.) Integration](/docs/buildmaster/deployment-cd/ciserver-integration) to learn more.
 
 
 ## Creating a Build
 There are a several ways a build can be created in BuildMaster: 
 * using the Web UI (described below)
-* automatically, with a [Resource Monitor or Scheduled Job](/docs/buildmaster/administration/buildmaster-resource-monitors)
+* automatically, with a [Resource Monitor or Scheduled Job](/docs/buildmaster/administration/resource-monitors)
 * using the [Release & Build Deployment API](/docs/buildmaster/reference/api/release-and-build) 
 * with the [Create Build Operation](/docs/buildmaster/reference/operations/buildmaster/create-build) in OtterScript
 
@@ -127,7 +127,7 @@ Releases are used to illustrate this process. When a build is associated with a 
 * **Builds from different releases can share a pipeline stage**; by default, pipelines reject an earlier build if a newer build is deployed in the same environment *and* that build belongs to the same release
 * **The release pipeline is used**; instead of selecting a pipeline for the build, the pipeline associated with the release is used
 
-Builds associated with releases will also enable additional features, such as [issue tracking synchronization](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking) and selecting specific [configuration file versions](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) to deploy.
+Builds associated with releases will also enable additional features, such as [issue tracking synchronization](/docs/buildmaster/applications-releases/issue-tracking) and selecting specific [configuration file versions](/docs/buildmaster/deployment-continuous-delivery/buildmaster-applications-configuration-files) to deploy.
 
 ### Changing a Build's Release or Pipeline
 You can change the release or pipeline that an active build is associated with at anytime.

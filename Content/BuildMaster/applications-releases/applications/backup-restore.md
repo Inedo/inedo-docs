@@ -36,7 +36,7 @@ You can restore one or more applications by going to Admin > Restore Application
 
 ## Routinely Back Up Your Applications
 
-Adding backups as part of your regularly scheduled maintenance will ensure that all of your applications will be easily restorable should something happen to break your workflow. In order to set this up, you will need to create a [scheduled job](/docs/buildmaster/administration/buildmaster-resource-monitors) that runs a custom plan with a simple OtterScript called `System::Backup-Application`
+Adding backups as part of your regularly scheduled maintenance will ensure that all of your applications will be easily restorable should something happen to break your workflow. In order to set this up, you will need to create a [scheduled job](/docs/buildmaster/administration/resource-monitors) that runs a custom plan with a simple OtterScript called `System::Backup-Application`
 
 Here is an example: 
 ```

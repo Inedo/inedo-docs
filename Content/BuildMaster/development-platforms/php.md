@@ -59,7 +59,7 @@ Since you can't overwrite code that's currently executing, you have to stop it b
 
 ## CI/CD for PHP Applications
 
-Once you've set build and deploy, using Continuous Integration and Continuous Delivery for PHP is easy: just configure a [build trigger](/docs/buildmaster/administration/buildmaster-resource-monitors) to automatically monitor for changes.
+Once you've set build and deploy, using Continuous Integration and Continuous Delivery for PHP is easy: just configure a [build trigger](/docs/buildmaster/administration/resource-monitors) to automatically monitor for changes.
 
 ## BuildMaster's PHP Extension 
 

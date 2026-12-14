@@ -26,7 +26,7 @@ You can add scripts to an application by navigating to Settings > Scripts > Add 
 There are two options when adding scripts: Script Templates and Blank Scripts.
 
 ## Script Templates
-Script Templates use a GUI to edit pre-defined [build scripts](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts) and [deployment scripts](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts) that can handle most projects built on popular development platforms and deployed to popular targets, such as:
+Script Templates use a GUI to edit pre-defined [build scripts](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts) and [deployment scripts](/docs/buildmaster/deployment-cd/deployment-scripts) that can handle most projects built on popular development platforms and deployed to popular targets, such as:
 
 * [Build .NET Project](/docs/buildmaster/builds-continuous-integration/buildmaster-build-scripts); compiles a .NET project/solution, runs test, tracks NuGet package usage, captures build artifacts for later deployment
 * Deploy IIS Site; deploys a build artifact to a server as an IIS website.

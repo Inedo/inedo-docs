@@ -142,7 +142,7 @@ Set-BuildVariable AzureDevOpsBuildNumber
 
 ### Display a Hyperlink to Azure DevOps
 
-Once this variable is captured, a [variable value renderer](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variables-customizing-display) can be used to link `$AzureDevOpsBuildNumber` back to Azure DevOps on the Build Overview page, for example:
+Once this variable is captured, a [variable value renderer](/docs/buildmaster/scripting/variables/customizing-display) can be used to link `$AzureDevOpsBuildNumber` back to Azure DevOps on the Build Overview page, for example:
 
 ```
 <a class="ci-icon azure-devops" href="https://dev.azure.com/inedo/ProfitCalc/_build/results?buildId=1$AzureDevOpsBuildNumber">Build #$AzureDevOpsBuildNumber</a>

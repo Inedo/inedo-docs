@@ -129,7 +129,7 @@ This allows users to create [releases](/docs/buildmaster/modeling-your-applicati
 
 ### Releases: Manage Issues <sup>A</sup>
 
-This allows users to create, edit, or delete [built-in BuildMaster issues](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking), and configure external issue sources for an application.
+This allows users to create, edit, or delete [built-in BuildMaster issues](/docs/buildmaster/applications-releases/issue-tracking), and configure external issue sources for an application.
 
 ### Scripts: View Contents<sup>A</sup>
 View allows users to open scripts and view the contents.

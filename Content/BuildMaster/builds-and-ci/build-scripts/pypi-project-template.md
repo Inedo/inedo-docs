@@ -20,7 +20,7 @@ The Build PyPI Project script template will:
 This article will detail the options for these steps, as well as how they're performed.
 
 ## Using This Script Template
-A [synchronized Git repository](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control#synchronized-git-repositories) is required for this template. If your application does not have one, you will not be able to add or edit this script template.
+A [synchronized Git repository](/docs/buildmaster/builds-and-ci/git-source-control#synchronized-git-repositories) is required for this template. If your application does not have one, you will not be able to add or edit this script template.
 
 To add this script template to your application, navigate to Scripts, click Add Script, and select Build PyPI Project from the list of Build Script Templates. After doing so, you'll see a dialog like this:
 

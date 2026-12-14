@@ -49,12 +49,12 @@ Set-BuildVariable DeploymentIssueId
 
 The second operation will then set `$JiraIssueId ` as a build variable, which means it will be not only visible on the build page but you can also use it in all future deployments on that build.
 
-You can then use the $JiraIssueId in later operations to automatically [change issue status](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking) or add comments and notes.
+You can then use the $JiraIssueId in later operations to automatically [change issue status](/docs/buildmaster/applications-releases/issue-tracking) or add comments and notes.
 
 
 ### Tip: Use a Variable Renderer for User-friendly Display
 
-You can do this in BuildMaster with [Variable Value Renderers](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variables-customizing-display). These are essentially instructions for how to render variables in the UI that have certain names (such `$JiraIssueId `). Because you can specify HTML in a value renderer, you link directly to your issue tracker. This provides easy navigation for users.
+You can do this in BuildMaster with [Variable Value Renderers](/docs/buildmaster/scripting/variables/customizing-display). These are essentially instructions for how to render variables in the UI that have certain names (such `$JiraIssueId `). Because you can specify HTML in a value renderer, you link directly to your issue tracker. This provides easy navigation for users.
 
 ## Troubleshooting: Issue Synchronization 
 

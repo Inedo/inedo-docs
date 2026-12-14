@@ -80,7 +80,7 @@ After compilation of a console application is completed, the output is usually a
 See [Build Artifacts](/docs/buildmaster/builds-and-ci/artifacts) to learn more.
 
 ## Creating a Deploy Script	
-The most common way to distribute a console application is by deploying it to a network drive. This can easily be done with a [Deployment Script Template](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts) or by using OtterScript operations directly.  
+The most common way to distribute a console application is by deploying it to a network drive. This can easily be done with a [Deployment Script Template](/docs/buildmaster/deployment-cd/deployment-scripts) or by using OtterScript operations directly.  
 
 For example, to depoy to a network drive, you would simply need to use this script:
 

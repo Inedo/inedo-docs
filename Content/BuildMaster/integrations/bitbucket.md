@@ -23,7 +23,7 @@ Update screen shots to be bitbucket
 4. Select your Bitbucket namespace and enter or select your repository and click Save Repository
 ![bitbucket-connect-repository](/resources/docs/bitbucket-connect-repository.png){width="50%"}
 
-The Bitbucket repository will then be [synchronized to your server](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control#synchronized-git-repositories) and you will see a successful synced message.
+The Bitbucket repository will then be [synchronized to your server](/docs/buildmaster/builds-and-ci/git-source-control#synchronized-git-repositories) and you will see a successful synced message.
 ![bitbucket-successfully-synced](/resources/docs/bitbucket-successfully-synced.png){width="50%"}
 
 ### Editing a BitBucket Connection 
@@ -42,7 +42,7 @@ When connecting BuildMaster to Bitbucket, you need to use a [Bitbucket HTTP Acce
 
 ## Browsing Bitbucket Repositories
 
-After adding a synchronized Bitbucket repository to an application, you'll be able to browse that repository's branches, source code, and commits—as well as the changes between builds/releases—directly from BuildMaster's web UI.  See our [synchronized Git repositories documentation](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control#synchronized-git-repositories) to learn more.
+After adding a synchronized Bitbucket repository to an application, you'll be able to browse that repository's branches, source code, and commits—as well as the changes between builds/releases—directly from BuildMaster's web UI.  See our [synchronized Git repositories documentation](/docs/buildmaster/builds-and-ci/git-source-control#synchronized-git-repositories) to learn more.
 
 ::: (Info) (Note:)
 When viewing branch, tag, or commit details, you can also click the "browse on Bitbucket" link to view details in Bitbucket directly.

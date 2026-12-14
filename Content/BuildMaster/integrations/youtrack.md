@@ -19,7 +19,7 @@ By integrating BuildMaster with YouTrack, you can help developers, testers, and 
 - Quickly identify the issues and changes that are blocking a release
 - Create fully automated deployments using issue status as a check and balance
 
-BuildMaster is designed to work especially well with YouTrack as an [issue tracker](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking) tool. As a more concrete example, Inedo uses YouTrack internally to track internal product changes and also list product issues publicly. You can view our [BuildMaster issues list](https://issues.inedo.com/youtrack/issues/BM) as an example.
+BuildMaster is designed to work especially well with YouTrack as an [issue tracker](/docs/buildmaster/applications-releases/issue-tracking) tool. As a more concrete example, Inedo uses YouTrack internally to track internal product changes and also list product issues publicly. You can view our [BuildMaster issues list](https://issues.inedo.com/youtrack/issues/BM) as an example.
 
 ## Installing the YouTrack Extension 
 
@@ -75,7 +75,7 @@ This issue source tracks the following information about each issue:
 
 ### Manual Synchronization
 
-See [Manual Synchronization](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking) for details on manually refreshing issues for an issue source.
+See [Manual Synchronization](/docs/buildmaster/applications-releases/issue-tracking) for details on manually refreshing issues for an issue source.
 
 ## Blocking Deployments with Untested/Unresolved Changes 
 
@@ -165,7 +165,7 @@ You can then use the `$YouTrackIssueId` in later operations to automatically [ch
 
 #### Tip: Use Custom Variable Rendering for User-friendly Display
 
-You can do this in BuildMaster with [Custom Variable Rendering](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variables-customizing-display). These are essentially instructions for rendering variables in UI. Since you can specify HTML in a value renderer, you link directly to your issue tracker. This makes it easier for users to navigate.
+You can do this in BuildMaster with [Custom Variable Rendering](/docs/buildmaster/scripting/variables/customizing-display). These are essentially instructions for rendering variables in UI. Since you can specify HTML in a value renderer, you link directly to your issue tracker. This makes it easier for users to navigate.
 
 An example of a renderer HTML code that links to YouTrack would be:
 

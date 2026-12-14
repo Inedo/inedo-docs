@@ -17,7 +17,7 @@ This page will walk you through setting up a multi-cadence release in BuildMaste
 
 This guide assumes that you have already:
 * [Created your application](/docs/buildmaster/modeling-your-applications/buildmaster-applications-concepts/buildmaster-howto-build-and-deploy-an-aspnet-mvc-application) in BuildMaster and connected it to source control (e.g., GitHub), so that branches and commits are visible on each build.
-* Connected the rest of your toolchain to the application, so BuildMaster can show what’s inside each build. For example, [connecting an issue tracker](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking) (e.g., Jira) lets issues be associated with builds and releases.
+* Connected the rest of your toolchain to the application, so BuildMaster can show what’s inside each build. For example, [connecting an issue tracker](/docs/buildmaster/applications-releases/issue-tracking) (e.g., Jira) lets issues be associated with builds and releases.
 
 ## Step 1: Create a Major Release Pipeline
 In this first step we will create a **<span style="color: #FF5733;">Major Release</span>** Pipeline. As major releases carry high risk, their pipelines typically include more stages, multiple manual approvals, and several date windows that map out the run-up to release. Builds are typically promoted manually once the required sign-offs are done.

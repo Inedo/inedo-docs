@@ -128,7 +128,7 @@ Another use case for SVN is CI, and BuildMaster's Repository Monitor integrates 
 
 BuildMaster supports automatic monitoring of a Subversion repository for changes, regardless of where it is hosted. BuildMaster simply checks SVN periodically to see if new revisions have appeared, and if new changes are found, BuildMaster will automatically create a new build in BuildMaster.
 
-To automatically create builds when developers commit to a Subversion repository, simply configure a [resource monitor](/docs/buildmaster/administration/buildmaster-resource-monitors).
+To automatically create builds when developers commit to a Subversion repository, simply configure a [resource monitor](/docs/buildmaster/administration/resource-monitors).
 
 ::: (ERROR)
 Note: A Subversion repository monitor requires BuildMaster v6.1 or later in combination with v1.1.0 or later of the Subversion extension.
@@ -140,7 +140,7 @@ Note: A Subversion repository monitor requires BuildMaster v6.1 or later in comb
 Unfortunately, this is no longer the case. This will be stopped in BuildMaster 2022.
 :::
 
-When using a [repository monitor script](/docs/buildmaster/administration/buildmaster-resource-monitors), the following variables are available:
+When using a [repository monitor script](/docs/buildmaster/administration/resource-monitors), the following variables are available:
 
  - `$Branch` - the full path of the branch, e.g. `branches/develop-1.2.3`
  - `$RevisionNumber` - the highest integer revision number of any file within the specified path

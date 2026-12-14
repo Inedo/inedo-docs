@@ -5,7 +5,7 @@ order: 1
 
 Resource Monitors have a wide variety of uses in BuildMaster, including:
 * Creating a build when a pull request on a [Git feature branches](/docs/buildmaster/builds-continuous-integration/buildmaster-ci-git-workflows/buildmaster-git-feature-branches) is open
-* [Importing from a Jenkins server)](/docs/buildmaster/deployment-continuous-delivery/buildmaster-ciserver-import) when a successful Jenkins build has a custom parameter named `RELEASE_CANDIDATE` set to `TRUE`
+* [Importing from a Jenkins server)](/docs/buildmaster/deployment-cd/ciserver-integration) when a successful Jenkins build has a custom parameter named `RELEASE_CANDIDATE` set to `TRUE`
 * Running an OtterScript when a change is detected in a [Subversion repository](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-subversion)
     
 There are three aspects to a resource monitor:
@@ -25,7 +25,7 @@ Resource monitors can be configured under Application > Settings.
 Depending on the [extensions](/docs/buildmaster/reference/extensions) you have installed, you will see different options available.  Common ones include:
 
  * **[Git Repository Monitors](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control/buildmaster-git-repository-monitors)**; monitors one or many branches in a Git repository for new commits, and optionally filters if there is an open pull request. You can also create/edit by clicking the ⚡icon next to the branch name, on the Branches page.
-* **CI Project Monitor**; monitors a [CI project)](/docs/buildmaster/deployment-continuous-delivery/buildmaster-ciserver-import) for new builds, and optionally filters by status (e.g. `SUCCCESS`) and custom parameters (`RELEASE_CANDIDATE`). You can also create/edit by clicking the ⚡icon on the CI Builds page.
+* **CI Project Monitor**; monitors a [CI project)](/docs/buildmaster/deployment-cd/ciserver-integration) for new builds, and optionally filters by status (e.g. `SUCCCESS`) and custom parameters (`RELEASE_CANDIDATE`). You can also create/edit by clicking the ⚡icon on the CI Builds page.
 * **Subversion**; monitors a path within a [Subversion Repository](/docs/buildmaster/tools-service-integrations/buildmaster-integrations-subversion) for a new revision number
 
 Note that [GitLab & GitHub Webhook Monitors](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-webhooks) will also be displayed when you click add monitor. These are considered legacy features, and we do not recommend using them.

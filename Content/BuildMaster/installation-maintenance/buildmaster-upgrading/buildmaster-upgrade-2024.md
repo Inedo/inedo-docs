@@ -79,7 +79,7 @@ second database (e.g. BuildMasterReports) that queries your main database (e.g. 
 
 ### Discontinued Features in BuildMaster 2024
 
-As discussed in our [Legacy (Deprecated) Features](/docs/buildmaster/installation-maintenance/buildmaster-legacy) guide, [Application Templates](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-application-templates) and their related features ([Variable Value Renderers](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables/buildmaster-variables-customizing-display) and [Setup Templates](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-applications-concepts-setup-templates)) were removed.
+As discussed in our [Legacy (Deprecated) Features](/docs/buildmaster/installation-maintenance/buildmaster-legacy) guide, [Application Templates](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-legacy-application-templates) and their related features ([Variable Value Renderers](/docs/buildmaster/scripting/variables/customizing-display) and [Setup Templates](/docs/buildmaster/installation-maintenance/buildmaster-legacy/buildmaster-applications-concepts-setup-templates)) were removed.
 
 With the introduction of improved application creation in BuildMaster 2022, these features became obsolete. Note that the underlying database tables ( `VariableValueRenderes` and `SetupTempaltes`) were not dropped, which means rolling back will work fine if you somehow were using these features.
 

@@ -25,5 +25,5 @@ This is only possible for users who have special permission to manage release no
 The Create Release Note operation allows you to add a note to the current release, a release, or a build in any application using an operation in your deployment plan. You can include any text in the release note, including:
 
 *   Corrective steps automatically executed using a try/catch statement after an error occurred during a deployment
-*   The ID of an issue created using an [issue tracking tool operation](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking)
+*   The ID of an issue created using an [issue tracking tool operation](/docs/buildmaster/applications-releases/issue-tracking)
 *   The specific server used in a resource pool

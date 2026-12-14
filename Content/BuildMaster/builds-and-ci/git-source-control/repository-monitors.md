@@ -3,7 +3,7 @@ title: "Git Repository Monitors"
 order: 1
 ---
 
-Git repository monitors are a type of specialized [resource monitor](/docs/buildmaster/administration/buildmaster-resource-monitors) that monitor branches in [synchronized Git repositories](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control#synchronized-git-repositories) for new commits and perform actions like creating a new build or running a script.
+Git repository monitors are a type of specialized [resource monitor](/docs/buildmaster/administration/resource-monitors) that monitor branches in [synchronized Git repositories](/docs/buildmaster/builds-and-ci/git-source-control#synchronized-git-repositories) for new commits and perform actions like creating a new build or running a script.
 
 
 ## Monitoring Git Branches
@@ -32,7 +32,7 @@ These selections will be used to fill in the initial fields on the repository mo
 
 ![buildmaster-git-monitor-edit](/resources/docs/buildmaster-git-monitor-edit.png){height="" width="50%"}
 
-After adding a Git repository monitor, BuildMaster will start monitoring for changes and perform the selected action when a new commit is detected. See the [resource monitor documentation](/docs/buildmaster/administration/buildmaster-resource-monitors) to learn more about how these actions work.
+After adding a Git repository monitor, BuildMaster will start monitoring for changes and perform the selected action when a new commit is detected. See the [resource monitor documentation](/docs/buildmaster/administration/resource-monitors) to learn more about how these actions work.
 
 ### Viewing  Status and Branches
 
@@ -72,7 +72,7 @@ Git repository monitors also have an Action field that determines what happens w
 - Create a build using a script
 - Execute a custom script
 
-See the [resource monitor documentation](/docs/buildmaster/administration/buildmaster-resource-monitors) to learn more about how these actions work.
+See the [resource monitor documentation](/docs/buildmaster/administration/resource-monitors) to learn more about how these actions work.
 
 ## Troubleshooting
 

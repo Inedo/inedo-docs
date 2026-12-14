@@ -140,7 +140,7 @@ To learn more about this, see [Pipeline: Import & Deploy Artifacts](#pipeline-im
  
 ![Create Project Monitor](/resources/docs/buildmaster-ciserver-create-project-monitor.png){height="" width="50%"}
 
-To learn more, see the [Resource Monitors & Scheduled Jobs](/docs/buildmaster/administration/buildmaster-resource-monitors) documentation.
+To learn more, see the [Resource Monitors & Scheduled Jobs](/docs/buildmaster/administration/resource-monitors) documentation.
 
 ## Deploying TeamCity Artifacts
 
@@ -153,7 +153,7 @@ Deploy-Artifact archive.zip
 );
 ```
 
-See [Deployment Scripts & Templates](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts) to learn more.
+See [Deployment Scripts & Templates](/docs/buildmaster/deployment-cd/deployment-scripts) to learn more.
 
  
 ## Special Build Names 

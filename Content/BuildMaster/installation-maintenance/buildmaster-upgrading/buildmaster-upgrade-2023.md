@@ -102,7 +102,7 @@ It's now much easier to deploy your applications to [Azure App Services](/docs/b
 BuildMaster 2022.9 and later includes built-in operations for deploying your applications to an Azure Web App.  For other Azure operations, please see our [deployment using az.exe](/docs/buildmaster/deployment-targets/azure/az-exe) documentation.
 
 ## Redesigned Feature: Issue Tracking Integration
-BuildMaster's [Issue Tracker Integration](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking) had a major overhaul in BuildMaster 2023. Functionally, it's works the same, and BuildMaster will still:
+BuildMaster's [Issue Tracker Integration](/docs/buildmaster/applications-releases/issue-tracking) had a major overhaul in BuildMaster 2023. Functionally, it's works the same, and BuildMaster will still:
 * Connect to issue trackers like Jira, Azure DevOps, GitHub, YouTrack, etc.
 * Pull issues associated with active releases
 * Quickly see release notes (and generate them)

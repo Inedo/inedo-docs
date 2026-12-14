@@ -131,4 +131,4 @@ You can see both of these **live** in the `Build` OtterScript plan in the templa
   
 ## CI/CD for Python Applications
  
-Once you've set up your build and deploy process, using Continuous Integration and Continuous Delivery for Python is easy. Just configure a [build trigger](/docs/buildmaster/administration/buildmaster-resource-monitors) to automatically monitor for changes and you're good to go! 
+Once you've set up your build and deploy process, using Continuous Integration and Continuous Delivery for Python is easy. Just configure a [build trigger](/docs/buildmaster/administration/resource-monitors) to automatically monitor for changes and you're good to go! 

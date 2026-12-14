@@ -151,7 +151,7 @@ To learn more about this, see [Pipeline: Import & Deploy Artifacts](#pipeline-im
  
 ![Create Project Monitor](/resources/docs/buildmaster-ciserver-create-project-monitor.png){height="" width="50%"}
 
-To learn more, see the [Resource Monitors & Scheduled Jobs](/docs/buildmaster/administration/buildmaster-resource-monitors) documentation.
+To learn more, see the [Resource Monitors & Scheduled Jobs](/docs/buildmaster/administration/resource-monitors) documentation.
 
 ## Deploying Jenkins Artifacts
 
@@ -164,7 +164,7 @@ Deploy-Artifact archive.zip
 );
 ```
 
-See [Deployment Scripts & Templates](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts) to learn more.
+See [Deployment Scripts & Templates](/docs/buildmaster/deployment-cd/deployment-scripts) to learn more.
 
  ## Special Build Names 
 
@@ -175,7 +175,7 @@ BuildMaster can reference Jenkins builds using the following special build names
  - `lastBuild` - the latest build, including in-progress builds (should rarely be referenced in BuildMaster)
  - `lastCompletedBuild` - the latest build that has finished, no matter what the result (should rarely be referenced in BuildMaster)
 
-Also, builds can be referenced by their Jenkins build number instead of their name. In general, you should avoid using a hard-coded build number in OtterScript. Instead, you should [capture the actual build number](/docs/buildmaster/deployment-continuous-delivery/buildmaster-ciserver-import) as a variable, and use that instead.
+Also, builds can be referenced by their Jenkins build number instead of their name. In general, you should avoid using a hard-coded build number in OtterScript. Instead, you should [capture the actual build number](/docs/buildmaster/deployment-cd/ciserver-integration) as a variable, and use that instead.
 
 
 ## Automatically Importing to BuildMaster after a CI Build 

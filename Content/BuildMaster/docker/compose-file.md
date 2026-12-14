@@ -43,7 +43,7 @@ The deployment logic is as follows:
 1. Deploy the Docker Compose File
 2. Use `docker up -d` to pull and start the containers
 
-Like all [Deployment Scripts Templates](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts), you can convert to OtterScript for more advanced properties and scenarios.
+Like all [Deployment Scripts Templates](/docs/buildmaster/deployment-cd/deployment-scripts), you can convert to OtterScript for more advanced properties and scenarios.
 
 ## BuildMaster Deployment Operations
 BuildMaster Docker Compose operations are designed to work with a [Docker Repository](/docs/buildmaster/docker) that you've connected to your application. This repository can be connected to credentials that can be used to authenticate using `Docker::Login` (`docker login`) to the registry where the image is hosted.

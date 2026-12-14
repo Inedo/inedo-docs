@@ -17,7 +17,7 @@ The **Description** field is used for a human friendly name and can be used to d
 You can select how you'd like the API key to be used. A key can only be used for the API endpoints that you specify:
 
 - [Native API](/docs/buildmaster/reference/api/native) (i.e. SOAP & JSON APIs)
-- [Application Management API](/docs/buildmaster/reference/api/buildmaster-appmanagement-api)
+- [Application Management API](/docs/buildmaster/reference/api/appmanagement)
 - [Release & Build Deployment API](/docs/buildmaster/reference/api/release-and-build)
 - [Infrastructure Management API](/docs/buildmaster/reference/api/infrastructure)
 - [Variables Management API](/docs/buildmaster/reference/api/variables)

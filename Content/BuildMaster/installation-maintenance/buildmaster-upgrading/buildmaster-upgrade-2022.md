@@ -78,7 +78,7 @@ After the upgrade, make sure your existing Git operations and monitors are worki
 :::
 
 ### New Feature: First-Class CI Server (Jenkins, TeamCity) Integration
-See our [CI Server integration documentation](/docs/buildmaster/deployment-continuous-delivery/buildmaster-ciserver-import) to learn how BuildMaster 2022 lets you:
+See our [CI Server integration documentation](/docs/buildmaster/deployment-cd/ciserver-integration) to learn how BuildMaster 2022 lets you:
 * Browse builds on Jenkins and TeamCity to see parameters and artifacts
 * Import artifacts from builds you select
 * Create monitors that will automatically import when new builds

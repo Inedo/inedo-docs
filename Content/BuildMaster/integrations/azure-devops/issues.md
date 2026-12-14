@@ -54,7 +54,7 @@ This issue source tracks the following information about each issue:
 
 ### Manual Synchronization
 
-See [Manual Synchronization](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking) for details on manually refreshing issues for an issue source.
+See [Manual Synchronization](/docs/buildmaster/applications-releases/issue-tracking) for details on manually refreshing issues for an issue source.
 
 ## Blocking Deployments with Untested/Unresolved Changes
 

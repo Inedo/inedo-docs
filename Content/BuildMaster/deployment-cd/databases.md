@@ -25,7 +25,7 @@ Database connections are also associated with a server. This server is only for 
 
 ## Database Operations
 
-BuildMaster has several built-in database operations that you can use in your [deployment plans](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts). They all require a database connection to use.
+BuildMaster has several built-in database operations that you can use in your [deployment plans](/docs/buildmaster/deployment-cd/deployment-scripts). They all require a database connection to use.
 
 [Execute Database Statement](/docs/buildmaster/reference/operations/databases/execute-database-statement) will run the specified SQL Statement against the specified connection.  
 

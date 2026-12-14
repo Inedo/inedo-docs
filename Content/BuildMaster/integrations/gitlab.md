@@ -3,7 +3,7 @@ title: "GitLab"
 order: 2
 ---
 
-[GitLab](https://about.gitlab.com/) is a DevOps platform that has support for source control hosting, issue tracking, collaboration tools, and cloud-native deployment. While GitLab has support for its own pipelines, BuildMaster is designed to work alongside GitLab to provide a self-managed CI/CD solution using BuildMaster's [Git Integration](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control) and [Issue Tracking](/docs/buildmaster/modeling-your-applications/buildmaster-applications-issue-tracking).
+[GitLab](https://about.gitlab.com/) is a DevOps platform that has support for source control hosting, issue tracking, collaboration tools, and cloud-native deployment. While GitLab has support for its own pipelines, BuildMaster is designed to work alongside GitLab to provide a self-managed CI/CD solution using BuildMaster's [Git Integration](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control) and [Issue Tracking](/docs/buildmaster/applications-releases/issue-tracking).
 
 ## Connecting to GitLab
 BuildMaster's [Git Integration](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control) allows you to connect to GitLab at application creation or through the application's settings page.  To connect BuildMaster to GitLab:
@@ -17,7 +17,7 @@ BuildMaster's [Git Integration](/docs/buildmaster/builds-continuous-integration/
 4. Select your GitLab namespace and enter or select your repository and click Save Repository
 ![gitlab-repository](/resources/docs/gitlab-repository.png){width="50%"}
 
-The GitLab repository will then be [synchronized to your server](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control#synchronized-git-repositories) and you will see a successfully synced message.
+The GitLab repository will then be [synchronized to your server](/docs/buildmaster/builds-and-ci/git-source-control#synchronized-git-repositories) and you will see a successfully synced message.
 ![gitlab-successfully-synced](/resources/docs/gitlab-successfully-synced.png){width="50%"}
 
 ### Editing a GitLab Connection 
@@ -37,7 +37,7 @@ When connection BuildMaster to GitLab, you need to use a [GitLab Personal Access
 
 ## Browsing GitLab Repositories
 
-After adding a synchronized GitLab repository to an application, you can browse the branches, source code, and commits of that repository, as well as the changes between builds/releases, directly on the web from BuildMaster UI. See our [synchronized git repositories documentation](/docs/buildmaster/builds-continuous-integration/buildmaster-git-source-control#synchronized-git-repositories) to learn more.
+After adding a synchronized GitLab repository to an application, you can browse the branches, source code, and commits of that repository, as well as the changes between builds/releases, directly on the web from BuildMaster UI. See our [synchronized git repositories documentation](/docs/buildmaster/builds-and-ci/git-source-control#synchronized-git-repositories) to learn more.
 
 ::: (Info) (Note:)
 When viewing branch, tag, or commit details, you can also click the Browse in GitLab link to view the details directly in GitLab.

@@ -199,7 +199,7 @@ This is just a starting point to deploying your build.  From here you can add th
  
 ![Create Project Monitor](/resources/docs/buildmaster-ciserver-create-project-monitor.png){height="" width="50%"}
 
-To learn more, see the [Resource Monitors & Scheduled Jobs](/docs/buildmaster/administration/buildmaster-resource-monitors) documentation.
+To learn more, see the [Resource Monitors & Scheduled Jobs](/docs/buildmaster/administration/resource-monitors) documentation.
 
 ## BuildMaster 7.0 and Earlier
 In BuildMaster 7.0 and earlier, CI server integration is handled similarly:

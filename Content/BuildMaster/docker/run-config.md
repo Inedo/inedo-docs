@@ -70,7 +70,7 @@ The deployment logic is as follows:
 
 The "Container name" (on the "Docker Options" tab) is set when running the image, which is why the stop command will terminate the previously-deployed container.
 
-Like all [Deployment Scripts Templates](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts), you can convert to OtterScript for more advanced properties and scenarios.
+Like all [Deployment Scripts Templates](/docs/buildmaster/deployment-cd/deployment-scripts), you can convert to OtterScript for more advanced properties and scenarios.
 
 ## BuildMaster Deployment Operations
 BuildMaster Docker operations are designed to work with a [Docker Repository](/docs/buildmaster/docker) that you've connected to your application. This repository will be connected to credentials that can be used to authenticate (`docker login`) to the registry where the image is hosted.

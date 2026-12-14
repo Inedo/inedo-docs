@@ -49,7 +49,7 @@ To generate the configuration for this pattern in your own instance of BuildMast
 
 The Drop Folder Import application template will automatically create the following relevant items:
 
- - Import [plan](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts) - a script that captures the build output from the drop folder
+ - Import [plan](/docs/buildmaster/deployment-cd/deployment-scripts) - a script that captures the build output from the drop folder
  - Release [pipeline](/docs/buildmaster/deployment-cd/pipelines) - a pipeline that uses the import plan in the first stage
  - `$DropFolder` [configuration variable](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) - referenced in the import plan as the root folder for the build output
 
@@ -57,7 +57,7 @@ Once the application is generated in BuildMaster, creating a new build will capt
 
 ## Modeling the Import Process: Drop Folder Monitoring
 
-Importing from a drop folder can be automated a step further by configuring a [build trigger](/docs/buildmaster/administration/buildmaster-resource-monitors). A build trigger runs periodically and, based on the existence of a special marker file, imports the build output as a build artifact into BuildMaster. Once imported, the files are deleted from the drop folder.
+Importing from a drop folder can be automated a step further by configuring a [build trigger](/docs/buildmaster/administration/resource-monitors). A build trigger runs periodically and, based on the existence of a special marker file, imports the build output as a build artifact into BuildMaster. Once imported, the files are deleted from the drop folder.
 
 Compared to manual import into the drop folder, this pattern is more suitable for automated processes that copy files into the drop folder, such as an existing CI system or a vendor that creates builds on a regular basis.
 
@@ -69,8 +69,8 @@ To generate the configuration for this pattern in your own instance of BuildMast
 
 The Drop Folder Monitor application template will automatically create the following relevant items:
 
- - Monitor [plan](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts) - a script that runs periodically, and if `ready.txt` exists in the `$DropFolder`, the import plan is run
- - Import [plan](/docs/buildmaster/deployment-continuous-delivery/buildmaster-deployment-scripts) - a script that captures the build output from the drop folder
+ - Monitor [plan](/docs/buildmaster/deployment-cd/deployment-scripts) - a script that runs periodically, and if `ready.txt` exists in the `$DropFolder`, the import plan is run
+ - Import [plan](/docs/buildmaster/deployment-cd/deployment-scripts) - a script that captures the build output from the drop folder
  - Release [pipeline](/docs/buildmaster/deployment-cd/pipelines) - a pipeline that uses the import plan in the first stage
  - `$DropFolder` &nbsp;[configuration variable](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables) - referenced in the import plan as the root folder for the build output
 
