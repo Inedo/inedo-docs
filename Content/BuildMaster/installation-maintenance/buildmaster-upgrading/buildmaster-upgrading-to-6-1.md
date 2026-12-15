@@ -2,6 +2,7 @@
 title: "Upgrading to BuildMaster 6.1"
 nav-title: "BuildMaster 6.1 (2018)"
 order: 89
+url-slug: "buildmaster-upgrading-to-6-1"
 ---
 
 :::(warning) (Applies to BuildMaster v5 to v6.0 Only)
@@ -163,15 +164,15 @@ For a word from Inedo's founder on the reasoning behind this change, check out h
 
 ### BuildMaster 6.1 Feature: Repository Monitors & Hooks { #ci }
 
-Support for monitoring Git repository changes at custom intervals and custom plans to be executed as soon as they are detected, providing far more than was possible in the existing legacy build triggers. In addition, support for accepting incoming webhook events from GitHub and GitLab has been added. See the [documentation](/docs/buildmaster/builds-continuous-integration/buildmaster-builds#continuous-integration) for more information, examples, and the [Git extension wiki](https://github.com/inedo/inedox-git/wiki) for hook configuration of a specific host.
+Support for monitoring Git repository changes at custom intervals and custom plans to be executed as soon as they are detected, providing far more than was possible in the existing legacy build triggers. In addition, support for accepting incoming webhook events from GitHub and GitLab has been added. See the [documentation](/docs/buildmaster/builds-and-ci/builds#continuous-integration) for more information, examples, and the [Git extension wiki](https://github.com/inedo/inedox-git/wiki) for hook configuration of a specific host.
 
 ### BuildMaster 6.1 Feature: Custom Variable Value Rendering { #variable-value-renders }
 
-Support for rendering a release or build configuration variable with custom HTML. See the [documentation](/docs/buildmaster/otterscript-execution-engine/buildmaster-variables#value-renderers) for more information and examples.
+Support for rendering a release or build configuration variable with custom HTML. See the [documentation](/docs/buildmaster/scripting/variables#value-renderers) for more information and examples.
 
 ### BuildMaster 6.1 Feature: CI Badges { #badges }
 
-Support for generating CI badges and links using the CI Badge API. See the [API documentation](/docs/buildmaster/reference/api/buildmaster-ci-cd-continuous-integration-server-badges) for more information and examples.
+Support for generating CI badges and links using the CI Badge API. See the [API documentation](/docs/buildmaster/reference/api/badges) for more information and examples.
 
 ### BuildMaster 6.1 Feature: Customer Experience & Improvement Program { #ceip }
 
